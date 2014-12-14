@@ -1,5 +1,3 @@
-# One-sentence summary of this page.
-
 # Getting Started
 
 XDocReport give you the capability to **generate report from odt, docx** files by using **template engine syntax** (Freemarker, velocity...) and **convert it to another format** (XHTML, PDF...). 
