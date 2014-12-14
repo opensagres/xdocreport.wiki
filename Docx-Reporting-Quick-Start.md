@@ -8,7 +8,7 @@ Since [XDocReport 0.9.5](XDocReport095) provides XDocReport Tools and you can de
 
 The MS Word macro XDocReport.dotm **helps you to design** the docx report, but it is **not required** to generate docx reporting in your Java application. This macro is very useful to design docx report but it doesn't manage advanced reporting (like if condition, complex loop).
 
-We answer to read [[Docx Reporting|Docx Reporting]] section for more explanation about docx reporting to know which JARs you must use (Maven is adwiced for instance).
+It is suggested to read [[Docx Reporting|Docx Reporting]] section for more explanation about docx reporting to know which JARs you must use (Maven is adwiced for instance).
 
 In this section we will design the following docx report by using the MS Word **XDocReport.dotm** macro :
 
