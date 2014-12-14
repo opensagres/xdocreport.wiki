@@ -10,7 +10,7 @@ Here we add a Table in the docx to generate list of developers in a table to gen
 
 Create fr.opensagres.xdocreport.samples.docxandvelocity.model.*Developer* class like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.model;
 
 public class Developer {
@@ -55,7 +55,7 @@ Save your document with name **DocxProjectWithVelocityList.docx** in the package
 
 Modify MyReportServlet to add new report **DocxProjectWithVelocityList** like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.web.servlet;
 
 import java.io.IOException;
@@ -161,7 +161,7 @@ It generate report like this :
 
 To test POST URLs you can modify the JSP [DocxReportingWEBApplicationServlet#POST_URLs reportServlet.jsp](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png]) by adding nbDeveloppers combo and the new reportId DocxProjectWithVelocityList.docx in the reportId combo : 
 
-```
+```html
 <form name="reportServletForm"
 	action="<%=request.getContextPath()%>/reportServlet" method="post">
 <table>

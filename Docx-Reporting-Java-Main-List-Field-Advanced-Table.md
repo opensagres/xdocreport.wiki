@@ -64,7 +64,7 @@ And write that with Freemarker :
 
 If you don't like the notation @before-row and @after-row, you can customize it with FieldsMetadata. Here a sample to use @row instead of @before-row and @/row instead of @after-row : 
 
-```
+```java
 FieldsMetadata metadata = new FieldsMetadata();
 metadata.setBeforeRowToken("@row");
 metadata.setAfterRowToken("@/row");

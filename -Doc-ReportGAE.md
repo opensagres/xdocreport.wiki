@@ -31,7 +31,7 @@ To resolve this problem, XDocReport uses a dedicated implementation of itext por
 
 To download the XDOCREPORT_VERSION version of DOCX 2 XHTML converter you can use maven :
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>org.apache.poi.xwpf.converter.xhtml-gae</artifactId>
@@ -43,7 +43,7 @@ To download the XDOCREPORT_VERSION version of DOCX 2 XHTML converter you can use
 
 To download the XDOCREPORT_VERSION version of DOCX 2 PDF converter you can use maven :
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>org.apache.poi.xwpf.converter.pdf-gae</artifactId>
@@ -57,7 +57,7 @@ To download the XDOCREPORT_VERSION version of DOCX 2 PDF converter you can use m
 
 To download the XDOCREPORT_VERSION version of ODT 2 XHTML converter you can use maven :
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>org.odftoolkit.odfdom.converter.xhtml-gae</artifactId>
@@ -69,7 +69,7 @@ To download the XDOCREPORT_VERSION version of ODT 2 XHTML converter you can use 
 
 To download the XDOCREPORT_VERSION version of ODT 2 PDF converter you can use maven :
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>org.odftoolkit.odfdom.converter.pdf-gae</artifactId>

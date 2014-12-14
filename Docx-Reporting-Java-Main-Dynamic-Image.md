@@ -35,7 +35,7 @@ Now we can create a Java Main which will replace the "template" image with the r
 
 At first you must indicate to XDocReport that the image linked to the bookmark named with **logo** must be replaced with another image coming from the context. To do that, you must register fields metadata like this: 
 
-```
+```java
 // Create fields metadata to manage image
 FieldsMetadata metadata = new FieldsMetadata();
 metadata.addFieldAsImage("logo");
@@ -44,7 +44,7 @@ report.setFieldsMetadata(metadata);
 
 Therefore context must be populated with the binary of the image by using an instance of fr.opensagres.xdocreport.document.images.**IImageProvider**. For example you can do that: 
 
-```
+```java
 IImageProvider logo = new ClassPathImageProvider(DocxProjectWithVelocityAndImage.class, "logo.png");
 context.put("logo", logo);
 ```
@@ -53,7 +53,7 @@ In this example image is stored in the same package than DocxProjectWithVelocity
 
 Create fr.opensagres.xdocreport.samples.docxandvelocity.**DocxProjectWithVelocityAndImage** class like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity;
 
 import java.io.File;
@@ -118,7 +118,7 @@ Run *DocxProjectWithVelocityAndImage* Java class and *DocxProjectWithVelocityAnd
 
 Sometimes your image IImageProvider can be able to come from your object model. Imagine you have Project#getLogo() : 
 
-```
+```java
 public class Project {
 
     ....
@@ -133,7 +133,7 @@ Name of the bookmark should be **project.Logo**. Unfortunately, bookmark can hav
  1. you can name the bookmark with **logo** name.
  1. set the mapping between the Java model and the bookmark name like this :
 
-```
+```java
 // Create fields metadata to manage image
 FieldsMetadata metadata = new FieldsMetadata();
 metadata.addFieldAsImage("logo", "project.Logo");
@@ -155,7 +155,7 @@ XDocReport provides several implementation of IImageProvider :
 
 Here a sample to load image "logo.png" stored in the package of the class DocxProjectWithVelocityAndImage :
 
-```
+```java
 IImageProvider logo = new ClassPathImageProvider(DocxProjectWithVelocityAndImage.class, "logo.png");
 context.put("logo", logo);
 ```
@@ -168,7 +168,7 @@ and find JUnit TestCase in the [ClassPathImageProviderTestCase.java](http://code
 
 Here a sample to load image "logo.png" from the file D:/logo.png :
 
-```
+```java
 IImageProvider logo = new FileImageProvider(new File("D:/logo.png"));
 context.put("logo", logo);
 ```
@@ -179,7 +179,7 @@ You can find JUnit TestCase in the [FileImageProviderTestCase.java](http://code.
 
 Here a sample to load image "logo.png" from a byte array (or input  stream):
 
-```
+```java
 byte[imageByteArray = ...
 IImageProvider logo = new ByteArrayImageProvider(imageByteArray);
 context.put("logo", logo);
@@ -187,7 +187,7 @@ context.put("logo", logo);
 
 You can change the content byte array (or input  stream) like this:
 
-```
+```java
 byte[](]) imageByteArray = ...
 IImageProvider logo = new ByteArrayImageProvider(imageByteArray);
 // Change image content
@@ -205,11 +205,11 @@ This section will be based on the [DocxProjectWithFreemarkerAndImage.java](http:
 
 This sample is based on this image logo (to see the real size) : 
 
-[## Use the "template" image size
+## Use the "template" image size
 
 By default, the size of the inserted image take the same size of the "template" image : 
 
-```
+```java
 FieldsMetadata metadata = new FieldsMetadata();
 metadata.addFieldAsImage("logo");
 ...
@@ -226,7 +226,7 @@ The generated report display the logo with the "template" size:
 
 If you wish display the logo with the original size, you must do like this : 
 
-```
+```java
 FieldsMetadata metadata = new FieldsMetadata();
 metadata.addFieldAsImage("originalSizeLogo");
 ...
@@ -239,11 +239,11 @@ context.put("originalSizeLogo", originalSizeLogo);
 
 The generated report display the logo with the original size: 
 
-[## Set a size for the image
+## Set a size for the image
 
 You can set a size (width and height) in a pixel unit like this : 
 
-```
+```java
 FieldsMetadata metadata = new FieldsMetadata();
 metadata.addFieldAsImage("forcedSizeLogo");
 ...
@@ -261,7 +261,7 @@ The generated report display the logo with the forced size:
 
 You can set a width in a pixel unit and compute the height with ratio like this : 
 
-```
+```java
 FieldsMetadata metadata = new FieldsMetadata();
 metadata.addFieldAsImage("ratioSizeLogo");
 ...
@@ -277,7 +277,7 @@ The generated report display the logo with the forced width and computed height 
 
 [It's important to set IImageProvider#setResize(true) : 
 
-```
+```java
 ratioSizeLogo.setResize(true);
 ```
 
@@ -311,7 +311,7 @@ Caused by: fr.opensagres.xdocreport.core.XDocReportException: Image provider for
 
 Those 3 behaviours can be managed by using the following enum : 
 
-```
+```java
 package fr.opensagres.xdocreport.template.formatter;
 
 public enum NullImageBehaviour
@@ -326,14 +326,14 @@ This enum gives you the capability to configure the behaviour of the null image 
 
  - every fields image:
 
-```
+```java
 FieldsMetadata metadata = report.createFieldsMetadata();
 metadata.setBehaviour( NullImageBehaviour.ThrowsError )
 ```
 
  - for a field image:
 
-```
+```java
 FieldsMetadata metadata = report.createFieldsMetadata();
 metadata.addFieldAsImage( "logo", NullImageBehaviour.ThrowsError );
 ```
@@ -352,7 +352,7 @@ Using IImageProvider in your POJO model could be annoying because POJO have a *b
 
 Since **[XDocReport 0.9.7](XDocReport097)** you can avoid using IImageProvider :
 
-```
+```java
 public class Project {
   
   public IImageProvider getLogo() {
@@ -363,7 +363,7 @@ public class Project {
 
 and using any Java Class. Here an example with InputStream : 
 
-```
+```java
 public class Project {
   
   public InputStream getLogo() {

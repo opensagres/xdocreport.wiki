@@ -6,7 +6,7 @@ We will create a basic docx document *DocxProjectWithVelocity.docx* :
 
 [The _$project.Name_ is a merge field and project is Java model Project class which define _Project#getName()_. The field name start with _project_ because we will register the Java Model with _project_ key in the context like this : 
 
-```
+```java
 Project project = new Project("XDocReport");
 context.put("project", project);
 ```
@@ -88,7 +88,7 @@ Add Velocity JARs :
 
 Now you can create your Java model that you wish use in your docx report. In this section we will use Java Project model like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.model;
 
 public class Project {
@@ -136,7 +136,7 @@ Once you have create docx, save it in your project. In this sample the docx repo
 
 Create Java class DocxProjectWithVelocity to load *DocxProjectWithVelocity.docx* and generate report in file *DocxProjectWithVelocity_Out.docx* like this :  
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity;
 
 import java.io.File;
@@ -190,7 +190,7 @@ If you open  **DocxProjectWithVelocity_Out.docx** you will see :
 
 XDocReport use Velocity/Freemarker cache to improve a lot the performance. To test performance, create  fr.opensagres.xdocreport.samples.docxandvelocity.*DocxProjectWithVelocityTestPerf* class like this which display time process for the first and second report generation : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity;
 
 import java.io.File;

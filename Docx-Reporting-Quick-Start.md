@@ -38,7 +38,7 @@ Create you a Java Project with your favorite IDE and copy/paste the JARs from th
 
 Create you your Java model classes. In this section we will create Project and Developer model. Create fr.opensagres.xdocreport.quickstart.model.**Project** class like this:
 
-```
+```java
 package fr.opensagres.xdocreport.quickstart.model;
 
 public class Project {
@@ -57,7 +57,7 @@ public class Project {
 
 Create fr.opensagres.xdocreport.quickstart.model.**Developer** class like this:
 
-```
+```java
 package fr.opensagres.xdocreport.quickstart.model;
 
 public class Developer {
@@ -91,7 +91,7 @@ public class Developer {
 
 The MS Word macro need XML fields. You can generate it from the Java model. Create the fr.opensagres.xdocreport.quickstart.**GenerateXMLFields** class like this: 
 
-```
+```java
 package fr.opensagres.xdocreport.quickstart;
 
 import java.io.File;
@@ -131,7 +131,7 @@ If you run the Java main and you refresh your Eclipse Project, *project.fields.x
 
 Here the content of the project.fields.xml : 
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <fields templateEngineKind="Velocity" >
 	<description><![<field name="project.Name" list="false" imageName="" syntaxKind="">
@@ -229,7 +229,7 @@ As you can notice, mergefields are replaced with some values. Those values comes
 
 This JSON files emulate your data coming from Java Model. If you edit the project.fields.xml-data/**default.json** you will see the JSON data which is used by the macro for the preview : 
 
-```
+```json
 {
  "project": {"Name": "Name_Value"},
  "developers": [
@@ -289,7 +289,7 @@ This JSON files emulate your data coming from Java Model. If you edit the projec
 
 You can modify the **default.json**  with your values like this : 
 
-```
+```json
 {
  "project": {"Name": "XDocReport"},
  "developers": [
@@ -337,7 +337,7 @@ Now your docx report is ready, and you can use it with XDocReport. Save your doc
 
 Create the Java Main fr.opensagres.xdocreport.quickstart.*GenerateDocxReport* like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.quickstart;
 
 import java.io.File;

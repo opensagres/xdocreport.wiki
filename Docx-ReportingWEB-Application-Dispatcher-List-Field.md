@@ -10,7 +10,7 @@ Here we add a Table in the docx to generate list of developers in a table to gen
 
 Create fr.opensagres.xdocreport.samples.docxandvelocity.model.*Developer* class like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.model;
 
 public class Developer {
@@ -55,7 +55,7 @@ Save your document with name **DocxProjectWithVelocityList.docx** in the package
 
 Create fr.opensagres.xdocreport.samples.docxandvelocity.web.dispatcher.**DocxProjectWithVelocityListController** like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.web.dispatcher;
 
 import java.io.InputStream;
@@ -132,7 +132,7 @@ The method createFieldsMetadata is implemented for the new report to manage #for
 
 Add the new controller to the dispatcher : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.web.dispatcher;
 
 import fr.opensagres.xdocreport.document.dispatcher.BasicXDocReportDispatcher;
@@ -162,7 +162,7 @@ It generate report like this :
 
 To test POST URLs you can modify the JSP [DocxReportingWEBApplicationDispatcher#POST_URLs reportDispatcher.jsp](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png]) by adding nbDeveloppers combo and the new reportId DocxProjectWithVelocityList.docx in the reportId combo : 
 
-```
+```html
 <form name="reportDispatcherForm"
 	action="<%=request.getContextPath()%>/reportDispatcher" method="post">
 <table>

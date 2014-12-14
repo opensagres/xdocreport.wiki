@@ -12,7 +12,7 @@ Here a sample which use the the **xdocreport** result :
 
  - Here the Action class which populate the XDocReport context by implementing org.apache.struts2.views.xdocreport.*PopulateContextAware**#populateContextIXDocReport report, IContext context)* :
 
-```
+```java
 package example;
 
 import org.apache.struts2.views.xdocreport.PopulateContextAware;
@@ -53,7 +53,7 @@ public class DisplayProject extends ActionSupport  implements PopulateContextAwa
 
  - Here the declared Action :
 
-```
+```xml
 <package name="example" namespace="/example" extends="xdocreport-default">
 
   <action name="DisplayProject" class="example.DisplayProject">
@@ -78,7 +78,7 @@ You can notice that :
 
 Provides 3 results type in the **xdocreport-default** package : 
 
-```
+```xml
 <package name="xdocreport-default" extends="struts-default">
   <result-types>
 
@@ -121,7 +121,7 @@ The docx, odt document to use to generate report can be stored in the Classpath,
 
 User **classpath:** suffix. Example : 
 
-```
+```xml
 <action name="DisplayProject" class="example.DisplayProject">
   <result name="success" type="xdocreport">
     <param name="location">classpath:example/DocxProjectWithVelocity.docx</param>
@@ -135,7 +135,7 @@ User **classpath:** suffix. Example :
 
 User **file:/** suffix. Example : 
 
-```
+```xml
 <action name="DisplayProject" class="example.DisplayProject">
   <result name="success" type="xdocreport">
     <param name="location">file:/C:/example/DocxProjectWithVelocity.docx</param>
@@ -149,7 +149,7 @@ User **file:/** suffix. Example :
 
 By default it's WEB content.
 
-```
+```xml
 <action name="DisplayProject" class="example.DisplayProject">
   <result name="success" type="xdocreport">
     <param name="location">/docx/DocxProjectWithVelocity.docx</param>
@@ -162,7 +162,7 @@ By default it's WEB content.
 
 For the whole Result parameters, you can use OGNL expression instead of setting static value. For instance if you wish delegate the location value of the Action,
 
-```
+```java
 package example;
 
 import com.opensymphony.xwork2.ActionSupport;
@@ -195,13 +195,13 @@ public class OGNLDisplayProject extends ActionSupport {
 
 you can write this : 
 
-```
+```xml
 <param name="location">#action.reportLocation</param>
 ```
 
 Here the full Action declared : 
 
-```
+```xml
 <action name="OGNLDisplayProject" class="example.OGNLDisplayProject">
   <result name="success" type="xdocreport">
     <param name="location">#action.reportLocation</param>
@@ -216,7 +216,7 @@ By default, the populate context get the Action which was called before the resu
 
 For instance if you have this Action class : 
 
-```
+```java
 package example;
 
 import com.opensymphony.xwork2.ActionSupport;
@@ -240,8 +240,7 @@ public class DisplayProject extends ActionSupport {
 
 And you declare the in the struts.xml : 
 
-```
-
+```xml
 <action name="DisplayProject" class="example.DisplayProject">
   <result name="success" type="lazy-xdocreport">
     <param name="location">example/DocxProjectWithVelocity.docx</param>
@@ -252,7 +251,7 @@ And you declare the in the struts.xml :
 
 If you go at this action, the XDocReport Result register in the context : 
 
-```
+```java
 context.put("project", DisplayProject#getProject()); 
 ```
 
@@ -277,7 +276,7 @@ You can implement your own org.apache.struts2.views.xdocreport.**AbstractXDocRep
 
 Here a sample of custom populate : 
 
-```
+```java
 package example;
 
 import org.apache.struts2.views.xdocreport.AbstractXDocReportResult;
@@ -314,7 +313,7 @@ public class CustomXDocReportResult extends AbstractXDocReportResult {
 
 After you can use your own result : 
 
-```
+```xml
 <result-types>
   <result-type name="basic-xdocreport" class="org.apache.struts2.views.xdocreport.BasicXDocReportResult" />
   <result-type name="custom-xdocreport" class="example.CustomXDocReportResult" />				

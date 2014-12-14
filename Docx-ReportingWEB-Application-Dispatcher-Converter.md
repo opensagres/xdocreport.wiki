@@ -54,7 +54,7 @@ This URL generate this PDF :
 
 You can modify the [DocxReportingWEBApplicationDispatcher#POST_URLs reportDispatcher.jsp](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png]) to add HTML combo converter : 
 
-```
+```html
 <!--  converter HTTP parameter -->
 <tr>
 	<td>Converter :</td>
@@ -68,7 +68,7 @@ You can modify the [DocxReportingWEBApplicationDispatcher#POST_URLs reportDispat
 
 Here the full form HTML : 
 
-```
+```html
 <form name="reportDispatcherForm"
 	action="<%=request.getContextPath()%>/reportDispatcher" method="post">
 <table>

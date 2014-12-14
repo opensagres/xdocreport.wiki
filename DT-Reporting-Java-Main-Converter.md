@@ -51,20 +51,20 @@ If you wish generate PDF, add IText JARs :
 
 Instead of doing : 
 
-```
+```java
 report.process(context, out);
 ```
 
 you must do : 
 
-```
+```java
 Options options = Options.getTo(ConverterTypeTo.XHTML).via(ConverterTypeVia.ODFDOM);
 report.convert(context, options, out);
 ```
 
 ## 2. Simple field 2 XHTML
 
-```
+```java
 package fr.opensagres.xdocreport.samples.odtandvelocity;
 
 import java.io.File;
@@ -121,7 +121,7 @@ public class ODTProjectWithVelocity2XHTML {
 
 ## 3. List field 2 XHTML
 
-```
+```java
 package fr.opensagres.xdocreport.samples.odtandvelocity;
 
 import java.io.File;
@@ -193,20 +193,20 @@ public class ODTProjectWithVelocityListXHTML {
 
 Instead of doing : 
 
-```
+```java
 report.process(context, out);
 ```
 
 you must do : 
 
-```
+```java
 Options options = Options.getTo(ConverterTypeTo.PDF).via(ConverterTypeVia.ODFDOM);
 report.convert(context, options, out);
 ```
 
-# = Simple field 2 PDF
+# Simple field 2 PDF
 
-```
+```java
 package fr.opensagres.xdocreport.samples.odtandvelocity;
 
 import java.io.File;
@@ -261,9 +261,9 @@ public class ODTProjectWithVelocity2PDF {
 }
 ```
 
-# = List field 2 PDF
+# List field 2 PDF
 
-```
+```java
 package fr.opensagres.xdocreport.samples.odtandvelocity;
 
 import java.io.File;

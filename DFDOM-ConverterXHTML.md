@@ -10,7 +10,7 @@ Download this converter with :
 
  - maven :
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>org.odftoolkit.odfdom.converter.xhtml</artifactId>
@@ -26,7 +26,7 @@ where XDOCREPORT_VERSION is the XDocReport version (ex : 1.0.0).
 
 Here a sample to convert odftoolkit.odfdom.doc.OdfDocument to XHTML format : 
 
-```
+```java
 import org.odftoolkit.odfdom.converter.xhtml.XHTMLOptions;
 import org.odftoolkit.odfdom.converter.xhtml.XHTMLConverter;
 

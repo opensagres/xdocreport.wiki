@@ -33,7 +33,8 @@ handlers = java.util.logging.ConsoleHandler
 If [Log4j](http://logging.apache.org/log4j/) jar can be found in the classpath then log4j will be use instead of JUL.
 
 You can configure log4j by simply putting a log4j.xml at the root of the classpath:
-```
+
+```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
 <log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/">
@@ -58,7 +59,8 @@ If [Logback](http://logback.qos.ch/) can be found in the classpath then the It w
 To configure lobback, simply place a file called "logback.xml" at the root of the classpath.
 
 Example:
-```
+
+```xml
 <configuration>
 
   <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">

@@ -10,7 +10,7 @@ Download this converter with :
 
  - maven :
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>org.odftoolkit.odfdom.converter.pdf</artifactId>
@@ -26,7 +26,7 @@ where ${XDOCREPORT_VERSION} is the XDocReport version (ex : 1.0.0).
 
 Here a sample to convert odftoolkit.odfdom.doc.OdfDocument to PDF format : 
 
-```
+```java
 import org.odftoolkit.odfdom.converter.pdf.PdfOptions;
 import org.odftoolkit.odfdom.converter.pdf.PdfConverter;
 
@@ -48,7 +48,7 @@ PdfConverter.getInstance().convert(document, out, options);
 
 ## Font encoding
 
-```
+```java
 // iText during conversion process has to access fonts with proper encoding. Otherwise some
 // diactric characters may be not converted properly (missing from the resulting pdf)
 // The default encoding is unicode, which should be correct for most configurations.
@@ -64,7 +64,7 @@ Customize the creation of font (usefull for Chinese character).
 
 [XDocReport 1.0.4](https://code.google.com/p/xdocreport/wiki/XDocReport104) provides fr.opensagres.xdocreport.itext.extension.**IPdfWriterConfiguration** which gives you the capability to customize the iText PDFWriter. Here a sample which set PDF/A Conformance level : 
 
-```
+```java
 org.odftoolkit.odfdom.converter.pdf.PdfOptions options = new PdfOptions();
 options.setConfiguration( new IPdfWriterConfiguration()
 {
@@ -80,7 +80,8 @@ PdfConverter.getInstance().convert( document, out, options );
 ## Use PdfOptions with IXDocReport#convert
 
 If you wish to use org.odftoolkit.odfdom.converter.pdf.PdfOptions with IXDocReport#convert, you must use fr.opensagres.xdocreport.converter.Options#subOptions like this : 
-```
+
+```java
 org.odftoolkit.odfdom.converter.pdf.PdfOptions pdfOptions = ...
 Options options = Options.getTo(ConverterTypeTo.PDF).via(ConverterTypeVia.ODFDOM).subOptions(pdfOptions);
 

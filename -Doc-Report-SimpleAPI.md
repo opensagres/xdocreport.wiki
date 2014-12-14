@@ -27,7 +27,7 @@ In this case the template report is every time loaded before the report generati
 
 ### Generate report
 
-```
+```java
 // the 3 data used to load template report
 InputStream in = new FileInputStream( new File( "template.docx" ) );
 String templateEngineKind = TemplateEngineKind.Freemarker.name();
@@ -46,7 +46,7 @@ NOTE: In this sample you must add the well docx JARs.
 
 ### Generate report and convert it to PDF/XHTML
 
-```
+```java
 // the 3 data used to load template report
 InputStream in = new FileInputStream( new File( "template.docx" ) );
 String templateEngineKind = TemplateEngineKind.Freemarker.name();
@@ -77,7 +77,7 @@ To use controller, you must create a class which implements the fr.opensagres.xd
 
 Here a sample controller class  : 
 
-```
+```java
 package test;
 
 import java.io.IOException;
@@ -119,7 +119,7 @@ public class ReportLoaderForOneReport
 
 Here a sample which uses the controller class to generate 2 reports : 
 
-```
+```java
 // the 3 data used to load template report
 String reportId = "MyReportId";
 IXDocReportController controller = ReportLoaderForOneReport.INSTANCE;
@@ -139,7 +139,7 @@ XDocReport.generateReport( reportId, controller, context2Map, out2 );
 
 ### = Generate report and convert it to PDF/XHTML =
 
-```
+```java
 // the 3 data used to load template report
 String reportId = "MyReportId";
 IXDocReportController controller = ReportLoaderForOneReport.INSTANCE;
@@ -167,7 +167,7 @@ To use report loader, you must create a class which implements the fr.opensagres
 
 Here a sample report loader class  : 
 
-```
+```java
 package test;
 
 import java.io.IOException;
@@ -224,7 +224,7 @@ public class ReportLoaderForAllReport
 
 Here a sample which uses the report loader class to generate 2 reports : 
 
-```
+```java
 // the 3 data used to load template report
 String reportId = "MyReportId";
 IXDocReportLoader reportLoader = ReportLoaderForAllReport.INSTANCE;
@@ -245,7 +245,7 @@ XDocReport.generateReport( reportId, reportLoader, context2Map, out2 );
 
 ### = Generate report and convert it to PDF/XHTML =
 
-```
+```java
 // the 3 data used to load template report
 String reportId = "MyReportId";
 IXDocReportLoader reportLoader = ReportLoaderForAllReport.INSTANCE;

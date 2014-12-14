@@ -10,7 +10,7 @@ You can find a basic webapp with XDocReport & Spring MVC in the [reporting-webap
 
 ## Maven
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>org.springframework.web.servlet.view.xdocreport</artifactId>
@@ -23,7 +23,7 @@ You can find a basic webapp with XDocReport & Spring MVC in the [reporting-webap
 
 With this support you can write for instance a Spring controller like this :
 
-```
+```java
 @RequestMapping( "/download/docx" )
 public String docxReport( ModelMap model )
 {
@@ -38,7 +38,7 @@ You can see this code in the [MainController.java](https://code.google.com/p/xdo
 
 this method of the controller call a Spring bean with id "docxReport" that you can declare with **org.springframework.web.servlet.view.xdocreport.XDocReportView** like this :
 
-```
+```xml
 <bean id="docxReport"
   class="org.springframework.web.servlet.view.xdocreport.XDocReportView"
   p:url="classpath:DocxProjectWithVelocityList.docx"
@@ -49,7 +49,7 @@ You can see this code in the [xdocreport-views.xml](https://code.google.com/p/xd
 
 ### Generate report and convert to PDF
 
-```
+```java
 @RequestMapping( "/download/pdf2" )
 public String dynamicPdfReport( ModelMap model )
 {
@@ -62,7 +62,7 @@ public String dynamicPdfReport( ModelMap model )
 
 ### FieldsMetadata
 
-```
+```java
 package fr.opensagres.xdocreport.samples.reporting.springmvc.report;
 
 import org.springframework.web.servlet.view.xdocreport.IXDocReportConfiguration;
@@ -87,7 +87,7 @@ public class DocxProjectWithVelocityListConfiguration
 
 And use DocxProjectWithVelocityListConfiguration like this : 
 
-```
+```xml
 <bean id="reportConfiguration"
 class="fr.opensagres.xdocreport.samples.reporting.springmvc.report.DocxProjectWithVelocityListConfiguration" />
 
@@ -106,7 +106,7 @@ In some case, if you wish to modify some behaviour of
 
 For instance you can override XDocReportView#getContentDisposition to return an unique file name instead of using the given reportId : 
 
-```
+```java
 package test;
 
 import javax.servlet.http.HttpServletRequest;
@@ -128,7 +128,7 @@ public class MyMyXDocReportView extends XDocReportView {
 
 and use it in your bean like this : 
 
-```
+```xml
 <bean id="reportConfiguration"
 class="fr.opensagres.xdocreport.samples.reporting.springmvc.report.DocxProjectWithVelocityListConfiguration" />
 

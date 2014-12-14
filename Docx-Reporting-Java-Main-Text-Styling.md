@@ -8,7 +8,7 @@ XDocReport can replace a mergefield from docx report:
 
 [by a value coming from Java context: 
 
-```
+```java
 context.put("comments", "Text coming from Java context.");
 ```
 
@@ -18,7 +18,7 @@ to generate this report :
 
 Since **[XDocReport 0.9.3](XDocReport093)**, XDocReport  provides the capability to style the text of the Java context with some syntax (HTML, Wiki, etc). For instance you can set text as italic and bold with HTML syntax like this :
 
-```
+```java
 context.put("comments", "<p><i>Text</i> coming from <b>Java context</b>.</p>");
 ```
 

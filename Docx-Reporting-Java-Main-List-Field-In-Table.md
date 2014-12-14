@@ -13,7 +13,7 @@ In this case we wish generate Java list of developers in a table :
 
 Create fr.opensagres.xdocreport.samples.docxandvelocity.model.**Developer** class like this :
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.model;
 
 public class Developer {
@@ -56,7 +56,7 @@ The Java List of developers (Developer#getName(), Developer#getLastName(), Devel
 
 Now we can create a Java Main which generate list of Developer with Java List of Developer : 
 
-```
+```java
 // Register developers list
 List<Developer> developers = new ArrayList<Developer>();
 developers.add(new Developer("ZERR", "Angelo", "angelo.zerr@gmail.com"));
@@ -67,7 +67,7 @@ context.put("developers", developers);
 
 NOTE : you can do the same thing without Developer model like this : 
 
-```
+```java
 List<Map<String,String>> developers = new ArrayList<Map<String,String>>();
 Map<String,String> developer1 = new HashMap<String, String>();
 developer1.put("Name", "ZERR");
@@ -84,7 +84,7 @@ context.put("developers", developers);
 
 #foreach or [#list  must be added before the row, to generate this directive automaticly, you must use FieldsMetadata to tell which fields can generate #foreach in a row table : 
 
-```
+```java
 FieldsMetadata metadata = new FieldsMetadata();
 metadata.addFieldAsList("developers.Name");
 metadata.addFieldAsList("developers.LastName");
@@ -93,7 +93,7 @@ report.setFieldsMetadata(metadata);
 ```
 
 Create fr.opensagres.xdocreport.samples.docxandvelocity.*DocxProjectWithVelocityList* class like this :
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity;
 
 import java.io.File;

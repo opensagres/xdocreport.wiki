@@ -2,7 +2,7 @@
 
 This section explains how manage XDocReport in WEB Application with Servlet mode. This mode require to implement fr.opensagres.xdocreport.document.web.**AbstractProcessXDocReportServlet** with 2 methods : 
 
-```
+```java
 /**
  - Returns input stream of the report to load identified with
  - <code>reportId</code>.
@@ -53,7 +53,7 @@ Add the same JARs in your *WEB-INF/lib* explained at [DocxReportingJavaMain#1._A
 
 Create the same Java model explained at [Create Java model section](DocxReportingJavaMain#2._Create_Java_model) : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.model;
 
 public class Project {
@@ -82,7 +82,7 @@ Create the same docx report with MS Word explained at [Design docx report sectio
 
 Create fr.opensagres.xdocreport.samples.docxandvelocity.web.servlet.*MyReportServlet* class like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.web.servlet;
 
 import java.io.IOException;
@@ -130,7 +130,7 @@ You can notice that reportId parameter is used well input stream and populate co
 
 Declare the Servlet in your **web.xml** like this : 
 
-```
+```xml
 <servlet>
   <servlet-name>MyReportServlet</servlet-name>
   <servlet-class>fr.opensagres.xdocreport.samples.docxandvelocity.web.servlet.MyReportServlet</servlet-class>
@@ -155,7 +155,7 @@ The Servlet can be customized with several parameters (init-param) :
 
 Here sample with thoses parameters : 
 
-```
+```xml
 <servlet>
 	<servlet-name>MyReportServlet</servlet-name>
 	<servlet-class>fr.opensagres.xdocreport.samples.docxandvelocity.web.servlet.MyReportServlet</servlet-class>
@@ -227,7 +227,7 @@ To understand [XDocReport Process](XDocReportProcess), you can use **entryName**
 
 Here we display the original entry word/document.xml. To display original entry you must set in the web.xml : 
 
-```
+```xml
 <init-param>
 	<param-name>cacheOriginalDocument</param-name>
 	<param-value>true</param-value>
@@ -238,7 +238,7 @@ Go at
 [http://localhost:8080/docxandvelocity/reportServlet?reportId=DocxProjectWithVelocity.docx&entryName=word/document.xml&processState=original](http://localhost:8080/docxandvelocity/reportServlet?reportId=DocxProjectWithVelocity.docx&entryName=word/document.xml&processState=original)
 
 You will see the following XML which describes Project : $project.Name which is a mergefield : 
-```
+```xml
 <w:p w:rsidR="00971880" w:rsidRPr="00526F78" w:rsidRDefault="00526F78">
 	<w:pPr>
 		<w:rPr>
@@ -291,7 +291,7 @@ Go at
 
 You will see the following XML where you can notive mergefield code doesn't exist : 
 
-```
+```xml
 <w:p w:rsidR="00971880" w:rsidRPr="00526F78" w:rsidRDefault="00526F78">
 	<w:pPr>
 		<w:rPr>
@@ -321,7 +321,7 @@ If you wish replace $projext.Name with XDocReport, go at
 You will see : 
 
 
-```
+```xml
 <w:p w:rsidR="00971880" w:rsidRPr="00526F78" w:rsidRDefault="00526F78">
 	<w:pPr>
 		<w:rPr>
@@ -347,7 +347,7 @@ $project.Name is modified with XDocReport by using Velocity template engine.
 
 To test POST, create the JSP reportSevlet.jsp in your WEB Application with the following form content which contains data model waited by the report, the report id and another parameters like dispatch, processState and entryName : 
 
-```
+```html
 <form name="reportServletForm"
 	action="<%=request.getContextPath()%>/reportServlet" method="post">
 <table>

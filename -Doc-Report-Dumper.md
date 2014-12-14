@@ -102,7 +102,7 @@ Click on Report button will generate the dump.
 
 To generate report, you do like this : 
 
-```
+```java
 IXDocReport report = ...
 IContext context = report.createContext();
 // populate context
@@ -114,7 +114,7 @@ report.process( context, options, out );
 
 To generate the dump report with Java Main : 
 
-```
+```java
 IXDocReport report = ...
 
 // IMPORTANT : cache the original document to use dump.

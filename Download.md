@@ -51,7 +51,8 @@ The preferred method of "using" XDocReport is via Maven artifact repositories. M
 XDocReport **releases** are available on [central Maven Repository](http://search.maven.org/#search|ga|1|xdocreport).
 
 For people who want to use -SNAPSHOT dependencies (non stable). You will have to add :
-```
+
+```xml
 <repository>
 	<id>sonatype</id>
 	<snapshots>
@@ -63,7 +64,7 @@ For people who want to use -SNAPSHOT dependencies (non stable). You will have to
 
 Here a sample pom to download XDocReport 1.0.3-SNAPSHOT : 
 
-```
+```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
@@ -111,7 +112,7 @@ We will use XDOCREPORT_VERSION constant for the XDocReport Version (ex: 1.0.0).
 
 If you wish use MS Word docx : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.document.docx</artifactId>
@@ -122,7 +123,7 @@ If you wish use MS Word docx :
 
 If you wish use MS PowerPoint pptx : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.document.pptx</artifactId>
@@ -132,7 +133,7 @@ If you wish use MS PowerPoint pptx :
 
 If you wish use OpenOffice odt : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.document.odt</artifactId>
@@ -144,7 +145,7 @@ If you wish use OpenOffice odt :
 
 If you wish use Freemarker : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.template.freemarker</artifactId>
@@ -154,7 +155,7 @@ If you wish use Freemarker :
 
 If you wish use Velocity : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.template.velocity</artifactId>
@@ -166,7 +167,7 @@ If you wish use Velocity :
 
 If you wish convert docx 2 PDF/XHTML by using Apache POI + iText : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.converter.docx.xwpf</artifactId>
@@ -176,7 +177,7 @@ If you wish convert docx 2 PDF/XHTML by using Apache POI + iText :
 
 If you wish convert docx 2 PDF/XHTML by using docx4j + XSL-FO and FOP: 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>  <artifactId>fr.opensagres.xdocreport.converter.docx.docx4j</artifactId>
   <version>XDOCREPORT_VERSION</version>
@@ -185,7 +186,7 @@ If you wish convert docx 2 PDF/XHTML by using docx4j + XSL-FO and FOP:
 
 If you wish convert odt 2 PDF/XHTML  : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.converter.odt.odfdom</artifactId>
@@ -197,7 +198,7 @@ If you wish convert odt 2 PDF/XHTML  :
 
 Tools gives you the capability to generate report with Java main command. It is used by xdrtools.bat and xdrtools.sh for the preview feature in the [XDocReport MS Word macro](http://code.google.com/p/xdocreport/wiki/DocxReportingQuickStart) and [XDocReport OOo extension macro](http://code.google.com/p/xdocreport/wiki/ODTReportingQuickStart).
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.document.tools</artifactId>
@@ -209,7 +210,7 @@ Tools gives you the capability to generate report with Java main command. It is 
 
 API : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.remoting.resources</artifactId>
@@ -219,7 +220,7 @@ API :
 
 JAX-RS/JAX-WS Client : 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.remoting.resources.services.client</artifactId>
@@ -229,7 +230,7 @@ JAX-RS/JAX-WS Client :
 
 JAX-RS/JAX-WS Server: 
 
-```
+```xml
 <dependency>
   <groupId>fr.opensagres.xdocreport</groupId>
   <artifactId>fr.opensagres.xdocreport.remoting.resources.services.server</artifactId>

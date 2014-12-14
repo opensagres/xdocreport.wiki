@@ -26,7 +26,7 @@ Add the same JARs in your *WEB-INF/lib* explained at [DocxReportingJavaMain#1._A
 
 Create the same Java model explained at [Create Java model section](DocxReportingJavaMain#2._Create_Java_model) : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.model;
 
 public class Project {
@@ -55,7 +55,7 @@ Create the same docx report with MS Word explained at [Design docx report sectio
 
 Create fr.opensagres.xdocreport.samples.docxandvelocity.web.dispatcher.*DocxProjectWithVelocityController* like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.web.dispatcher;
 
 import java.io.InputStream;
@@ -104,7 +104,7 @@ This controller manage the *DocxProjectWithVelocity.docx* report to load it, set
 
 At this step, teh below controller must be registered in a dispatcher. To do that, create fr.opensagres.xdocreport.samples.docxandvelocity.web.dispatcher.*MyDispatcher* like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.docxandvelocity.web.dispatcher;
 
 import fr.opensagres.xdocreport.document.dispatcher.BasicXDocReportDispatcher;
@@ -123,7 +123,7 @@ public class MyDispatcher extends BasicXDocReportDispatcher<IXDocReportWEBContro
 
 At this step, the dispatcher must be registered to the fr.opensagres.xdocreport.document.web.dispatcher.*ProcessDispatcher* servlet. To do that, add this servlet declaration in your web.xml : 
 
-```
+```xml
 <servlet>
   <servlet-name>MyDispatcherReportServlet</servlet-name>
   <servlet-class>fr.opensagres.xdocreport.document.web.dispatcher.ProcessDispatcherXDocReportServlet</servlet-class>
@@ -159,7 +159,7 @@ To test GET URLs, please go at [GET URLs Servlet mode](DocxReportingWEBApplicati
 
 To test POST, create the JSP **reportDispatcher.jsp** in your WEB Application with the following form content which contains data model waited by the report, the report id and another parameters like dispatch, processState and entryName : 
 
-```
+```html
 <form name="reportDispatcherForm"
 	action="<%=request.getContextPath()%>/reportDispatcher" method="post">
 <table>
