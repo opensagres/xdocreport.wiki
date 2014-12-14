@@ -11,7 +11,7 @@
 
 Here a scheme which show you XDocReport processes to generate report from ODT file : 
 
-[# XDocReport in Action
+# XDocReport in Action
 
 You can try and play with XDocReport in the online 
 
