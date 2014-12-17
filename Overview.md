@@ -56,7 +56,7 @@ Imagine you have ODTHelloWordWithVelocity.odt which contains :
 
 {{{Hello $name!}}}
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTHelloWordWithVelocity.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTHelloWordWithVelocityProcess.png])
+[https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity.png](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocityProcess.png])
 
 Use this code : 
 
