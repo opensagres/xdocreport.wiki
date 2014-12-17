@@ -13,7 +13,7 @@ context.put("project", project);
 
 After report process we will generate the document _DocxProjectWithVelocity_Out.docx_ : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png))
 
 Steps section are : 
 
@@ -113,7 +113,7 @@ At this step you can create your docx report with MS Word with the content :
 Project: $project.Name
 ```
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_AddJARs.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_AddJARs.png))
 
 For the field to replace *$project.Name*, **DON'T type directly the field**  in your document otherwise you could have some troubles because MS Word escape your content. 
 
@@ -182,7 +182,7 @@ Your Eclipse project looks like this :
 
 [Run *DocxProjectWithVelocity* Java class and *DocxProjectWithVelocity_Out.docx* will be generated in your project home : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WorkspaceOut.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Workspace.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WorkspaceOut.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Workspace.png))
 
 If you open  **DocxProjectWithVelocity_Out.docx** you will see : 
 
@@ -208,7 +208,7 @@ import fr.opensagres.xdocreport.template.TemplateEngineKind;
 
 public class DocxProjectWithVelocityTestPerf {
 
-	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Out.png]) args) {
+	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Out.png)) args) {
 		try {
 
 			String reportId = "MyId";

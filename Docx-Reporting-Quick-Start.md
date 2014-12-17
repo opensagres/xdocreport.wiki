@@ -14,7 +14,7 @@ In this section we will design the following docx report by using the MS Word **
 
 [We will preview with MS Word *XDocReport.dotm* macro and generate with Java main this docx : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroOverview2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroOverview1.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroOverview2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroOverview1.png))
 
 # XDocReport Tools
 
@@ -32,7 +32,7 @@ Download this zip, and unzip it in a folder (in this section, zip is unzipped to
 
 Create you a Java Project with your favorite IDE and copy/paste the JARs from the *lib* folder (coming from thz zip) to your Java Project and add JARs in your classpath. In this section *xdocreport-quickstart-docx* Eclipse Java project is created : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_EclipseProjectLib.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_UnzipTools.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_EclipseProjectLib.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_UnzipTools.png))
 
 ## Java Model
 
@@ -127,7 +127,7 @@ public class GenerateXMLFields {
 
 If you run the Java main and you refresh your Eclipse Project, *project.fields.xml* is generated: 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_GenerateXMLFields.png](])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_GenerateXMLFields.png)(])
 
 Here the content of the project.fields.xml : 
 
@@ -157,7 +157,7 @@ At this step we can *design the docx report with the MS Word XDocReport.dotm* by
 
 By default MS Word forbid to execute Macro, so if you open *XDocReport.dotm* with MS Word you will able to not to execute the macro. You have several means to fix this problem. The easy mean is to copy/paste the *macro/XDocReport.dotm* in the *STARTUP* folder of MS Word *C:\Documents and Settings\$USER_NAME\Application Data\Microsoft\Word\STARTUP* where *$USER_NAME* is your Windows user : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_CopyMacroToSTARTUP.png](CDATA[]]></description>)
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_CopyMacroToSTARTUP.png)(CDATA[]]></description>)
 
 Close your MS Word if it is opened and reopen it (no need to open the XDocReport.dotm). When MS Word opens, it loads macros comming from the **STARTUP** folder. When your MS Word will be open you will see the following **XDocReport menu** : 
 
@@ -173,25 +173,25 @@ The configuration of the MS Word *XDocReport.dotm* must be done for :
 The fields dialog display in a treeview the fields coming from 
 *xxx.fields.xml* files. You must configure the directory which contains those files. In our case we have one file *project.fields.xml* in our Eclipse Project *xdocreport-quickstart-docx*. Click on *Settings* button of *Design* category : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_DesignSettingsMenu.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroXDocReportMenu.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_DesignSettingsMenu.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroXDocReportMenu.png))
 
 and **select the directory which contains the project.fields.xml** and click on **Save** button. If the directory is correct, you will see this message: 
 
 [If you click on *Fields* button of *Design* category :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_DesignFieldsMenu.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroFieldsSettings.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_DesignFieldsMenu.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroFieldsSettings.png))
 
 the fields dialog opens and treeview is populated with fields coming from the **project.fields.xml** : 
 
 [### = Preview/Settings =
 
-Since [http://code.google.com/p/xdocreport/wiki/XDocReport095 XDocReport 0.9.5](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroFieldsDialog.png]), XDocReport provides the capability to generate a report with **Java command** by calling fr.opensagres.xdocreport.document.tools.**Main** class. The preview feature use this Java command by calling the **xdrtools.bat** which call fr.opensagres.xdocreport.document.tools.**Main**. 
+Since [http://code.google.com/p/xdocreport/wiki/XDocReport095 XDocReport 0.9.5](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroFieldsDialog.png)), XDocReport provides the capability to generate a report with **Java command** by calling fr.opensagres.xdocreport.document.tools.**Main** class. The preview feature use this Java command by calling the **xdrtools.bat** which call fr.opensagres.xdocreport.document.tools.**Main**. 
 
 So you must **configure the directory which contains** the **xdrtools.bat**. To do that, click on **Settings** button of **Preview** category : 
 
 [and *select the directory which contains* the *xdrtools.bat* and click on *Save* button. If the directory is correct, you will see this message:  
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroPreviewSettings.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_PreviewSettingsMenu.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroPreviewSettings.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_PreviewSettingsMenu.png))
 
 ## Design docx with Fields Dialog
 
@@ -203,15 +203,15 @@ If you wish insert a field to replace (mergefield is used), **double click on th
 
 [### Insert Field List in a Table
 
-If you wish generate table from a Java List, you must mark the fiels name as "list" with FieldsMetadata (see [http://code.google.com/p/xdocreport/wiki/DocxReportingJavaMainListFieldInTable here](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertField.png]) for more information. Here **developers.Mail** is marked as **list**, so you can insert directly the **developers.Mail** in a **table cell** like a simple field that we have done below (Insert Field section).
+If you wish generate table from a Java List, you must mark the fiels name as "list" with FieldsMetadata (see [http://code.google.com/p/xdocreport/wiki/DocxReportingJavaMainListFieldInTable here](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertField.png)) for more information. Here **developers.Mail** is marked as **list**, so you can insert directly the **developers.Mail** in a **table cell** like a simple field that we have done below (Insert Field section).
 
 [### Insert Field List in a Paragraph
 
-You can manage loop for fields anywhere (see [http://code.google.com/p/xdocreport/wiki/DocxReportingJavaMainListFieldAnywhere here](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertListFieldInTable.png]) for more information). To do that,select fields marked as list and click on "Insert List" button : 
+You can manage loop for fields anywhere (see [http://code.google.com/p/xdocreport/wiki/DocxReportingJavaMainListFieldAnywhere here](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertListFieldInTable.png)) for more information). To do that,select fields marked as list and click on "Insert List" button : 
 
 [the List Dialog opens and you can change the item name list if you want. The dialog preview the 3 mergefield which will be added (start loop + body loop+end loop) : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroInsertListFieldInPargraph2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertListFieldInPargraph1.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroInsertListFieldInPargraph2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertListFieldInPargraph1.png))
 
 If you click on OK button, **3 mergefields will be added** (start loop + body loop+end loop) : 
 
@@ -219,13 +219,13 @@ If you click on OK button, **3 mergefields will be added** (start loop + body lo
 
 When you are designing your docx, it's possible to *preview the result of the generated docx*. To do that, click on *Preview* button to open the preview generated docx:
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroPreview1.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertListFieldInPargraph3.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroPreview1.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertListFieldInPargraph3.png))
 
 As you can notice, mergefields are replaced with some values. Those values comes from a JSON file. If you go at to the folder which contains the **project.fields.xml**, you will see that there is **project.fields.xml-data** which appears : 
 
 [This folder contains the data of the *project.fields.xml* (each xxx.fields.xml are a data folder which is named with xxx.fields.xml-data). If you go to the *project.fields.xml-data*  folder you will see the *default.json" file which was generated by the fr.opensagres.xdocreport.document.tools.*Main* class by using the XML fields file *project.fields.xml* :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroPreview3.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroPreview2.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroPreview3.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroPreview2.png))
 
 This JSON files emulate your data coming from Java Model. If you edit the project.fields.xml-data/**default.json** you will see the JSON data which is used by the macro for the preview : 
 
@@ -327,7 +327,7 @@ The XDocReport.dotm is enable to display in a dialog box the stack trace of the 
 
 in your Docx : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_ErrorPreview1.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroPreview4.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_ErrorPreview1.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroPreview4.png))
 
 If you click on Preview menu, the popup dialog with error appears with stack trace thrown by Velocity : 
 
@@ -359,7 +359,7 @@ import fr.opensagres.xdocreport.template.formatter.FieldsMetadata;
 
 public class GenerateDocxReport {
 
-	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_ErrorPreview2.png]) args) throws IOException,
+	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_ErrorPreview2.png)) args) throws IOException,
 			XDocReportException {
 		// 1) Load Docx file by filling Velocity template engine and cache
 		// it to the registry
@@ -400,4 +400,4 @@ public class GenerateDocxReport {
 
 If you run this Java Main, it will generate you the docx **project_out.docx** in the **xdocreport-quickstart-docx** folder:
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroOverview2.png]
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroOverview2.png)

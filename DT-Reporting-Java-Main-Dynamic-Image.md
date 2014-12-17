@@ -11,23 +11,23 @@ In this section we will design a ODT document with a "template" dynamic image li
 
 [After report generation, the "template" dynamic image 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/template.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocityAndImage.png].).
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/template.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocityAndImage.png).).
 
 will be replaced with a real logo image : 
 
 [to generate this report : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityAndImage_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png].).
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityAndImage_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png).).
 
 ## Design ODT Dynamic Image
 
 Insert a template image (ex: [: 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityAndImage.png](http://wiki.xdocreport.googlecode.com/git/screenshots/template.png])).
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityAndImage.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png))).
 
 and set the image name with **logo**:
 
-[If you don't know how to do that, please read [ODTDesignReport#Manage_Dynamic_Image Manage Dynamic Image](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateDynamicImage5.png]) section.
+[If you don't know how to do that, please read [ODTDesignReport#Manage_Dynamic_Image Manage Dynamic Image](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateDynamicImage5.png)) section.
 
 ## Create ODTProjectWithVelocityAndImage
 
@@ -112,7 +112,7 @@ public class ODTProjectWithVelocityAndImage {
 
 Run *ODTProjectWithVelocityAndImage* Java class and *ODTProjectWithVelocityAndImage_Out.ODT* will be generated in your project home : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityAndImage_Out.png](]).
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityAndImage_Out.png)(]).
 
 # IImageProvider
 
@@ -195,7 +195,7 @@ context.put("logo", logo);
 
 The generated report display the logo with the "template" size: 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTDynamicImageTemplateSize.png](http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTDynamicImageTemplateSize.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png))
 
 ## Use the original image size
 
@@ -230,7 +230,7 @@ context.put("forcedSizeLogo", forcedSizeLogo);
 
 The generated report display the logo with the forced size: 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTDynamicImageForcedSize.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTDynamicImageOriginalSize.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTDynamicImageForcedSize.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTDynamicImageOriginalSize.png))
 
 ## Set a width and compute the height
 
@@ -262,7 +262,7 @@ otherwise the height will not be computed and will use the "template" image heig
 
 # Optional Image
 
-Since *[XDocReport097 XDocReport 0.9.7](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTDynamicImageRatioSize.png])*, it's possible to manage **optional image**. Optional image means that:
+Since *[XDocReport097 XDocReport 0.9.7](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTDynamicImageRatioSize.png))*, it's possible to manage **optional image**. Optional image means that:
 
   - the IImageProvider **field is null** (ex : the image provider is not putted in the context).
   - the IImageProvider **field is NOT null** but it returns a **null stream image**.
@@ -276,7 +276,7 @@ Imagine you have logo image template like this :
  - throws an error and break the report generation :
 
 ```
-Caused by: fr.opensagres.xdocreport.core.XDocReportException: Image provider for field [logo](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTDynamicImageImageTemplate.png]) cannot be null!
+Caused by: fr.opensagres.xdocreport.core.XDocReportException: Image provider for field [logo](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTDynamicImageImageTemplate.png)) cannot be null!
 	at fr.opensagres.xdocreport.document.images.AbstractImageRegistry.processNullImage(AbstractImageRegistry.java:106)
 ```
 
@@ -284,7 +284,7 @@ Caused by: fr.opensagres.xdocreport.core.XDocReportException: Image provider for
 
 [- keep the "image" template in the generated report :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTDynamicImageImageTemplate.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTDynamicImageRemoveImageTemplate.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTDynamicImageImageTemplate.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTDynamicImageRemoveImageTemplate.png))
 
 Those 3 behaviours can be managed by using the following enum : 
 

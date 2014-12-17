@@ -47,7 +47,7 @@ The Java List of developers (Developer#getName(), Developer#getLastName(), Devel
  - $developers.LastName
  - $developers.Mail
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityList.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityList.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png))
 
 Save your document with name **DocxProjectWithVelocityList.docx** in the package **fr.opensagres.xdocreport.samples.docxandvelocity.web.servlet**.
 
@@ -159,7 +159,7 @@ It generate report like this :
 
 [### POST URLs
 
-To test POST URLs you can modify the JSP [DocxReportingWEBApplicationServlet#POST_URLs reportServlet.jsp](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png]) by adding nbDeveloppers combo and the new reportId DocxProjectWithVelocityList.docx in the reportId combo : 
+To test POST URLs you can modify the JSP [DocxReportingWEBApplicationServlet#POST_URLs reportServlet.jsp](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png)) by adding nbDeveloppers combo and the new reportId DocxProjectWithVelocityList.docx in the reportId combo : 
 
 ```html
 <form name="reportServletForm"
@@ -231,4 +231,4 @@ If you go at [http://localhost:8080/docxandvelocity/reportServlet.jsp](http://lo
 
 [and generate with OK button this report : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormServletList.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormServletList.png))

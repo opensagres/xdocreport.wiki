@@ -7,7 +7,7 @@ Set exactly the #foreach, [for table row in the document is impossible. To manag
 
 In this case we wish generate Java list of developers in a table : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityList_Out.png](#list)
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityList_Out.png)(#list)
 
 ## 1.1 Create Java model - Developer
 
@@ -114,7 +114,7 @@ import fr.opensagres.xdocreport.template.formatter.FieldsMetadata;
 
 public class ODTProjectWithVelocityList {
 
-	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocityList.png]) args) {
+	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocityList.png)) args) {
 		try {
 			// 1) Load ODT file by filling Velocity template engine and cache
 			// it to the registry
@@ -159,4 +159,4 @@ public class ODTProjectWithVelocityList {
 
 Run **ODTProjectWithVelocityList** Java class and **ODTProjectWithVelocityList_Out.odt** will be generated in your project home : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityList_Out.png]
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocityList_Out.png)

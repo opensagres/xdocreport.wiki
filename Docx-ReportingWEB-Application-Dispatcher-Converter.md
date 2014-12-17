@@ -13,7 +13,7 @@ where docx report is :
 
 [will generate this PDF : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png))
 
 # 1. Add XDocReport JARs
 
@@ -44,7 +44,7 @@ If you go at URL [http://localhost:8080/docxandvelocity-converter/reportDispatch
 
 This URL generate this docx : 
 
-[To convert this generated report docx 2 another format, you must just add HTTP parameter converter with converter id. For instance if you wish convert the generated report 2 PDF (via IText) go at the URL [http://localhost:8080/docxandvelocity-converter/reportDispatcher?reportId=DocxProjectWithVelocity.docx&name=XDocReport&converter=PDF_XWPF http://localhost:8080/docxandvelocity-converter/reportDispatcher?reportId=DocxProjectWithVelocity.docx&name=XDocReport&converter=PDF_XWPF](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Out.png])
+[To convert this generated report docx 2 another format, you must just add HTTP parameter converter with converter id. For instance if you wish convert the generated report 2 PDF (via IText) go at the URL [http://localhost:8080/docxandvelocity-converter/reportDispatcher?reportId=DocxProjectWithVelocity.docx&name=XDocReport&converter=PDF_XWPF http://localhost:8080/docxandvelocity-converter/reportDispatcher?reportId=DocxProjectWithVelocity.docx&name=XDocReport&converter=PDF_XWPF](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Out.png))
 
 This URL generate this PDF : 
 
@@ -52,7 +52,7 @@ This URL generate this PDF :
 
 ## POST URLs
 
-You can modify the [DocxReportingWEBApplicationDispatcher#POST_URLs reportDispatcher.jsp](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png]) to add HTML combo converter : 
+You can modify the [DocxReportingWEBApplicationDispatcher#POST_URLs reportDispatcher.jsp](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png)) to add HTML combo converter : 
 
 ```html
 <!--  converter HTTP parameter -->
@@ -147,4 +147,4 @@ If you go at [http://localhost:8080/docxandvelocity-converter/reportDispatcher.j
 
 [You can select "2 PDF via IText" converter and click on OK button to generate the PDF : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormConverterDispatcher.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormConverterDispatcher.png))

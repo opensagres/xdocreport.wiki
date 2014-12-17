@@ -8,7 +8,7 @@ However [[Docx Reporting Java Main List Field In Table|Loop for fields in table 
 
 [- manage *a table in a loop* (ex : loop for developers and generate a table to display roles per developer):
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxAdvancedTableTableInLoop.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableOddEven.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxAdvancedTableTableInLoop.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableOddEven.png))
 
 Advanced Table is the mean where you write loop script (Freemarker, Velocity) in the report. This mean is more powerful than [[Docx Reporting Java Main List Field In Table|FieldsMetadata]] but more complex to write (this mean is not for a secretary).
 
@@ -97,7 +97,7 @@ If you wish generate **simple table row** of Developer (without FieldsMetadata) 
 
 [You must write this report if you wish use Velocity : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxAdvancedTableSimpleTableReport.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableSimpleTable.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxAdvancedTableSimpleTableReport.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableSimpleTable.png))
 
 Here Velocity scripts used in this sample :
  
@@ -143,7 +143,7 @@ ${d.name}         | ${d.lastName}   |  ${d.mail}
 
 If you wish generate *odd/even color for table row* of Developer : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxAdvancedTableOddEven.png](/#list])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxAdvancedTableOddEven.png)(/#list])
 
 The table contains 2 rows (a blue and white row) which are displayed or not according the row index.
 
@@ -186,7 +186,7 @@ Here Freemarker scripts used in this sample :
  
 ```
 ------------------------------------------------------------------------
-@before-row[#list developers as d](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableOddEvenReport.png]) [d_index % 2 == 0](#if) | ${d.lastName}   | ${d.mail}
+@before-row[#list developers as d](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableOddEvenReport.png)) [d_index % 2 == 0](#if) | ${d.lastName}   | ${d.mail}
 ${d.name}                                                 |                 |
 @after-row[|                 |
 ------------------------------------------------------------------------
@@ -217,7 +217,7 @@ ${d.name}         | ${d.lastName}   |  ${d.mail}
 
 If you wish generate  *a table in a loop* (ex : loop for developers and generate a table to display roles per developer) : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxAdvancedTableTableInLoop.png](/#list])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxAdvancedTableTableInLoop.png)(/#list])
 
 You must write this report if you wish use Velocity : 
 
@@ -267,7 +267,7 @@ $r.Name
 Here Freemarker scripts used in this sample :
  
 ```
-[#list developers as d](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableTableInLoopReport.png])
+[#list developers as d](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableTableInLoopReport.png))
 
 Identity
 Name : ${d.name}

@@ -9,7 +9,7 @@ Since [XDocReport 0.9.5](http://code.google.com/p/xdocreport/wiki/XDocReport095)
 
 [- preview the result of the odt report :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTReportingQuickStart_MacroOverview2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTReportingQuickStart_MacroOverview1.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTReportingQuickStart_MacroOverview2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTReportingQuickStart_MacroOverview1.png))
 
 XDocReport 0.9.5 provides Tools to generate XML Fields and generate reporting from a Java Main. Those tools are used in the MS Word macro **XDocReport.dotm**.
 

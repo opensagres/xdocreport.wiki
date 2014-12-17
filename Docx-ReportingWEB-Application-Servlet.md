@@ -47,7 +47,7 @@ Here screen of the Dynamic WEB Eclipse Project (if you are using Eclipse WTP) th
 
 [# 1. Add XDocReport JARs
 
-Add the same JARs in your *WEB-INF/lib* explained at [DocxReportingJavaMain#1._Add_XDocReport_JARs Java Main section](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeWorkspace.png]).
+Add the same JARs in your *WEB-INF/lib* explained at [DocxReportingJavaMain#1._Add_XDocReport_JARs Java Main section](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeWorkspace.png)).
 
 # 2. Create Java model
 
@@ -124,7 +124,7 @@ public class MyReportServlet extends
 }
 ```
 
-You can notice that reportId parameter is used well input stream and populate context according the reportId. When you will add new report, you will add some code to manage that and servlet code will grow. To avoid that, XDocReport suggest you to use [DocxReportingWEBApplicationDispatcher Dispatcher mode](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png]).
+You can notice that reportId parameter is used well input stream and populate context according the reportId. When you will add new report, you will add some code to manage that and servlet code will grow. To avoid that, XDocReport suggest you to use [DocxReportingWEBApplicationDispatcher Dispatcher mode](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png)).
 
 # 5. Declare Servlet in web.xml
 
@@ -207,7 +207,7 @@ Here we wish replace $project.Name with XDocReport value (name HTTP parameter). 
 
 [And if you open the generated docx you will see : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBDownload1.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBDownload1.png))
 
 Note : this URL is the same like dispatch=download and processState=generated: 
 
@@ -398,4 +398,4 @@ To test POST, create the JSP reportSevlet.jsp in your WEB Application with the f
 
 If you go at [http://localhost:8080/docxandvelocity/reportServlet.jsp](http://localhost:8080/docxandvelocity/reportServlet.jsp) you will see this form : 
 
-[Now you can play with differents parameters explained in the [#GET_URLs GET URLs](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormServlet.png]) section.
+[Now you can play with differents parameters explained in the [#GET_URLs GET URLs](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormServlet.png)) section.

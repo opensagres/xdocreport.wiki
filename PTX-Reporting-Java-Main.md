@@ -15,7 +15,7 @@ context.put("project", project);
 
 After report process we will generate the document _PPTXProjectWithVelocity_Out.pptx_ : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/PPTXProjectWithVelocity_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/PPTXProjectWithVelocity.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/PPTXProjectWithVelocity_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/PPTXProjectWithVelocity.png))
 
 Steps section are : 
 
@@ -143,7 +143,7 @@ import fr.opensagres.xdocreport.template.TemplateEngineKind;
 
 public class PPTXProjectWithVelocity {
 
-  public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/PPTXProjectWithVelocity.png]) args) {
+  public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/PPTXProjectWithVelocity.png)) args) {
     try {
       // 1) Load PPTX file by filling Velocity template engine and cache it to the registry
       InputStream in = PPTXProjectWithVelocity.class.getResourceAsStream("PPTXProjectWithVelocity.pptx");
@@ -171,7 +171,7 @@ Your Eclipse project looks like this :
 
 [Run *PPTXProjectWithVelocity* Java class and *PPTXProjectWithVelocity_Out.pptx* will be generated in your project home : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/PPTXProjectWithVelocity_WorkspaceOut.png](http://wiki.xdocreport.googlecode.com/git/screenshots/PPTXProjectWithVelocity_Workspace.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/PPTXProjectWithVelocity_WorkspaceOut.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/PPTXProjectWithVelocity_Workspace.png))
 
 If you open  **PPTXProjectWithVelocity_Out.pptx** you will see : 
 
@@ -197,7 +197,7 @@ import fr.opensagres.xdocreport.template.TemplateEngineKind;
 
 public class PPTXProjectWithVelocityTestPerf {
 
-	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/PPTXProjectWithVelocity_Out.png]) args) {
+	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/PPTXProjectWithVelocity_Out.png)) args) {
 		try {
 
 			String reportId = "MyId";

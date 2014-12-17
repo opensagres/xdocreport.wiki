@@ -65,7 +65,7 @@ openFile
 
 Now, go to install maven plugin simply using the eclipse market place, from Main menu *Help -> Eclipse market place ... *. Into find field enter "m2eclipse" and select "Maven Integration for Eclipse" plugin by Sonatype Inc. and click on "install".  Install plugin and restart environment. 
 
-[http://xdocreport.googlecode.com/svn/wiki/screenshots/HowToBuildXDocReport_m2eclipse_marketplace.png](http://wiki.eclipse.org/Eclipse.ini])
+[http://xdocreport.googlecode.com/svn/wiki/screenshots/HowToBuildXDocReport_m2eclipse_marketplace.png)(http://wiki.eclipse.org/Eclipse.ini])
 
 ## 2. Checkout of XDocReport source codes from Git repository
 
@@ -92,14 +92,14 @@ Clique on the "Clone..." button
 The following dialog displays:
 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_4.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_2.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_4.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_2.png))
 
 Here is how to get the location URI:
 
 Open a web browser and go to [If you're not already signed in, just click on the following signin link and proceed.
 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_5.png](http://code.google.com/p/xdocreport/source/checkout])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_5.png)(http://code.google.com/p/xdocreport/source/checkout])
 
 
 The URI with your login as a prefix will be shown.
@@ -111,7 +111,7 @@ The URI with your login as a prefix will be shown.
 
 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_7.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_6.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_7.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_6.png))
 
 
 To complete this dialog box you'll need to fill your password in the password field.
@@ -125,7 +125,7 @@ Click on the "googlecode.com password." link.
 
 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_9.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_8.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_9.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_8.png))
 
 Copy and paste it on the password field in the still open Eclipse dialog box.
 
@@ -133,7 +133,7 @@ Copy and paste it on the password field in the still open Eclipse dialog box.
 
 [Then click on the "Next" button
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_11.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_10.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_11.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_10.png))
 
 
 Be sure "master" is checked and click on "Next" again
@@ -147,15 +147,15 @@ Click on the "Next" button.
 
 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_13.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_12.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_13.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_12.png))
 
-[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_15.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_14.png])
+[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_15.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_14.png))
 
-[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_17.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_16.png])
+[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_17.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_16.png))
 
 ### Import source codes as Maven projects
 
-[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ImportMvnProjectXDocreport_2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ImportMvnProjectXDocreport_1.png])
+[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ImportMvnProjectXDocreport_2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportMvnProjectXDocreport_1.png))
 
 [## 3. Build the source codes
 
@@ -165,7 +165,7 @@ After the downloading of all source codes, into project can be much more problem
 
 The problem is of project when you use a jdk greater than 1.5, in that case you should enable the JDK Compliance. Click with right mouse button on project and select properties from context menu. In "_Java Compiler_" enable the compliance with 1.5 jvm. Apply and rebuild project. In my case, I do this for all projects into workspace.
 
-[http://xdocreport.googlecode.com/svn/wiki/screenshots/HowToBuildXDocReport_jvm_15_compliance.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ImportMvnProjectXDocreport_3.png])
+[http://xdocreport.googlecode.com/svn/wiki/screenshots/HowToBuildXDocReport_jvm_15_compliance.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportMvnProjectXDocreport_3.png))
 
 ### XSL validation problem
 
@@ -180,7 +180,7 @@ Go on properties of both projects ** Right click mouse button on project -> prop
 
 ## 4. Execution of a simple example
 
-To test samples you must clone the samples git repository [http://code.google.com/p/xdocreport/source/checkout?repo=samples http://code.google.com/p/xdocreport/source/checkout?repo=samples](http://xdocreport.googlecode.com/svn/wiki/screenshots/HowToBuildXDocReport_xsl_validation.png]).
+To test samples you must clone the samples git repository [http://code.google.com/p/xdocreport/source/checkout?repo=samples http://code.google.com/p/xdocreport/source/checkout?repo=samples](http://xdocreport.googlecode.com/svn/wiki/screenshots/HowToBuildXDocReport_xsl_validation.png)).
 
 Developers of xdocreport library provides many examples to run for start with understanding of source codes.
 
@@ -190,6 +190,6 @@ Open ** xdocreport.examples project ** and in source folder * src/main/java/fr.o
 
 This example replace modify the input docx template replacing the ${name} tag with the name "world". After the running of code, you can refresh the project to show the "out" folder with output of processing.
 
-[http://xdocreport.googlecode.com/svn/wiki/screenshots/HowToBuildXDocReport_docx_helloworld.png]
+[http://xdocreport.googlecode.com/svn/wiki/screenshots/HowToBuildXDocReport_docx_helloworld.png)
 
 ## 5. How to package XDocReport and export in jar files

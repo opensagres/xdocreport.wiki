@@ -13,7 +13,7 @@ context.put("project", project);
 
 After report process we will generate the document _ODTProjectWithVelocity_Out.odt_ : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocity_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocity.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocity_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocity.png))
 
 Steps section are : 
 
@@ -111,7 +111,7 @@ At this step you can create your odt report with OpenOffice with the content :
 
 `Project: $project.Name`
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocity.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocity_AddJARs.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocity.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocity_AddJARs.png))
 
 For the field to replace *$project.Name*, it is advice to use MergeField (Champs de fusion) and not to type directly *$project.Name* in your documentation (TODO : explain why).
 
@@ -167,13 +167,13 @@ public class ODTProjectWithVelocity {
 
 Your Eclipse project looks like this : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocity_Workspace.png](])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocity_Workspace.png)(])
 
 Run **ODTProjectWithVelocity** Java class and **ODTProjectWithVelocity_Out.odt** will be generated in your project home : 
 
 [If you open  *ODTProjectWithVelocity_Out.odt* you will see : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocity_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocity_WorkspaceOut.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTProjectWithVelocity_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocity_WorkspaceOut.png))
 
 # More features
 

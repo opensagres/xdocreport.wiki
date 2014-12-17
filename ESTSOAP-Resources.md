@@ -12,7 +12,7 @@ The online WebApp demo at http://xdocreport.opensagres.cloudbees.net/processRepo
 
 [If you use OOo extension, and you connect to the REST Service with the URL http://xdocreport.opensagres.cloudbees.net/cxf you will see the list of ODT/Docx used in the WebApp demo in the Ooo dialog : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/OooRESTDownload.png](http://wiki.xdocreport.googlecode.com/git/screenshots/WebAppDemoTemplateList.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/OooRESTDownload.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/WebAppDemoTemplateList.png))
 
 With this dialog, you can connect to a "cloud" repository and :
 

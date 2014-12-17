@@ -56,7 +56,7 @@ Imagine you have ODTHelloWordWithVelocity.odt which contains :
 
 {{{Hello $name!}}}
 
-[https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity.png]
+[https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity.png)
 
 ![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocityProcess.png)
 
@@ -80,7 +80,7 @@ This sample generate the ODTHelloWordWithVelocity_Out.odt report with this conte
 
 {{{Hello world!}}}
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity_Out.png]
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity_Out.png)
 
 ## Converter
 

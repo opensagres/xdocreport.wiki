@@ -8,9 +8,9 @@ However [Loop for fields in table row with FieldsMetadata](ODTReportingJavaMainL
 
  - manage a **[color for odd/even row](#Manage_a_color_for_odd/even_row)** in a table :
 
-[- manage *[#Manage_a_table_in_a_loop a table in a loop](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableOddEven.png])* (ex : loop for developers and generate a table to display roles per developer):
+[- manage *[#Manage_a_table_in_a_loop a table in a loop](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableOddEven.png))* (ex : loop for developers and generate a table to display roles per developer):
 
-[Advanced Table is the mean where you write loop script (Freemarker, Velocity) in the report. This mean is more powerful than [ODTReportingJavaMainListFieldInTable FieldsMetadata](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableTableInLoop.png]) but more complex to write because you must learn Freemarker or Velocity.
+[Advanced Table is the mean where you write loop script (Freemarker, Velocity) in the report. This mean is more powerful than [ODTReportingJavaMainListFieldInTable FieldsMetadata](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableTableInLoop.png)) but more complex to write because you must learn Freemarker or Velocity.
 
 [Loop for fields in table row with script](ODTReportingJavaMainListFieldAdvancedTable) is the **better solution for a developer** who wish design the report by customizing the table.
 
@@ -99,7 +99,7 @@ If you wish generate **simple table row** of Developer (without FieldsMetadata) 
 
 [You must write this report if you wish use Velocity : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableSimpleTableReport.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableSimpleTable.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableSimpleTableReport.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableSimpleTable.png))
 
 Here Velocity scripts used in this sample :
  
@@ -145,7 +145,7 @@ ${d.name}         | ${d.lastName}   |  ${d.mail}
 
 If you wish generate *odd/even color for table row* of Developer : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableOddEven.png](/#list])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableOddEven.png)(/#list])
 
 The table contains 2 rows (a blue and white row) which are displayed or not according the row index.
 
@@ -188,7 +188,7 @@ Here Freemarker scripts used in this sample :
  
 ```
 ------------------------------------------------------------------------
-@before-row[#list developers as d](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableOddEvenReport.png]) [d_index % 2 == 0](#if) | ${d.lastName}   | ${d.mail}
+@before-row[#list developers as d](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableOddEvenReport.png)) [d_index % 2 == 0](#if) | ${d.lastName}   | ${d.mail}
 ${d.name}                                                 |                 |
 @after-row[|                 |
 ------------------------------------------------------------------------
@@ -219,7 +219,7 @@ ${d.name}         | ${d.lastName}   |  ${d.mail}
 
 If you wish generate  *a table in a loop* (ex : loop for developers and generate a table to display roles per developer) : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableTableInLoop.png](/#list])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableTableInLoop.png)(/#list])
 
 You must write this report if you wish use Velocity : 
 
@@ -269,7 +269,7 @@ $r.Name
 Here Freemarker scripts used in this sample :
  
 ```
-[#list developers as d](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableTableInLoopReport.png])
+[#list developers as d](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableTableInLoopReport.png))
 
 Identity
 Name : ${d.name}

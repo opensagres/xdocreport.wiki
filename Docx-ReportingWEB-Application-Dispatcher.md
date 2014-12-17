@@ -20,7 +20,7 @@ Here screen of the Dynamic WEB Eclipse Project (if you are using Eclipse WTP) th
 
 [# 1. Add XDocReport JARs
 
-Add the same JARs in your *WEB-INF/lib* explained at [DocxReportingJavaMain#1._Add_XDocReport_JARs Java Main section](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBDispatcherModeWorkspace.png]).
+Add the same JARs in your *WEB-INF/lib* explained at [DocxReportingJavaMain#1._Add_XDocReport_JARs Java Main section](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBDispatcherModeWorkspace.png)).
 
 # 2. Create Java model
 
@@ -141,7 +141,7 @@ At this step, the dispatcher must be registered to the fr.opensagres.xdocreport.
 
 ## init-param
 
-This servlet can be configured with the same parameters than [DocxReportingWEBApplicationServlet Servlet mode](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png]). For more information go at [init-param section](DocxReportingWEBApplicationServlet#init-param).
+This servlet can be configured with the same parameters than [DocxReportingWEBApplicationServlet Servlet mode](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png)). For more information go at [init-param section](DocxReportingWEBApplicationServlet#init-param).
 
 # 6. Test WEB Reporting
 
@@ -210,4 +210,4 @@ To test POST, create the JSP **reportDispatcher.jsp** in your WEB Application wi
 
 If you go at [http://localhost:8080/docxandvelocity/reportDispatcher.jsp](http://localhost:8080/docxandvelocity/reportDispatcher.jsp) you will see this form : 
 
-[Now you can play with differents parameters explained in the [#GET_URLs GET URLs](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormDispatcher.png]) section.
+[Now you can play with differents parameters explained in the [#GET_URLs GET URLs](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormDispatcher.png)) section.

@@ -8,11 +8,11 @@ http://nexus.sonatype.org/oss-repository-hosting.html
 
 ## JProfiler
 
-[http://www.ej-technologies.com/products/jprofiler/overview.html http://www.ej-technologies.com/images/banners/jprofiler_small.png](http://static-www.cloudbees.com/images/badges/BuiltOnDEV.png])
+[http://www.ej-technologies.com/products/jprofiler/overview.html http://www.ej-technologies.com/images/banners/jprofiler_small.png)(http://static-www.cloudbees.com/images/badges/BuiltOnDEV.png))
 
 ## JRebel
 
-[http://static.zeroturnaround.org/img/jrebel-home.png]
+[http://static.zeroturnaround.org/img/jrebel-home.png)
 
 ## MS Form Treeview
 

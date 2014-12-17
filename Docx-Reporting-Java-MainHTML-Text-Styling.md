@@ -49,7 +49,7 @@ import fr.opensagres.xdocreport.core.document.SyntaxKind;
 
 public class DocxTextStylingWithVelocity {
 
-	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxTextStylingExplanation1.png]) args) {
+	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxTextStylingExplanation1.png)) args) {
 		try {
 			// 1) Load Docx file by filling Velocity template engine and cache
 			// it to the registry
@@ -85,7 +85,7 @@ This class will generate this report :
 
 ## Use Velocity/Freemarker in HTML
 
-Since *[XDocReport095 XDocReport 0.9.5](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxTextStylingExplanation3.png]), you can use Velocity/Freemarker in the HTML content.
+Since *[XDocReport095 XDocReport 0.9.5](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxTextStylingExplanation3.png)), you can use Velocity/Freemarker in the HTML content.
 
 To do that you must use FieldsMetadata like this (with true parameter) :
 
