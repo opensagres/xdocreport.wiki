@@ -10,7 +10,7 @@ Here a screenshot for RAP context (WEB context) :
 
 [Here a screenshot for RCP context (Fat client) : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRCP_NebulaPShelf.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_NebulaPShelf.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRCP_NebulaPShelf.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_NebulaPShelf.png])
 
 # Nebula Pagination Control
 
@@ -20,7 +20,7 @@ Here a screenshot for RAP context (WEB context) :
 
 [Here a screenshot for RCP context (Fat client) : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRCP_NebulaPaginationControl.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_NebulaPaginationControl.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRCP_NebulaPaginationControl.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_NebulaPaginationControl.png])
 
 # Nebula PictureControl
 
@@ -30,7 +30,7 @@ Here a screenshot for RAP context (WEB context) :
 
 [Here a screenshot for RCP context (Fat client) : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRCP_NebulaPictureControl.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_NebulaPictureControl.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRCP_NebulaPictureControl.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_NebulaPictureControl.png])
 
 # Nebula ModelPicker (Completion)
 
@@ -40,7 +40,7 @@ Here a screenshot for RAP context (WEB context) :
 
 [Here a screenshot for RCP context (Fat client) : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRCP_NebulaModelPicker.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_NebulaModelPicker.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRCP_NebulaModelPicker.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_NebulaModelPicker.png])
 
 # GEF/Draw2d
 
@@ -50,4 +50,4 @@ Here a screenshot for RAP context (WEB context) :
 
 [Here a screenshot for RCP context (Fat client) : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRCP_GEFDraw2D.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_GEFDraw2D.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRCP_GEFDraw2D.png](http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_GEFDraw2D.png])

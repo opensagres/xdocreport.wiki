@@ -6,7 +6,7 @@ You can design the following docx with footnotes:
 
 [and generate this report : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityAndFootnotes_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityAndFootnotes.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityAndFootnotes_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityAndFootnotes.png])
 
 ## Samples
 

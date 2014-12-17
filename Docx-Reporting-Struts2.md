@@ -6,7 +6,7 @@ Imagine you have the docx report like this:
 
 [And you wish generate this report with Struts2 Action : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityList_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityList.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityList_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityList.png])
 
 Here a sample which use the the **xdocreport** result : 
 

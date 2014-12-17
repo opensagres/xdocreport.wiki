@@ -207,7 +207,7 @@ Here we wish replace $project.Name with XDocReport value (name HTTP parameter). 
 
 [And if you open the generated docx you will see : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBDownload1.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_Out.png](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBDownload1.png])
 
 Note : this URL is the same like dispatch=download and processState=generated: 
 

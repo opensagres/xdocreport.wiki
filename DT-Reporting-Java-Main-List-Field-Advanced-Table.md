@@ -99,7 +99,7 @@ If you wish generate **simple table row** of Developer (without FieldsMetadata) 
 
 [You must write this report if you wish use Velocity : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableSimpleTableReport.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableSimpleTable.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableSimpleTableReport.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableSimpleTable.png])
 
 Here Velocity scripts used in this sample :
  
@@ -145,7 +145,7 @@ ${d.name}         | ${d.lastName}   |  ${d.mail}
 
 If you wish generate *odd/even color for table row* of Developer : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableOddEven.png](/#list])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableOddEven.png](/#list])
 
 The table contains 2 rows (a blue and white row) which are displayed or not according the row index.
 
@@ -219,7 +219,7 @@ ${d.name}         | ${d.lastName}   |  ${d.mail}
 
 If you wish generate  *a table in a loop* (ex : loop for developers and generate a table to display roles per developer) : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTAdvancedTableTableInLoop.png](/#list])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTAdvancedTableTableInLoop.png](/#list])
 
 You must write this report if you wish use Velocity : 
 

@@ -14,7 +14,7 @@ context.put("comments", "Text coming from Java context.");
 
 to generate this report : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTTextStylingExplanation2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTTextStylingExplanation1.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTTextStylingExplanation2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTTextStylingExplanation1.png])
 
 Since **[XDocReport 0.9.3](XDocReport093)**, XDocReport  provides the capability to style the text of the Java context with some syntax (HTML, Wiki, etc). For instance you can set text as italic and bold with HTML syntax like this :
 

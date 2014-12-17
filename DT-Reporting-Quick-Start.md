@@ -14,7 +14,7 @@ In this section we will design the following ODT report by using the OOo extensi
 
 [We will preview with OOo extension *fr.opensagres.xdocreport.openoffice.macro-xxx.oxt* macro and generate with Java main this ODT :
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTReportingQuickStart_MacroOverview2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTReportingQuickStart_MacroOverview1.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTReportingQuickStart_MacroOverview2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTReportingQuickStart_MacroOverview1.png])
 
 # XDocReport Tools
 
@@ -32,7 +32,7 @@ Download this zip, and unzip it in a folder (in this section, zip is unzipped to
 
 Create you a Java Project with your favorite IDE and copy/paste the JARs from the *lib* folder (coming from thz zip) to your Java Project and add JARs in your classpath. In this section *xdocreport-quickstart-odt* Eclipse Java project is created : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_EclipseProjectLib.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_UnzipTools.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_EclipseProjectLib.png](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_UnzipTools.png])
 
 ## Java Model
 
@@ -127,7 +127,7 @@ public class GenerateXMLFields {
 
 If you run the Java main and you refresh your Eclipse Project, *project.fields.xml* is generated: 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_GenerateXMLFields.png](])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_GenerateXMLFields.png](])
 
 Here the content of the project.fields.xml : 
 
@@ -157,13 +157,13 @@ At this step we can *design the ODT report with the OOo Extension fr.opensagres.
 
 To install OOo Extension fr.opensagres.xdocreport.openoffice.macro-xxx.oxt, open the file fr.opensagres.xdocreport.openoffice.macro-xxx.oxt which launch OpenOffice/LibreOffice and display this popup : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_InstallOXT1.png](CDATA[]]></description>)
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_InstallOXT1.png](CDATA[]]></description>)
 
 Click on OK button and accept the license : 
 
 [This action will install the XDocReport extension : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_InstallOXT3.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_InstallOXT2.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_InstallOXT3.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_InstallOXT2.png])
 
 Close OpenOffice/LibreOffice and reopon it. If installation was done with no errors, you will see the new XDocReport menu : 
 
@@ -179,13 +179,13 @@ The configuration of the OOo Extension *fr.opensagres.xdocreport.openoffice.macr
 The fields dialog display in a treeview the fields coming from 
 *xxx.fields.xml* files. You must configure the directory which contains those files. In our case we have one file *project.fields.xml* in our Eclipse Project *xdocreport-quickstart-odt*. Click on *Settings* menu : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_SettingsMenu.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_InstallOXT4.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_SettingsMenu.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_InstallOXT4.png])
 
 and **select the directory which contains the project.fields.xml** and click on **Save** button. If the directory is correct, you will see this message: 
 
 [If you click on *Fields* menu :
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_FieldsMenu.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroFieldsSettings.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_FieldsMenu.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroFieldsSettings.png])
 
 the fields dialog opens and treeview is populated with fields coming from the **project.fields.xml** : 
 
@@ -197,7 +197,7 @@ So you must **select the xdrtools.bat file** or **xdrtools.sh** according your O
 
 [and *select the *xdrtools.bat* or *xdrtools.sh* according your OS and click on *Save* button. If the selected file is correct, you will see this green message:  
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroPreviewSettings.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_SettingsMenu.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_MacroPreviewSettings.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_SettingsMenu.png])
 
 ## Design ODT with Fields Dialog
 
@@ -217,7 +217,7 @@ You can manage loop for fields anywhere (see [http://code.google.com/p/xdocrepor
 
 [the List Dialog opens and you can change the item name list if you want. The dialog preview the 3 text-input which will be added (start loop + body loop+end loop) : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroInsertListFieldInPargraph2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroInsertListFieldInPargraph1.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_MacroInsertListFieldInPargraph2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroInsertListFieldInPargraph1.png])
 
 If you click on OK button, **3 text-input will be added** (start loop + body loop+end loop) : 
 
@@ -225,13 +225,13 @@ If you click on OK button, **3 text-input will be added** (start loop + body loo
 
 When you are designing your ODT, it's possible to *preview the result of the generated ODT*. To do that, click on *Preview* button to open the preview generated ODT:
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroPreview1.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroInsertListFieldInPargraph3.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_MacroPreview1.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroInsertListFieldInPargraph3.png])
 
 As you can notice, text-input are replaced with some values. Those values comes from a JSON file. If you go at to the folder which contains the **project.fields.xml**, you will see that there is **project.fields.xml-data** which appears : 
 
 [This folder contains the data of the *project.fields.xml* (each xxx.fields.xml are a data folder which is named with xxx.fields.xml-data). If you go to the *project.fields.xml-data*  folder you will see the *default.json" file which was generated by the fr.opensagres.xdocreport.document.tools.*Main* class by using the XML fields file *project.fields.xml* :
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroPreview3.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroPreview2.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTQuickStart_MacroPreview3.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroPreview2.png])
 
 This JSON files emulates your data coming from Java Model. If you edit the project.fields.xml-data/**default.json** you will see the JSON data which is used by the macro for the preview : 
 
@@ -333,7 +333,7 @@ The OOo extension fr.opensagres.xdocreport.openoffice.macro-xxx.oxt is enable to
 
 in your ODT : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTReportingQuickStart_ErrorPreview1.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroPreview4.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTReportingQuickStart_ErrorPreview1.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_MacroPreview4.png])
 
 If you click on Preview menu, the popup dialog with error appears with stack trace thrown by Velocity : 
 
@@ -406,4 +406,4 @@ public class GenerateODTReport {
 
 If you run this Java Main, it will generate you the ODT **project_out.odt** in the **xdocreport-quickstart-odt** folder:
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTReportingQuickStart_MacroOverview2.png]
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTReportingQuickStart_MacroOverview2.png]

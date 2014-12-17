@@ -17,8 +17,8 @@ And write that with Freemarker :
 
 The only requirement is that you must use Mergefield to set this script. Here a sample with Velocity which use a Mergefield for start/end loop and developer name directive : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityList2.png](/#list])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityList2.png](/#list])
 
 After report generation you can see that : 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityList2_Out.png]
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityList2_Out.png]

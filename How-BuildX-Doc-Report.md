@@ -92,14 +92,14 @@ Clique on the "Clone..." button
 The following dialog displays:
 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_4.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_2.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_4.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_2.png])
 
 Here is how to get the location URI:
 
 Open a web browser and go to [If you're not already signed in, just click on the following signin link and proceed.
 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_5.png](http://code.google.com/p/xdocreport/source/checkout])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_5.png](http://code.google.com/p/xdocreport/source/checkout])
 
 
 The URI with your login as a prefix will be shown.
@@ -111,7 +111,7 @@ The URI with your login as a prefix will be shown.
 
 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_7.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_6.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_7.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_6.png])
 
 
 To complete this dialog box you'll need to fill your password in the password field.
@@ -125,7 +125,7 @@ Click on the "googlecode.com password." link.
 
 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_9.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_8.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_9.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_8.png])
 
 Copy and paste it on the password field in the still open Eclipse dialog box.
 
@@ -133,7 +133,7 @@ Copy and paste it on the password field in the still open Eclipse dialog box.
 
 [Then click on the "Next" button
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_11.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_10.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_11.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_10.png])
 
 
 Be sure "master" is checked and click on "Next" again
@@ -147,15 +147,15 @@ Click on the "Next" button.
 
 
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_13.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_12.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_13.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_12.png])
 
-[[http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_15.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_14.png])
+[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_15.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_14.png])
 
-[[http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_17.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_16.png])
+[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/GitCloneXDocreport_17.png](http://wiki.xdocreport.googlecode.com/git/screenshots/GitCloneXDocreport_16.png])
 
 ### Import source codes as Maven projects
 
-[[http://wiki.xdocreport.googlecode.com/git/screenshots/ImportMvnProjectXDocreport_2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ImportMvnProjectXDocreport_1.png])
+[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ImportMvnProjectXDocreport_2.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ImportMvnProjectXDocreport_1.png])
 
 [## 3. Build the source codes
 

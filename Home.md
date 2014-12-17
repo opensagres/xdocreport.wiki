@@ -56,7 +56,7 @@ Imagine you have ODTHelloWordWithVelocity.odt which contains :
 
 {{{Hello $name!}}}
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTHelloWordWithVelocity.png](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTHelloWordWithVelocityProcess.png])
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity.png](screenshots/ODTHelloWordWithVelocityProcess.png])
 
 Use this code : 
 
@@ -78,7 +78,7 @@ This sample generate the ODTHelloWordWithVelocity_Out.odt report with this conte
 
 {{{Hello world!}}}
 
-[http://wiki.xdocreport.googlecode.com/git/screenshots/ODTHelloWordWithVelocity_Out.png]
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity_Out.png]
 
 ## Converter
 
