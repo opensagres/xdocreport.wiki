@@ -56,7 +56,7 @@ Imagine you have ODTHelloWordWithVelocity.odt which contains :
 
 {{{Hello $name!}}}
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity.png]
+![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity.png)
 
 Use this code : 
 
