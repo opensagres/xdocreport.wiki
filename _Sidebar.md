@@ -1,19 +1,19 @@
 * [Overview](Overview)
-* [GettingStarted](Getting Started)
+* [Getting Started](GettingStarted)
 * [FAQ](FAQ)
-* [WhichLicenseApplies](Which License Applies)
+* [Which License Applies](WhichLicenseApplies)
 * [Download](Download)
-* [DevelopersGuide](Developer's Guide)
+* [Developer's Guide](DevelopersGuide)
  * [Reporting](Reporting)
-  * [DocxReporting](Docx)
-   * [DocxReportingQuickStart Quick Start]
-   * [DocxReportingJavaMain Java Main]
-    * [DocxReportingJavaMainSimpleField Simple/Hyperlink field]
-    * [DocxReportingJavaMainListField List field]
-     * [DocxReportingJavaMainListFieldInTable In Table]
-     * [DocxReportingJavaMainListFieldAnywhere Anywhere]
-     * [DocxReportingJavaMainListFieldAdvancedTable Advanced Table]
-    * [DocxReportingJavaMainCondition Condition]
+  * [Docx](DocxReporting)
+   * [Quick Start](DocxReportingQuickStart)
+   * [Java Main](DocxReportingJavaMain)
+    * [Simple/Hyperlink field](DocxReportingJavaMainSimpleField)
+    * [List field](DocxReportingJavaMainListField)
+     * [In Table](DocxReportingJavaMainListFieldInTable)
+     * [Anywhere](DocxReportingJavaMainListFieldAnywhere)
+     * [Advanced Table](DocxReportingJavaMainListFieldAdvancedTable)
+    * [Condition](DocxReportingJavaMainCondition)
     * [DocxReportingJavaMainDynamicImage Dynamic Image]
     * [DocxReportingJavaMainNotes Footnotes/Endnotes]
     * [DocxReportingJavaMainConverter Converter (PDF/XHTML)]
