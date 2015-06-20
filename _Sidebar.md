@@ -1,11 +1,11 @@
-* [Overview Overview]
+* [Overview](Overview)
 * [GettingStarted](Getting Started)
 * [FAQ](FAQ)
-* [WhichLicenseApplies Which License Applies]
-* [Download Download]
-* [DevelopersGuide Developer's Guide]
- * [Reporting Reporting]
-  * [DocxReporting Docx]
+* [WhichLicenseApplies](Which License Applies)
+* [Download](Download)
+* [DevelopersGuide](Developer's Guide)
+ * [Reporting](Reporting)
+  * [DocxReporting](Docx)
    * [DocxReportingQuickStart Quick Start]
    * [DocxReportingJavaMain Java Main]
     * [DocxReportingJavaMainSimpleField Simple/Hyperlink field]
