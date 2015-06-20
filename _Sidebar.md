@@ -64,10 +64,10 @@
      * [VelocityTemplateContextMap Map]
      * [VelocityTemplateContextXML XML]
    * [FieldsMetadataTemplate FieldsMetadata]
-  * [XDocReportSimpleAPI Simple Reporting API]
-  * [XDocReportJARs XDocReport JARs]
-  * [XDocReportProcess XDocReport Process]
-  * [XDocReportDumper XDocReport Dumper]
+  * [Simple Reporting API](XDocReportSimpleAPI)
+  * [XDocReport JARs](XDocReportJARs)
+  * [XDocReport Process](XDocReportProcess)
+  * [XDocReport Dumper](XDocReportDumper)
  * [Converters Converters]
   * [ODFConverters ODF Converters]
    * [ODFDOMConverter  ODF-DOM converter]
