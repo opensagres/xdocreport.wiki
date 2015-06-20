@@ -18,20 +18,20 @@
         * [Footnotes/Endnotes](DocxReportingJavaMainNotes)
         * [Converter (PDF/XHTML)](DocxReportingJavaMainConverter)
       * [Text Styling](DocxReportingJavaMainTextStyling)
-        * [DocxReportingJavaMainHTMLTextStyling HTML syntax]
-        * [DocxReportingJavaMainWikiTextStyling Wiki syntax]
-        * [DocxReportingJavaMainMarkdownTextStyling Markdown syntax] 
-       * [DocxReportingWEBApplication WEB application]
-      * [DocxReportingWEBApplicationServlet Servlet]
-       * [DocxReportingWEBApplicationServletListField List Field]
-       * [DocxReportingWEBApplicationServletConverter Converter (PDF/XHTML)]
-       * [DocxReportingWEBApplicationDispatcher Dispatcher]
-       * [DocxReportingWEBApplicationDispatcherListField List Field]
-     * [DocxReportingWEBApplicationDispatcherConverter Converter (PDF/XHTML)]
-   * [DocxReportingOSGi OSGi]
-   * [DocxReportingStruts2 Struts2]
-      * [DocxReportingPlay Play!]
-    * [PPTXReporting PPTX]
+        * [ HTML syntax](DocxReportingJavaMainHTMLTextStyling)
+        * [ Wiki syntax](DocxReportingJavaMainWikiTextStyling)
+        * [Markdown syntax](DocxReportingJavaMainMarkdownTextStyling) 
+    * [WEB application](DocxReportingWEBApplication)
+      * [Servlet](DocxReportingWEBApplicationServlet)
+        * [List Field](DocxReportingWEBApplicationServletListField)
+        * [Converter (PDF/XHTML)](DocxReportingWEBApplicationServletConverter)
+      * [Dispatcher](DocxReportingWEBApplicationDispatcher)
+        * [List Field](DocxReportingWEBApplicationDispatcherListField)
+        * [Converter (PDF/XHTML)](DocxReportingWEBApplicationDispatcherConverter)
+    * [OSGi](DocxReportingOSGi)
+    * [Struts2](DocxReportingStruts2)
+    * [Play!](DocxReportingPlay)
+  * [PPTX](PPTXReporting)
       * [PPTXReportingJavaMain Java Main]
     * [PPTXReportingJavaMainListField List field]
      * [PPTXReportingJavaMainListInBulletedList In Bulleted List]
