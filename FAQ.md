@@ -1,5 +1,3 @@
-# One-sentence summary of this page.
-
 # Frequently Asked Questions
 
 ## What's is XDocReport?
