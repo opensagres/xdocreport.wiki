@@ -4,24 +4,24 @@
 * [Which License Applies](WhichLicenseApplies)
 * [Download](Download)
 * [Developer's Guide](DevelopersGuide)
- * [Reporting](Reporting)
-  * [Docx](DocxReporting)
-   * [Quick Start](DocxReportingQuickStart)
-   * [Java Main](DocxReportingJavaMain)
-    * [Simple/Hyperlink field](DocxReportingJavaMainSimpleField)
-    * [List field](DocxReportingJavaMainListField)
-     * [In Table](DocxReportingJavaMainListFieldInTable)
-     * [Anywhere](DocxReportingJavaMainListFieldAnywhere)
-     * [Advanced Table](DocxReportingJavaMainListFieldAdvancedTable)
-    * [Condition](DocxReportingJavaMainCondition)
-    * [DocxReportingJavaMainDynamicImage Dynamic Image]
-    * [DocxReportingJavaMainNotes Footnotes/Endnotes]
-    * [DocxReportingJavaMainConverter Converter (PDF/XHTML)]
-    * [DocxReportingJavaMainTextStyling Text Styling]
-     * [DocxReportingJavaMainHTMLTextStyling HTML syntax]
-     * [DocxReportingJavaMainWikiTextStyling Wiki syntax]
-     * [DocxReportingJavaMainMarkdownTextStyling Markdown syntax] 
-   * [DocxReportingWEBApplication WEB application]
+  * [Reporting](Reporting)
+    * [Docx](DocxReporting)
+      * [Quick Start](DocxReportingQuickStart)
+     * [Java Main](DocxReportingJavaMain)
+      * [Simple/Hyperlink field](DocxReportingJavaMainSimpleField)
+      * [List field](DocxReportingJavaMainListField)
+       * [In Table](DocxReportingJavaMainListFieldInTable)
+       * [Anywhere](DocxReportingJavaMainListFieldAnywhere)
+       * [Advanced Table](DocxReportingJavaMainListFieldAdvancedTable)
+      * [Condition](DocxReportingJavaMainCondition)
+      * [DocxReportingJavaMainDynamicImage Dynamic Image]
+      * [DocxReportingJavaMainNotes Footnotes/Endnotes]
+      * [DocxReportingJavaMainConverter Converter (PDF/XHTML)]
+      * [DocxReportingJavaMainTextStyling Text Styling]
+      * [DocxReportingJavaMainHTMLTextStyling HTML syntax]
+      * [DocxReportingJavaMainWikiTextStyling Wiki syntax]
+      * [DocxReportingJavaMainMarkdownTextStyling Markdown syntax] 
+     * [DocxReportingWEBApplication WEB application]
     * [DocxReportingWEBApplicationServlet Servlet]
      * [DocxReportingWEBApplicationServletListField List Field]
      * [DocxReportingWEBApplicationServletConverter Converter (PDF/XHTML)]
