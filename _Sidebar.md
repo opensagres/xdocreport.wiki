@@ -32,10 +32,10 @@
     * [Struts2](DocxReportingStruts2)
     * [Play!](DocxReportingPlay)
   * [PPTX](PPTXReporting)
-      * [PPTXReportingJavaMain Java Main]
-    * [PPTXReportingJavaMainListField List field]
-     * [PPTXReportingJavaMainListInBulletedList In Bulleted List]
-  * [ODTReporting ODT]
+      * [Java Main](PPTXReportingJavaMain)
+        * [List field](PPTXReportingJavaMainListField)
+          * [In Bulleted List](PPTXReportingJavaMainListInBulletedList)
+  * [ODT](ODTReporting)
    * [ODTReportingQuickStart Quick Start]
    * [ODTReportingJavaMain Java Main]
     * [ODTReportingJavaMainSimpleField Simple/Hyperlink field]
