@@ -46,7 +46,7 @@
       * [Condition](ODTReportingJavaMainCondition)
       * [Dynamic Image](ODTReportingJavaMainDynamicImage)
       * [Converter (PDF/XHTML)](ODTReportingJavaMainConverter)
-    * [Text Styling]
+    * [Text Styling](ODTReportingJavaMainTextStyling)
      * [HTML syntax](ODTReportingJavaMainHTMLTextStyling)
      * [Wiki syntax](ODTReportingJavaMainWikiTextStyling)
      * [Markdown syntax](ODTReportingJavaMainMarkdownTextStyling) 
