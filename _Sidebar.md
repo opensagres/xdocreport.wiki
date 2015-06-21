@@ -97,12 +97,12 @@
     * Syntax
       * Freemarker
       * Velocity
-* [ContributorHowTo Contributor's Guide]
-  * [CodeFormatAndConvention Code Style And Convention]
-  * [PreRequisites Prerequisites]
-  * [CloneProjects Clone Projects from Git]
-  * [ConfigureMavenProjects Configure Projects as Maven Projects]
-  * [ExternalLinksAndDocumentation](External links and documentation)
+* [Contributor's Guide](ContributorHowTo)
+  * [Code Style And Convention](CodeFormatAndConvention)
+  * [Prerequisites](PreRequisites)
+  * [Clone Projects from Git](CloneProjects)
+  * [Configure Projects as Maven Projects](ConfigureMavenProjects)
+  * [External links and documentation](ExternalLinksAndDocumentation)
 * [Acknowledgment](Acknowledgment)
 * [Articles](Articles)
 * [Releases](Releases)
