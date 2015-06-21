@@ -47,12 +47,12 @@
       * [Dynamic Image](ODTReportingJavaMainDynamicImage)
       * [Converter (PDF/XHTML)](ODTReportingJavaMainConverter)
     * [Text Styling]
-     * [ODTReportingJavaMainHTMLTextStyling HTML syntax]
-     * [ODTReportingJavaMainWikiTextStyling Wiki syntax]
-     * [ODTReportingJavaMainMarkdownTextStyling Markdown syntax] 
-   * [ODTReportingWEBApplication WEB application]
-   * [ODTReportingOSGi OSGi]
-  * [Template Template]
+     * [HTML syntax](ODTReportingJavaMainHTMLTextStyling)
+     * [Wiki syntax](ODTReportingJavaMainWikiTextStyling)
+     * [Markdown syntax](ODTReportingJavaMainMarkdownTextStyling) 
+   * [WEB application](ODTReportingWEBApplication)
+   * [OSGi](ODTReportingOSGi)
+  * [Template](Template)
    * [FreemarkerTemplate Freemarker]
     * [FreemarkerTemplateContext Context]
      * [FreemarkerTemplateContextPojo Pojo]
