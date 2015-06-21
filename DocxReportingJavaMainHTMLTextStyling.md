@@ -143,6 +143,8 @@ You can find samples [DocxTextStylingWithDirectiveWithFreemarker.java](http://co
   <tr><td>Italic</td><td>`<i>`text`</i>` or `<em>`text`</em>`</td><td>Since *[XDocReport 0.9.3](XDocReport093)</td></tr>
   <tr><td>Underline</td><td>`<u>`text`</u>`</td><td>Since *[XDocReport 1.0.0](XDocReport100)</td></tr>
   <tr><td>Strike</td><td>`<s>`text`</s>` or `<strike>`text`</strike>`</td><td>Since *[XDocReport 1.0.0](XDocReport100)</td></tr>
+  <tr><td>Subscript</td><td>`<sub>`text`</sub>``</td><td>Since *[XDocReport 1.0.6](XDocReport106)</td></tr>
+  <tr><td>Superscript</td><td>`<sup>`text`</sup>``</td><td>Since *[XDocReport 1.0.6](XDocReport106)</td></tr>
   <tr><td>Paragraph</td><td>`<p>`a paragraph`</p>`</td><td>Since *[XDocReport 0.9.3](XDocReport093)</td></tr>
   <tr><td>Span</td><td>`<span>`text`</span>`</td><td>Since *[XDocReport 1.0.2](XDocReport102)</td></tr>
   <tr><td>Heading</td><td>`<h1>`Title1`</h1>`</td><td>Since *[XDocReport 0.9.6](XDocReport096)</td></tr>
