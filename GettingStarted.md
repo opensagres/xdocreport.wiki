@@ -6,7 +6,7 @@ Converters can be used **while report generation** and in **standalone mode** to
 
 This guide provides information about: 
 
- - [Overview(Overview): this section give you an overview about XDocReport.
+ - [Overview](Overview): this section give you an overview about XDocReport.
  - [DevelopersGuide](Developers Guide): this guide is intended to help Java developer to integrate XDocReport in your application.
   - [Reporting](Reporting) : section which explains how integrate XDocReport reporting features (with or without conversion) in your application.
   - [Converters](Converters) : section which explains how integrate XDocReport converter features in your application.
