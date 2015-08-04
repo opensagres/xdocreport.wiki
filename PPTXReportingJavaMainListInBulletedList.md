@@ -7,7 +7,7 @@ Set exactly the #foreach, [for item of bulleted list in the document is impossib
 
 In this case we wish generate Java list of developers in a bulleted list : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/PPTXProjectWithVelocityList_Out.png)(#list)
+![](screenshots/PPTXProjectWithVelocityList_Out.png)(#list)
 
 ## 1.1 Create Java model - Developer
 
@@ -159,4 +159,4 @@ public class PPTXProjectWithVelocityList {
 
 Run **PPTXProjectWithVelocityList** Java class and **PPTXProjectWithVelocityList_Out.pptx** will be generated in your project home : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/PPTXProjectWithVelocityList_Out.png)
+![](screenshots/PPTXProjectWithVelocityList_Out.png)

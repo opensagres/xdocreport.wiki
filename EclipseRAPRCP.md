@@ -20,7 +20,7 @@ Here the XDocReport workspace. On the left there is the "Report Explorer" which 
 
 You can create a resume with the Resume -> New menuwhich opens a wizard to create a resume :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRAP_NewResumeWizard.png)(http://wiki.xdocreport.googlecode.com/git/screenshots//EclipseRAP_Workspace.png))
+![](screenshots/EclipseRAP_NewResumeWizard.png)(http://wiki.xdocreport.googlecode.com/git/screenshots//EclipseRAP_Workspace.png))
 
 Finish button of teh wizard create a resume and open the Resume form.
 
@@ -32,7 +32,7 @@ Here a screen about the resume form :
 
 You can generate the resume report with report actions on the toolbar of the resume form : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRAP_GenerateReportFromForm.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_ResumeForm.png))
+![](screenshots/EclipseRAP_GenerateReportFromForm.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_ResumeForm.png))
 
 After clicking on a report, the report is generated : 
 
@@ -40,11 +40,11 @@ After clicking on a report, the report is generated :
 
 You can search a resume with search resume dialog : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRAP_SearchResumeDialog.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_GeneratedDocxResume.png))
+![](screenshots/EclipseRAP_SearchResumeDialog.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/EclipseRAP_GeneratedDocxResume.png))
 
 If you select several resume and click on OK button of the dialog, one report form is opened per selected resumes :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/EclipseRAP_SearchResumeResult.png)
+![](screenshots/EclipseRAP_SearchResumeResult.png)
 
 ## Fat client Resume demo with RCP
 

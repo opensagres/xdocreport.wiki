@@ -20,25 +20,25 @@ This section explains how to add MergeField *$project.Name* after Project: conte
 
  - Do *Ctrl+F9* after Project: content :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxCreateMergeField1.png).
+![](screenshots/DocxCreateMergeField1.png).
 
  - MS Word generate you **{ }**. Select it and click on right mouse to open contextual menu and select **Field modification...** (Modification du champs...) menu:
 
  - this action opens the Field dialog. Select *MergeField tree item* (ChampsFusion) :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxCreateMergeField3.png)
+![](screenshots/DocxCreateMergeField3.png)
 
  - Select **MergeField tree item** (Champs de fusion) and type **$project.Name** in the field name (Nom du champs) and click on OK button :
 
  - MergeField is created :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxCreateMergeField5.png)
+![](screenshots/DocxCreateMergeField5.png)
 
  - Now you can style it if you wish. To do that, select the whole mergefield :
 
  - Style it as you wish :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxCreateMergeField7.png)
+![](screenshots/DocxCreateMergeField7.png)
 
 # Manage Dynamic Image
 
@@ -46,14 +46,14 @@ This section explains how to add Dynamic Image **$logo** in a docx document. Her
 
  - go to the menu **Insert/Image** (Insertion/Image) :
 
-- this action opens the dialog to select an image (in this screenshot, template.png ![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/template.png) is selected:
+- this action opens the dialog to select an image (in this screenshot, template.png ![](screenshots/template.png) is selected:
 
 - after clicking on *Insert* button, image is inserted in the document. Now you must name the image. To do that, we must link with the image a bookmark named with *logo*. To do that, select the image, click on *Insert/Bookmark* (Insertion/Signet) :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxCreateDynamicImage3.png)
+![](screenshots/DocxCreateDynamicImage3.png)
 
  - this action opens the bookmark dialog box. Type **logo** in the **bookmark name** input field and on **Add** button: Dynamic image is now available with *logo* name.
 
  - You can go to the Bookmark to select the linked image with Bookmark Dialog:
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxCreateDynamicImage5.png)
+![](screenshots/DocxCreateDynamicImage5.png)

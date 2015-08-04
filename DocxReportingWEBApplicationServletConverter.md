@@ -13,7 +13,7 @@ where docx report is :
 
 [will generate this PDF : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png))
+![](screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png))
 
 # 1. Add XDocReport JARs
 
@@ -147,4 +147,4 @@ If you go at [http://localhost:8080/docxandvelocity-converter/reportServlet.jsp]
 
 [You can select "2 PDF via IText" converter and click on OK button to generate the PDF : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormConverterServlet.png))
+![](screenshots/DocxProjectWithVelocity_WEBConverter2PDF.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormConverterServlet.png))

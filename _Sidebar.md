@@ -63,12 +63,12 @@
           * [Pojo](VelocityTemplateContextPojo)
           * [Map](VelocityTemplateContextMap)
           * [XML](VelocityTemplateContextXML)
-      * [FieldsMetadataTemplate FieldsMetadata]
+      * [FieldsMetadataTemplate](FieldsMetadata)
     * [Simple Reporting API](XDocReportSimpleAPI)
     * [XDocReport JARs](XDocReportJARs)
     * [XDocReport Process](XDocReportProcess)
     * [XDocReport Dumper](XDocReportDumper)
-  * [Converters Converters]
+  * [Converters](Converters)
     * [ODF Converters](ODFConverters)
       * [ ODF-DOM converter](ODFDOMConverter)
         * [XHTML](ODFDOMConverterXHTML)
@@ -81,13 +81,13 @@
     * [Reporting](RESTSOAPReporting)
     * [Converters](RESTSOAPConverters)
     * [Resources](RESTSOAPResources)    
-  * [Integration Integration]
+  * [Integration](Integration)
     * [Google App Engine](XDocReportGAE)
     * [Struts2](DocxReportingStruts2)
     * [Spring MVC](XDocReportSpringMVC)
     * [Eclipse RAP/RCP](EclipseRAPRCP)
       * [UI Features](EclipseRAPRCPUIFeatures)
-  * [ConfigureLogging Configure Logging]
+  * [ConfigureLogging](Configure Logging)
 * [User's Guide](UsersGuide)
   * [Design report](DesignReport)
     * [Docx](DocxDesignReport)

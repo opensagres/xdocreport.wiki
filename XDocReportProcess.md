@@ -9,7 +9,7 @@ Here a screen about docx unzipped :
 
 [Here a screen about odt unzipped : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/XDocReportProcess_ODTUnzipped.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/XDocReportProcess_DocxUnzipped.png))
+![](screenshots/XDocReportProcess_ODTUnzipped.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/XDocReportProcess_DocxUnzipped.png))
 
 When docx or odt report is generated, there is 3 steps that is done : 
 

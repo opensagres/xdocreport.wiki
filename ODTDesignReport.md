@@ -19,19 +19,19 @@ This section explain how add Field *$project.Name* after Project: content. Here 
 
  - Do *Ctrl+F2* after Project: content or go at *Insert / Fields / Other..* menu :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTCreateField1.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png).)
+![](screenshots/ODTCreateField1.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png).)
 
  - this action opens Fields dialog. Click on the **Functions** (Fonctions) tab and select **Input field** (Champs de saisie)  :
 
 [- Click on *Insert* (Insérer) button to open Input Field dialog, and type in the textarea the field name *$project.Name* :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTCreateField3.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField2.png))
+![](screenshots/ODTCreateField3.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField2.png))
 
  - click on OK, field is added to your document :
 
 [- Now you can style it if you wish. To do that, select the whole field :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTCreateField5.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField4.png))
+![](screenshots/ODTCreateField5.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField4.png))
 
  - Style it as you wish :
 
@@ -41,20 +41,20 @@ This section explains how to add Dynamic Image *$logo* in a ODT document. Here s
 
  - go to the menu *Insert/Image/File...* (Insertion/Image/A partir d'un fichier...) :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTCreateDynamicImage1.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField6.png))
+![](screenshots/ODTCreateDynamicImage1.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField6.png))
 
  - this action opens the dialog to select an image (in this screenshot, template.png [is selected) :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTCreateDynamicImage2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png))
+![](screenshots/ODTCreateDynamicImage2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png))
 
 * after clicking on **Open** button, image is inserted in the document : 
 
 [Now you must name the image. To do that, select the image, click on right button and select *Image...* menu item : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTCreateDynamicImage4.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateDynamicImage3.png))
+![](screenshots/ODTCreateDynamicImage4.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateDynamicImage3.png))
 
  - this action opens the **Image** dialog box. Go to the **Options** tab and fill the field name with **logo** value:
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTCreateDynamicImage5.png)
+![](screenshots/ODTCreateDynamicImage5.png)
 
 Click on **OK** button. Dynamic image is now available with **logo** name.

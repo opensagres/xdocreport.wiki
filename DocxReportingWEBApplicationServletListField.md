@@ -47,7 +47,7 @@ The Java List of developers (Developer#getName(), Developer#getLastName(), Devel
  - $developers.LastName
  - $developers.Mail
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityList.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png))
+![](screenshots/DocxProjectWithVelocityList.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png))
 
 Save your document with name **DocxProjectWithVelocityList.docx** in the package **fr.opensagres.xdocreport.samples.docxandvelocity.web.servlet**.
 
@@ -231,4 +231,4 @@ If you go at [http://localhost:8080/docxandvelocity/reportServlet.jsp](http://lo
 
 [and generate with OK button this report : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormServletList.png))
+![](screenshots/DocxProjectWithVelocity_WEBServletModeList_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_WEBFormServletList.png))

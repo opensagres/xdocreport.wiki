@@ -30,7 +30,7 @@ context.put( "doc", project );
 
 After report process the *DocxXMLProjectWithFreemarkerList_Out.docx* is generated:
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxXMLProjectWithFreemarkerList_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxXMLProjectWithFreemarkerList.png))
+![](screenshots/DocxXMLProjectWithFreemarkerList_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxXMLProjectWithFreemarkerList.png))
 
 Here the full code DocxXMLProjectWithFreemarkerList : 
 

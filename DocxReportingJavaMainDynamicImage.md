@@ -11,19 +11,19 @@ In this section we will design a docx document with a "template" dynamic image l
 
 [After report generation, the "template" dynamic image 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/template.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityAndImage.png))
+![](screenshots/template.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityAndImage.png))
 
 will be replaced with a real logo image : 
 
 [to generate this report : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityAndImage_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png))
+![](screenshots/DocxProjectWithVelocityAndImage_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png))
 
 ## Design Docx Dynamic Image
 
 Insert a template image (ex: [in your docx and create a Bookmark linked to this image with the name *logo* : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityAndImage.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png))).
+![](screenshots/DocxProjectWithVelocityAndImage.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png))).
 
 Please check that Bookmark *logo" is linked to the image :
 
@@ -112,7 +112,7 @@ public class DocxProjectWithVelocityAndImage {
 
 Run *DocxProjectWithVelocityAndImage* Java class and *DocxProjectWithVelocityAndImage_Out.docx* will be generated in your project home : 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxProjectWithVelocityAndImage_Out.png)(]).
+![](screenshots/DocxProjectWithVelocityAndImage_Out.png)(]).
 
 # Name image different of the context
 
@@ -220,7 +220,7 @@ context.put("logo", logo);
 
 The generated report display the logo with the "template" size: 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxDynamicImageTemplateSize.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png))
+![](screenshots/DocxDynamicImageTemplateSize.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png))
 
 ## Use the original image size
 
@@ -255,7 +255,7 @@ context.put("forcedSizeLogo", forcedSizeLogo);
 
 The generated report display the logo with the forced size: 
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxDynamicImageForcedSize.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxDynamicImageOriginalSize.png))
+![](screenshots/DocxDynamicImageForcedSize.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxDynamicImageOriginalSize.png))
 
 ## Set a width and compute the height
 
@@ -307,7 +307,7 @@ Caused by: fr.opensagres.xdocreport.core.XDocReportException: Image provider for
 
 [- keep the "image" template in the generated report :
 
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/DocxDynamicImageImageTemplate.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxDynamicImageRemoveImageTemplate.png))
+![](screenshots/DocxDynamicImageImageTemplate.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxDynamicImageRemoveImageTemplate.png))
 
 Those 3 behaviours can be managed by using the following enum : 
 

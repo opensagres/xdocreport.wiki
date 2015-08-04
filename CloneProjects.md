@@ -22,15 +22,15 @@ DVCS has more different concepts compared to more traditionals CVCS  (such as CV
    - File -> Import -> Git -> Projects from Git
 
 [- Click on the "clone" button
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ImportFromGit2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportFromGit1.png))
+![](screenshots/ImportFromGit2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportFromGit1.png))
    - In the first entry field paste:
    - {{{ http://code.google.com/p/xdocreport/ }}} if you want to grab the code as "anonymous"
    - **or** {{{ https://<yourgmailaccount>@code.google.com/p/xdocreport/ }}} as a contributor.
 
 Full instruction can be found here : http://code.google.com/p/xdocreport/source/checkout
 
-[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ImportFromGit4.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportFromGit3.png))
+[![](screenshots/ImportFromGit4.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportFromGit3.png))
 
-[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ImportFromGit6.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportFromGit5.png))
+[![](screenshots/ImportFromGit6.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportFromGit5.png))
 
-[![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ImportProjectFromGit2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportProjectFromGit1.png))
+[![](screenshots/ImportProjectFromGit2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ImportProjectFromGit1.png))
