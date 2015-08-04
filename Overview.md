@@ -60,7 +60,7 @@ Imagine you have ODTHelloWordWithVelocity.odt which contains :
 
 Use this code : 
 
-```
+```java
 // 1) Load ODT file and set Velocity template engine and cache it to the registry			
 InputStream in= new FileInputStream(new File("ODTHelloWordWithVelocity.odt"));
 IXDocReport report = XDocReportRegistry.getRegistry().loadReport(in,TemplateEngineKind.Velocity);
@@ -84,7 +84,7 @@ This sample generate the ODTHelloWordWithVelocity_Out.odt report with this conte
 
 Here a sample to convert ODT to PDF format.
 
-```
+```java
 // 1) Create options ODT 2 PDF to select well converter form the registry
 Options options = Options.getFrom(DocumentKind.ODT).to(ConverterTypeTo.PDF);
 
@@ -103,7 +103,7 @@ NOTE : by default the ODT 2 PDF converter is done with ODT->XSL-FO->FOP.
 
 Here a sample to generate report from ODT with Velocity and convert it to PDF format.
 
-```
+```java
 // 1) Load ODT file and set Velocity template engine and cache it to the registry			
 InputStream in= new FileInputStream(new File("ODTHelloWordWithVelocity.odt"));
 IXDocReport report = XDocReportRegistry.getRegistry().loadReport(in,TemplateEngineKind.Velocity);
