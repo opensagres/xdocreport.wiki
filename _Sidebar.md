@@ -91,9 +91,9 @@
 * [User's Guide](UsersGuide)
   * [Design report](DesignReport)
     * [Docx](DocxDesignReport)
-     * [Macro](DocxDesignReportMacro)
+      * [Macro](DocxDesignReportMacro)
     * [ODT](ODTDesignReport)
-     * [Macro](ODTDesignReportMacro)
+      * [Macro](ODTDesignReportMacro)
     * Syntax
       * Freemarker
       * Velocity
