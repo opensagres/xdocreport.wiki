@@ -7,7 +7,7 @@ XDocReport is reporting tool to merge XML document created with [MS Office](http
 ## How I set my fields to replace in the document?
 
 XDocReport use template engine (Velocity/Freemarker) to replace fields with values coming from Java model. The best practice is to use 
- - MergeField for docx. For more information please go at [[Docx Design Report|Docx Design Report]] section.
+ - MergeField for docx. For more information please go at [Docx Design Report](DocxDesignReport) section.
  - InputField for odt. For more information please go at [ODT Design Report](ODTDesignReport) section.
 
 XDocReport implement by default Freemarker and Velocity template engine. 
