@@ -2,5 +2,5 @@ XDocReport uses template engine to replace values, manage loop, condition... fro
 
 XDocReport implements 2 template engine : 
 
- - [[Velocity Template|Velocity]]
- - [[Freemarker Template|Freemarker]]
+ - [Velocity](VelocityTemplate)
+ - [Freemarker](FreemarkerTemplate)
