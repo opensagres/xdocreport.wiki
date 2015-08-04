@@ -4,6 +4,6 @@ XDocReport reporting give you the capability to create report with MS Word (docx
 
 XDocReport support several document type to design report : 
 
- - [[Docx Reporting|Docx Reporting]] : explains how to create a report with MS Word docx.
+ - [[Docx Reporting|DocxReporting]] : explains how to create a report with MS Word docx.
  - [PPTX Reporting](PPTXReporting) : explains how to create a report with MS Word pptx.
  - [ODT Reporting](ODTReporting) : explains how to create a report with OpenOffice odt.
