@@ -1,13 +1,13 @@
 # Loop for fields in table row with FieldsMetadata
 
-Set exactly the #foreach, [for table row in the document is impossible. To manage list in row table, you must :
+Due to the fact that adding #foreach or #list exactly at beginning of a table row in office applications is impossible, in order to manage list in row table you must:
 
  1. add a field name (ex : $name) in a cell of table row.
  1. specify that name is a list field with Java code by using FieldsMetadata.
 
-In this case we wish generate Java list of developers in a table : 
+In this case we wish generate Java list of developers in a table: 
 
-![](screenshots/DocxProjectWithVelocityList_Out.png)(#list)
+![](screenshots/DocxProjectWithVelocityList_Out.png)
 
 ## 1.1 Create Java model - Developer
 
@@ -43,18 +43,18 @@ public class Developer {
 ```
 
 ## 1.2. Design Docx Table
-
 The Java List of developers (Developer#getName(), Developer#getLastName(), Developer#getMail()) will be registered with *developers* key. Add a table with 3 cells which contains merge fields : 
 
  - $developers.Name
  - $developers.LastName
  - $developers.Mail
 
-[Save your document with name *DocxProjectWithVelocityList.docx* in the package *fr.opensagres.xdocreport.samples.docxandvelocity*.
+Save your document with name *DocxProjectWithVelocityList.docx* in the package *fr.opensagres.xdocreport.samples.docxandvelocity*.
+
+![](screenshots/DocxProjectWithVelocityList.png)
 
 ## 1.3 Create DocxProjectWithVelocityList
-
-Now we can create a Java Main which generate list of Developer with Java List of Developer : 
+Now we can create a Java Main which generate list of Developer with Java List of Developer: 
 
 ```java
 // Register developers list
@@ -64,9 +64,7 @@ developers.add(new Developer("Leclercq", "Pascal", "pascal.leclercq@gmail.com"))
 context.put("developers", developers);
 ```
 
-
-NOTE : you can do the same thing without Developer model like this : 
-
+NOTE: you can do the same thing without Developer model like this: 
 ```java
 List<Map<String,String>> developers = new ArrayList<Map<String,String>>();
 Map<String,String> developer1 = new HashMap<String, String>();
@@ -82,7 +80,7 @@ developers.add(developer2);
 context.put("developers", developers);
 ```
 
-#foreach or [#list  must be added before the row, to generate this directive automaticly, you must use FieldsMetadata to tell which fields can generate #foreach in a row table : 
+\#foreach or #list must be added before the row, to generate this directive automatically, you must use FieldsMetadata to tell which fields can generate #foreach in a row table : 
 
 ```java
 FieldsMetadata metadata = new FieldsMetadata();
@@ -92,7 +90,7 @@ metadata.addFieldAsList("developers.Mail");
 report.setFieldsMetadata(metadata);
 ```
 
-Create fr.opensagres.xdocreport.samples.docxandvelocity.*DocxProjectWithVelocityList* class like this :
+Create fr.opensagres.xdocreport.samples.docxandvelocity.*DocxProjectWithVelocityList* class like this:
 ```java
 package fr.opensagres.xdocreport.samples.docxandvelocity;
 
@@ -115,7 +113,7 @@ import fr.opensagres.xdocreport.template.formatter.FieldsMetadata;
 
 public class DocxProjectWithVelocityList {
 
-	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityList.png)) args) {
+	public static void main(String[] args) {
 		try {
 			// 1) Load Docx file by filling Velocity template engine and cache
 			// it to the registry
