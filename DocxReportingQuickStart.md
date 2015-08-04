@@ -161,14 +161,14 @@ By default MS Word forbid to execute Macro, so if you open *XDocReport.dotm* wit
 
 Close your MS Word if it is opened and reopen it (no need to open the XDocReport.dotm). When MS Word opens, it loads macros comming from the **STARTUP** folder. When your MS Word will be open you will see the following **XDocReport menu** : 
 
-[### Configuration
+### Configuration
 
 The configuration of the MS Word *XDocReport.dotm* must be done for : 
 
  - *using the XML fields dialog* which help you to insert quickly the mergefield of your model.
  - *preview* the result of the merge between the designed docx and values (coming from JSON data file).
 
-### = Fields/Settings =
+#### Fields/Settings
 
 The fields dialog display in a treeview the fields coming from 
 *xxx.fields.xml* files. You must configure the directory which contains those files. In our case we have one file *project.fields.xml* in our Eclipse Project *xdocreport-quickstart-docx*. Click on *Settings* button of *Design* category : 
@@ -183,7 +183,7 @@ and **select the directory which contains the project.fields.xml** and click on 
 
 the fields dialog opens and treeview is populated with fields coming from the **project.fields.xml** : 
 
-[### = Preview/Settings =
+#### Preview/Settings
 
 Since [http://code.google.com/p/xdocreport/wiki/XDocReport095 XDocReport 0.9.5](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroFieldsDialog.png)), XDocReport provides the capability to generate a report with **Java command** by calling fr.opensagres.xdocreport.document.tools.**Main** class. The preview feature use this Java command by calling the **xdrtools.bat** which call fr.opensagres.xdocreport.document.tools.**Main**. 
 
