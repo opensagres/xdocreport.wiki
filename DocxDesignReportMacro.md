@@ -5,12 +5,11 @@ to know which names fields it must use in the docx report. Types the mergefield 
 
 Since [XDocReport 0.9.5](http://code.google.com/p/xdocreport/wiki/XDocReport095), an MS Word macro **XDocReport.dotm** is provided to help the report designer user to create docx report. This macro gives you 2 features : 
 
- - display in a dialog box fields avaialble for the docx report :
+ - display in a dialog box fields available for the docx report :
+ - preview the result of the docx report :
 
-[- preview the result of the docx report :
-
-![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/QuickStart_MacroOverview2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroOverview1.png))
+![](screenshots/QuickStart_MacroOverview2.png)
 
 XDocReport 0.9.5 provides Tools to generate XML Fields and generate reporting from a Java Main. Those tools are used in the MS Word macro **XDocReport.dotm**.
 
-For more information, please read [Quick Start](https://code.google.com/p/xdocreport/wiki/DocxReportingQuickStart) section.
+For more information, please read [Quick Start](DocxReportingQuickStart) section.
