@@ -54,7 +54,7 @@ XDocReport give you the capability to :
 
 Imagine you have ODTHelloWordWithVelocity.odt which contains : 
 
-{{{Hello $name!}}}
+`Hello $name!`
 
 ![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocityProcess.png)
 
@@ -76,7 +76,7 @@ report.process(context, out);
 
 This sample generate the ODTHelloWordWithVelocity_Out.odt report with this content : 
 
-{{{Hello world!}}}
+`Hello world!`
 
 ![](https://raw.githubusercontent.com/wiki/opensagres/xdocreport/screenshots/ODTHelloWordWithVelocity_Out.png)
 
