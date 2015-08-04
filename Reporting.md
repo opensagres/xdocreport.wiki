@@ -1,5 +1,3 @@
-# One-sentence summary of this page.
-
 # Reporting - Overview
 
 XDocReport reporting give you the capability to create report with MS Word (docx files) or OpenOffice (odt files). Fields to replace must use Freemarker/Velocity syntax.
