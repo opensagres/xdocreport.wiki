@@ -1,5 +1,3 @@
-# One-sentence summary of this page.
-
 # MS Office Converters
 
 ## Docx Converters
