@@ -88,12 +88,12 @@
   * [EclipseRAPRCP Eclipse RAP/RCP]
    * [EclipseRAPRCPUIFeatures UI Features]
   * [ConfigureLogging Configure Logging]
-* [UsersGuide User's Guide]
-  * [DesignReport Design report]
-    * [DocxDesignReport Docx]
-     * [DocxDesignReportMacro Macro]
-    * [ODTDesignReport ODT]
-     * [ODTDesignReportMacro Macro]
+* [User's Guide](UsersGuide)
+  * [Design report](DesignReport)
+    * [Docx](DocxDesignReport)
+     * [Macro](DocxDesignReportMacro)
+    * [ODT](ODTDesignReport)
+     * [Macro](ODTDesignReportMacro)
     * Syntax
       * Freemarker
       * Velocity
