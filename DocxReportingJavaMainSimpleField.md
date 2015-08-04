@@ -1,6 +1,6 @@
 # Simple/Hyperlink field
 
-The [[Docx Reporting Java Main|Docx Reporting in Java Main]] section show you how to manage simple field with Mergefield. To se a field in the docx document to merge with a Java data model, you can use :
+The [Docx Reporting in Java Main](DocxReportingJavaMain) section show you how to manage simple field with Mergefield. To se a field in the docx document to merge with a Java data model, you can use :
 
  - Mergefield.
  - Hyperlink if you wish display hyperlink.
