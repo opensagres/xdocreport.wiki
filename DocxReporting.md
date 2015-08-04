@@ -1,6 +1,6 @@
 # Docx Reporting
 
-XDocReport give you the capability to generate report from Docx created with MS Word. Fields to replace are created by using Freemarker/Velocity syntax (ex : $name). If you want test docx report quickly, you can read [[Docx Reporting Quick Start|Quick Start]] section.
+XDocReport give you the capability to generate report from Docx created with MS Word. Fields to replace are created by using Freemarker/Velocity syntax (ex : $name). If you want test docx report quickly, you can read [Quick Start](DocxReportingQuickStart) section.
 
 XDocReport with docx can be used in several context : 
 
