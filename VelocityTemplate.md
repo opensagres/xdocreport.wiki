@@ -8,7 +8,7 @@ See [http://velocity.apache.org/](http://velocity.apache.org/)
 
 Create class NullValueInsertionEventHandler which implements ReferenceInsertionEventHandler from Velocity that implements the bahaviour of Velocity:
 
-```
+```java
 public class NullValueInsertionEventHandler implements ReferenceInsertionEventHandler {
 
 	@Override
@@ -23,7 +23,7 @@ public class NullValueInsertionEventHandler implements ReferenceInsertionEventHa
 
 Use NullValueInsertionEventHandler  like this : 
 
-```
+```java
 IContext context = report.createContext();
 
 EventCartridge eventCartridge = new EventCartridge();
