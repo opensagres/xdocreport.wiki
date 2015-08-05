@@ -1,10 +1,12 @@
 # Docx Reporting in Java Main
 
-This section explains step by step how generate a report created with MS Word docx by using Velocity syntax to set fields to replace. You can download [docxandvelocity-*-sample.zip](http://code.google.com/p/xdocreport/downloads) which is the project explained in this section. 
+This section explains step by step how to generate a report created with MS Word docx by using Velocity syntax to set fields to replace. You can download [docxandvelocity-*-sample.zip](http://code.google.com/p/xdocreport/downloads) which is the project explained in this section. 
 
 We will create a basic docx document *DocxProjectWithVelocity.docx* : 
 
-[The _$project.Name_ is a merge field and project is Java model Project class which define _Project#getName()_. The field name start with _project_ because we will register the Java Model with _project_ key in the context like this : 
+![](screenshots/DocxProjectWithVelocity.png)
+
+The `$project.Name` is a merge field and project is Java model Project class which define `Project#getName()`. The field name start with _project_ because we will register the Java Model with `project` key in the context like this : 
 
 ```java
 Project project = new Project("XDocReport");
@@ -13,7 +15,7 @@ context.put("project", project);
 
 After report process we will generate the document _DocxProjectWithVelocity_Out.docx_ : 
 
-![](screenshots/DocxProjectWithVelocity_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity.png))
+![](screenshots/DocxProjectWithVelocity_Out.png)
 
 Steps section are : 
 
