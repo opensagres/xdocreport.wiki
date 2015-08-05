@@ -4,6 +4,6 @@ XDocReport give you the capability to generate report from Docx created with MS 
 
 XDocReport with docx can be used in several context : 
 
- - [[Docx Reporting Java Main|Java Main]] if you wish to use XDocReport in **Java Main context**.
+ - [Java Main](DocxReportingJavaMain) if you wish to use XDocReport in **Java Main context**.
  - [WEB Application](DocxReportingWEBApplication) if you wish use XDocReport in **WEB Application context**.
  - [OSGi](DocxReportingOSGi) if you wish use XDocReport in **OSGi context**.
