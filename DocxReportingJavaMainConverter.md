@@ -34,11 +34,11 @@ Add first you must add in your Java project the same JARs explained at [Java Mai
 
 <table>
   <tr><td>**JARs name**</td><td>**Description**</td><td>**OSGi Bundle/Fragment**</td></tr>
-  <tr><td>poi-3.7.jar</td><td>POI</td><td></td></tr>
-  <tr><td>poi-ooxml-3.7.jar</td><td>POI OOXML</td><td></td></tr>
-  <tr><td>xmlbeans-2.3.0.jar</td><td>XML Beans</td><td></td></tr>
-  <tr><td>dom4j-1.6.1.jar</td><td>DOM4J</td><td></td></tr>
-  <tr><td>ooxml-schemas-1.1.jar</td><td>OOXML Schemas</td><td></td></tr>
+  <tr><td>poi-3.11.jar</td><td>POI</td><td>org.apache.poi</td></tr>
+  <tr><td>poi-ooxml-3.11.jar</td><td>POI OOXML</td><td>org.apache.poi</td></tr>
+  <tr><td>ooxml-schemas-1.1.jar</td><td>OOXML Schemas</td><td>org.apache.poi</td></tr>
+  <tr><td>xmlbeans-2.3.0.jar</td><td>XML Beans</td><td>org.apache.xmlbeans</td></tr>
+  <tr><td>dom4j-1.6.1.jar</td><td>DOM4J</td><td>dom4j</td></tr>
 </table>
 
 ## IText JARs
