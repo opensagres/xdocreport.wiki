@@ -42,7 +42,7 @@ Yes it's possible, you can try and play with XDocReport with the online WEB Appl
 
 ## What is the difference with [Birt](http://www.eclipse.org/birt/phoenix/), [JasperReports](http://jasperforge.org/projects/jasperreports) like reporting tool ?
 
- - XDocReport advantage : create your report with MS Word or OpenOffice. With [Birt](http://www.eclipse.org/birt/phoenix/), [JasperReports](http://jasperforge.org/projects/jasperreports) you need to use Report designer. Imagine you wish just change static content in tyour document; with XDocReport you can do it with MS Word or OpenOffice.
+ - XDocReport advantage : create your report with MS Word or OpenOffice. With [Birt](http://www.eclipse.org/birt/phoenix/), [JasperReports](http://jasperforge.org/projects/jasperreports) you need to use Report designer. Imagine you wish just change static content in your document; with XDocReport you can do it with MS Word or OpenOffice.
 
  - XDocReport disadvantage : [Birt](http://www.eclipse.org/birt/phoenix/), [JasperReports](http://jasperforge.org/projects/jasperreports) are very powerfull to generate report (design report with pixel unit) and it can generate a complex report to many format.
 
