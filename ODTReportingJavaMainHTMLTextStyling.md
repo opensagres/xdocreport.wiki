@@ -7,7 +7,7 @@ To style text with HTML syntax, you need tell to XDocReport that you wish to use
 
 To do that you must use FieldsMetadata like this :
 
-```
+```java
 FieldsMetadata metadata = report.createFieldsMetadata();
 metadata.addFieldAsTextStyling("comments", SyntaxKind.Html);
 ```
@@ -26,11 +26,11 @@ You can try it on the online demo :
 
 Create a odt ODTTextStylingWithVelocity.odt with input field nammed "comment" like this : 
 
-[### Java code
+### Java code
 
 Create a Java main class like this:
 
-```
+```java
 package fr.opensagres.xdocreport.samples.odtandvelocity;
 
 import java.io.File;
@@ -84,39 +84,39 @@ public class ODTTextStylingWithVelocity {
 
 This class will generate this report : 
 
-[## Use Velocity/Freemarker in HTML
+## Use Velocity/Freemarker in HTML
 
 Since *[XDocReport095 XDocReport 0.9.5](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTTextStylingExplanation3.png)), you can use Velocity/Freemarker in the HTML content.
 
 To do that you must use FieldsMetadata like this (with true parameter) :
 
-```
+```java
 FieldsMetadata metadata = report.createFieldsMetadata();
 metadata.addFieldAsTextStyling("comments", SyntaxKind.Html, true);
 ```
 
 Imagine you have putted your context like this : 
 
-```
+```java
 context.put("project", "XDocReport");
 context.put("url", "http://code.google.com/p/xdocreport");
 ```
 
 You can use **$project** and **$url** (for Velocity) and **${project}** and **${url}** (for Freemarker) in your html : 
 
-```
+```java
 context.put("comments", "<a href=\"$url\">$project</a> ");
 ```
 
 which in this case is the same thing than : 
 
-```
+```java
 context.put("comments", "<a href=\"http://code.google.com/p/xdocreport\">XDocReport</a> ");
 ```
 
 You can use any Velocity/Freemarker directives (ex:use #foreach/[in your HTML to generate for instance  some ul/li list : 
 
-```
+```java
 context.put("comments", "
 <ul>
 #set ($planets = ['Earth', 'Mars', 'Neptune'](#list)))
@@ -128,7 +128,7 @@ context.put("comments", "
 
 which in this case is the same thing than : 
 
-```
+```java
 context.put("comments", "<ul><li>Earth</li><li>Mars</li><li>Neptune</li></ul>");
 ```
 
