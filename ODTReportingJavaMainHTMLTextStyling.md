@@ -155,9 +155,8 @@ You can find samples [ODTTextStylingWithDirectiveWithFreemarker.java](http://cod
 
 ### Attributes
 
-<table>
-  <tr><td>**Style**</td><td>**Syntax sample**</td><td>**Supported**</td></tr>
-  <tr><td>Page Break Before</td><td>`<p style="page-break-before:always">`text`</p>`</td><td>Since *[XDocReport 0.9.8](XDocReport098)</td></tr>
-  <tr><td>Page Break After</td><td>`<p style="page-break-after:always">`text`</p>`</td><td>Since *[XDocReport 0.9.8](XDocReport098)</td></tr>
-  <tr><td>Text Alignment</td><td>`<p style="text-align:left|center|right|justify">`text`</p>`</td><td>Since *[XDocReport 1.0.2](XDocReport102)</td></tr>
-</table>
+| **Style**  |**Syntax sample** |**Supported**|
+|---|---|---|
+| Page Break Before  |`<p style="page-break-before:always">text</p>`| Since [XDocReport 0.9.8](XDocReport098) |
+| Page Break After |`<p style="page-break-after:always">text</p>`| Since [XDocReport 0.9.8](XDocReport098) |
+| Text Alignment   |`<p style="text-align:left|center|right|justify">text</p>`| Since [XDocReport 1.0.2](XDocReport102) |
