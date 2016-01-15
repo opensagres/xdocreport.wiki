@@ -81,7 +81,7 @@ developers.add(developer2);
 context.put("developers", developers);
 ```
 
-#foreach or [#list  must be added before the row, to generate this directive automaticly, you must use FieldsMetadata to tell which fields can generate #foreach in a row table : 
+#foreach or [#list]  must be added before the row, to generate this directive automaticly, you must use FieldsMetadata to tell which fields can generate #foreach in a row table : 
 
 ```
 FieldsMetadata metadata = new FieldsMetadata();
