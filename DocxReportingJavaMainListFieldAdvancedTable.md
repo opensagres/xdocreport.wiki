@@ -2,11 +2,11 @@
 
 [[Docx Reporting Java Main List Field In Table|Loop for fields in table row with FieldsMetadata]] is **the easiest mean to generate table row** from a Java object collection, because when you design your report with MS Word you need not to write some loop script (Freemarker, Velocity....): XDocReport use FieldsMetadata to generate loop script with lazy mode.
 
-However [[Docx Reporting Java Main List Field In Table|Loop for fields in table row with FieldsMetadata]] mean is limited if you wish generate more **powerful report** like : 
+However [[Docx Reporting Java Main List Field In Table|Loop for fields in table row with FieldsMetadata]] mean is limited if you wish generate more **powerful report** like: 
 
  - manage a **color for odd/even row** in a table :
 
-[- manage *a table in a loop* (ex : loop for developers and generate a table to display roles per developer):
+ - manage *a table in a loop* (ex : loop for developers and generate a table to display roles per developer):
 
 ![](screenshots/DocxAdvancedTableTableInLoop.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxAdvancedTableOddEven.png))
 
@@ -29,7 +29,8 @@ And write that with Freemarker :
 ```
 [developers as d](#list)
   ${d.name}
-[```
+[
+```
 
 Problem with loop for table row is that it's not possible to set the start/end directive loop of the template engine before and after the table row with MS Word. 
 
@@ -58,7 +59,8 @@ And write that with Freemarker :
 And write that with Freemarker : 
 
 ```
-@after-row[```
+@after-row[
+```
 
 ## Token configuration
 
@@ -71,16 +73,15 @@ metadata.setAfterRowToken("@/row");
 
 IXDocReport report = ...			
 report.setFieldsMetadata(metadata);
-}}}	
-
-After that you can write : 
+```
+After that you can write: 
 
 ```
 @row#foreach($d in $developers)
 @/row#end
 ```
 
-instead of writing : 
+instead of writing: 
 
 ```
 @before-row#foreach($d in $developers)
@@ -137,7 +138,8 @@ Each Freemarker scripts must be inserted in a Mergefield. After XDocReport proce
 ------------------------------------------------------------------------
 ${d.name}         | ${d.lastName}   |  ${d.mail}
 ------------------------------------------------------------------------
-[```
+[
+```
 
 ### Manage a *color for odd/even row*
 
@@ -211,7 +213,8 @@ ${d.name}         | ${d.lastName}   |  ${d.mail}
 [------------------------------------------------------------------------
 ${d.name}         | ${d.lastName}   |  ${d.mail}
 ------------------------------------------------------------------------
-[/#if](#else])[```
+[/#if](#else])[
+```
 
 ### Manage a table in a loop
 
