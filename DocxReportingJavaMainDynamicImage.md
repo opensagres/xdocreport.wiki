@@ -1,33 +1,33 @@
 # Dynamic Image
 
-Since **[XDocReport 0.9.1](XDocReport091)**, it's possible to manage **dynamic images** for docx document. If you wish manage a dynamic image, you must : 
+Since **[XDocReport 0.9.1](XDocReport091)**, it's possible to manage **dynamic images** for docx document. If you wish manage a dynamic image, you must: 
 
- - [design you docx](#Design_Docx_Dynamic_Image) document to insert **dynamic image** :
+ - [design you docx](#Design_Docx_Dynamic_Image) document to insert **dynamic image**:
    - insert a "template" image (any image).
    - set a name (ex: logo) for the image by using Bookmark.
  - [register an instance of fr.opensagres.xdocreport.document.images.](#Create)*IImageProvider* in the model context with a name (ex: logo) which is enable to write binary of the image in the generated docx report.
 
 In this section we will design a docx document with a "template" dynamic image like this:
 
-[After report generation, the "template" dynamic image 
+After report generation, the "template" dynamic image 
 
 ![](screenshots/template.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocityAndImage.png))
 
-will be replaced with a real logo image : 
+will be replaced with a real logo image: 
 
-[to generate this report : 
+to generate this report: 
 
 ![](screenshots/DocxProjectWithVelocityAndImage_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/logo.png))
 
 ## Design Docx Dynamic Image
 
-Insert a template image (ex: [in your docx and create a Bookmark linked to this image with the name *logo* : 
+Insert a template image (ex: [in your docx and create a Bookmark linked to this image with the name *logo*: 
 
 ![](screenshots/DocxProjectWithVelocityAndImage.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png))).
 
-Please check that Bookmark *logo" is linked to the image :
+Please check that Bookmark *logo" is linked to the image:
 
-[If you don't know how to do that, please read [DocxDesignReport#Manage_Dynamic_Image Manage Dynamic Image](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxCreateDynamicImage5.png)) section.
+If you do not know how to do that, please read [DocxDesignReport#Manage_Dynamic_Image Manage Dynamic Image](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxCreateDynamicImage5.png)) section.
 
 ## Create DocxProjectWithVelocityAndImage
 
@@ -42,7 +42,7 @@ metadata.addFieldAsImage("logo");
 report.setFieldsMetadata(metadata);
 ```
 
-Therefore context must be populated with the binary of the image by using an instance of fr.opensagres.xdocreport.document.images.**IImageProvider**. For example you can do that: 
+Therefore context must be populated with the binary of the image by using an instance of `fr.opensagres.xdocreport.document.images.IImageProvider`. For example you can do that: 
 
 ```java
 IImageProvider logo = new ClassPathImageProvider(DocxProjectWithVelocityAndImage.class, "logo.png");
@@ -51,7 +51,7 @@ context.put("logo", logo);
 
 In this example image is stored in the same package than DocxProjectWithVelocityAndImage class. It exists another implementation of IImageProvider if you want load image from another mean (like file). Please read [IImageProvider section](#IImageProvider).
 
-Create fr.opensagres.xdocreport.samples.docxandvelocity.**DocxProjectWithVelocityAndImage** class like this : 
+Create fr.opensagres.xdocreport.samples.docxandvelocity.**DocxProjectWithVelocityAndImage** class like this: 
 
 ```java
 package fr.opensagres.xdocreport.samples.docxandvelocity;
@@ -110,13 +110,13 @@ public class DocxProjectWithVelocityAndImage {
 }
 ```
 
-Run *DocxProjectWithVelocityAndImage* Java class and *DocxProjectWithVelocityAndImage_Out.docx* will be generated in your project home : 
+Run *DocxProjectWithVelocityAndImage* Java class and *DocxProjectWithVelocityAndImage_Out.docx* will be generated in your project home: 
 
 ![](screenshots/DocxProjectWithVelocityAndImage_Out.png)(]).
 
 # Name image different of the context
 
-Sometimes your image IImageProvider can be able to come from your object model. Imagine you have Project#getLogo() : 
+Sometimes your image `IImageProvider` can be able to come from your object model. Imagine you have `Project#getLogo()`: 
 
 ```java
 public class Project {
@@ -131,7 +131,7 @@ public class Project {
 Name of the bookmark should be **project.Logo**. Unfortunately, bookmark can have dot in the name. So you can manage a mapping between the bookmark name and the Java context model, by using FieldsMetada : 
 
  1. you can name the bookmark with **logo** name.
- 1. set the mapping between the Java model and the bookmark name like this :
+ 1. set the mapping between the Java model and the bookmark name like this:
 
 ```java
 // Create fields metadata to manage image
@@ -142,7 +142,7 @@ report.setFieldsMetadata(metadata);
 
 # IImageProvider
 
-XDocReport provides several implementation of IImageProvider : 
+XDocReport provides several implementation of `IImageProvider`: 
 
 <table>
   <tr><td>**Class**</td><td>**Description**</td></tr>
@@ -153,7 +153,7 @@ XDocReport provides several implementation of IImageProvider :
 
 ## ClassPathImageProvider
 
-Here a sample to load image "logo.png" stored in the package of the class DocxProjectWithVelocityAndImage :
+Here a sample to load image "logo.png" stored in the package of the class `DocxProjectWithVelocityAndImage`:
 
 ```java
 IImageProvider logo = new ClassPathImageProvider(DocxProjectWithVelocityAndImage.class, "logo.png");
@@ -177,7 +177,7 @@ You can find JUnit TestCase in the [FileImageProviderTestCase.java](http://code.
 
 ## ByteArrayImageProvider
 
-Here a sample to load image "logo.png" from a byte array (or input  stream):
+Here a sample to load image "logo.png" from a byte array (or input stream):
 
 ```java
 byte[imageByteArray = ...
@@ -185,13 +185,13 @@ IImageProvider logo = new ByteArrayImageProvider(imageByteArray);
 context.put("logo", logo);
 ```
 
-You can change the content byte array (or input  stream) like this:
+You can change the content byte array (or input stream) like this:
 
 ```java
-byte[](]) imageByteArray = ...
+byte[] imageByteArray = ...
 IImageProvider logo = new ByteArrayImageProvider(imageByteArray);
 // Change image content
-byte[newImageByteArray = ...
+byte[] newImageByteArray = ...
 logo.setImageByteArray(newImageByteArray);
 ```
 
@@ -203,7 +203,7 @@ At this step, image size inserted in the generated report take the same size tha
 
 This section will be based on the [DocxProjectWithFreemarkerAndImage.java](http://code.google.com/p/xdocreport/source/browse/samples/fr.opensagres.xdocreport.samples.docxandfreemarker/src/fr/opensagres/xdocreport/samples/docxandfreemarker/DocxProjectWithFreemarkerAndImage.java?repo=samples) sample.
 
-This sample is based on this image logo (to see the real size) : 
+This sample is based on this image logo (to see the real size): 
 
 ## Use the "template" image size
 
@@ -241,7 +241,7 @@ The generated report display the logo with the original size:
 
 ## Set a size for the image
 
-You can set a size (width and height) in a pixel unit like this : 
+You can set a size (width and height) in a pixel unit like this: 
 
 ```java
 FieldsMetadata metadata = new FieldsMetadata();
@@ -275,7 +275,7 @@ context.put("ratioSizeLogo", ratioSizeLogo);
 
 The generated report display the logo with the forced width and computed height : 
 
-[It's important to set IImageProvider#setResize(true) : 
+It is important to set IImageProvider#setResize(true): 
 
 ```java
 ratioSizeLogo.setResize(true);
@@ -303,22 +303,19 @@ Caused by: fr.opensagres.xdocreport.core.XDocReportException: Image provider for
 	at fr.opensagres.xdocreport.document.images.AbstractImageRegistry.processNullImage(AbstractImageRegistry.java:106)
 ```
 
- - or remove the "image" template in the generated report :
-
-[- keep the "image" template in the generated report :
+ - or remove the "image" template in the generated report 
+ - keep the "image" template in the generated report :
 
 ![](screenshots/DocxDynamicImageImageTemplate.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxDynamicImageRemoveImageTemplate.png))
 
-Those 3 behaviours can be managed by using the following enum : 
+Those three behaviours can be managed by using the following enum: 
 
 ```java
 package fr.opensagres.xdocreport.template.formatter;
 
 public enum NullImageBehaviour
 {
-
-    ThrowsError, RemoveImageTemplate, KeepImageTemplate
-    
+    ThrowsError, RemoveImageTemplate, KeepImageTemplate  
 }
 ```
 
@@ -350,7 +347,7 @@ You can find samples :
 
 Using IImageProvider in your POJO model could be annoying because POJO have a *big dependencies to XDocreport*. Sometimes you prefer using your own Image POJO or use Java Type like InputStream, byte[](]/file) or File.
 
-Since **[XDocReport 0.9.7](XDocReport097)** you can avoid using IImageProvider :
+Since **[XDocReport 0.9.7](XDocReport097)** you can avoid using IImageProvider:
 
 ```java
 public class Project {
@@ -361,7 +358,7 @@ public class Project {
 }
 ```
 
-and using any Java Class. Here an example with InputStream : 
+and using any Java Class. Here an example with InputStream: 
 
 ```java
 public class Project {
@@ -374,7 +371,7 @@ public class Project {
 
 ### Samples
 
-You can find samples :
+You can find samples:
 
  - with docx and Velocity in the [DocxProjectWithVelocityAndImageWithoutImageProvider.java](http://code.google.com/p/xdocreport/source/browse/samples/fr.opensagres.xdocreport.samples.docxandvelocity/src/fr/opensagres/xdocreport/samples/docxandvelocity/DocxProjectWithVelocityAndImageWithoutImageProvider.java?repo=samples)
 
