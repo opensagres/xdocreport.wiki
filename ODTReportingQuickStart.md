@@ -12,9 +12,11 @@ We answer to read [ODT Reporting](ODTReporting) section for more explanation abo
 
 In this section we will design the following ODT report by using the OOo extension **fr.opensagres.xdocreport.openoffice.macro-xxx.oxt** macro :
 
-[We will preview with OOo extension *fr.opensagres.xdocreport.openoffice.macro-xxx.oxt* macro and generate with Java main this ODT :
+![](screenshots/ODTReportingQuickStart_MacroOverview1.png)
 
-![](screenshots/ODTReportingQuickStart_MacroOverview2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTReportingQuickStart_MacroOverview1.png))
+We will preview with OOo extension *fr.opensagres.xdocreport.openoffice.macro-xxx.oxt* macro and generate with Java main this ODT :
+
+![](screenshots/ODTReportingQuickStart_MacroOverview2.png)
 
 # XDocReport Tools
 
