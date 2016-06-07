@@ -4,7 +4,9 @@ This section explains step by step how generate a report created with OpenOffice
 
 We will create a basic odt document *ODTProjectWithVelocity.odt* : 
 
-[The _$project.Name_ is an input field and project is Java model Project class which define _Project#getName()_. The field name start with _project_ because we will register the Java Model with _project_ key in the context like this : 
+![](screenshots/ODTProjectWithVelocity.png)
+
+The _$project.Name_ is an input field and project is Java model Project class which define _Project#getName()_. The field name start with _project_ because we will register the Java Model with _project_ key in the context like this : 
 
 ```
 Project project = new Project("XDocReport");
@@ -13,7 +15,7 @@ context.put("project", project);
 
 After report process we will generate the document _ODTProjectWithVelocity_Out.odt_ : 
 
-![](screenshots/ODTProjectWithVelocity_Out.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocity.png))
+![](screenshots/ODTProjectWithVelocity_Out.png)
 
 Steps section are : 
 
@@ -88,7 +90,7 @@ Add Velocity JARs :
 
 Now you can create your Java model that you wish use in your odt report. In this section we will use Java Project model like this : 
 
-```
+```java
 package fr.opensagres.xdocreport.samples.odtandvelocity.model;
 
 public class Project {
@@ -113,9 +115,9 @@ At this step you can create your odt report with OpenOffice with the content :
 
 ![](screenshots/ODTProjectWithVelocity.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTProjectWithVelocity_AddJARs.png))
 
-For the field to replace *$project.Name*, it is advice to use MergeField (Champs de fusion) and not to type directly *$project.Name* in your documentation (TODO : explain why).
+For the field to replace *$project.Name*, it is advice to use Input-Field and not to type directly *$project.Name* in your documentation (TODO : explain why).
 
-You can note for this sample that you can style field. If you don't know how create Mergefield, please see [ODT Design Report](ODTDesignReport) section.
+You can note for this sample that you can style field. If you don't know how create Input-Field, please see [ODT Design Report](ODTDesignReport) section.
 
 # 4. Generate odt report
 
@@ -123,7 +125,7 @@ Once you have create odt, save it in your project. In this sample the odt report
 
 Create Java class ODTProjectWithVelocity to load **ODTProjectWithVelocity.odt** and generate report in file **ODTProjectWithVelocity_Out.odt** like this :  
 
-```
+```java
 package fr.opensagres.xdocreport.samples.odtandvelocity;
 
 import java.io.File;
