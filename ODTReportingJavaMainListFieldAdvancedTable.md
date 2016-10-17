@@ -31,7 +31,8 @@ And write that with Freemarker :
 ```
 [developers as d](#list)
   ${d.name}
-[```
+[
+```
 
 Problem with loop for table row is that it's not possible to set the start/end directive loop of the template engine before and after the table row with MS Word. 
 
@@ -60,7 +61,8 @@ And write that with Freemarker :
 And write that with Freemarker : 
 
 ```
-@after-row[```
+@after-row[
+```
 
 ## Token configuration
 
@@ -73,7 +75,8 @@ metadata.setAfterRowToken("@/row");
 
 IXDocReport report = ...			
 report.setFieldsMetadata(metadata);
-}}}	
+}}}
+```	
 
 After that you can write : 
 
@@ -139,7 +142,8 @@ Each Freemarker scripts must be inserted in a Mergefield. After XDocReport proce
 ------------------------------------------------------------------------
 ${d.name}         | ${d.lastName}   |  ${d.mail}
 ------------------------------------------------------------------------
-[```
+[
+```
 
 ### Manage a *color for odd/even row*
 
@@ -213,7 +217,8 @@ ${d.name}         | ${d.lastName}   |  ${d.mail}
 [------------------------------------------------------------------------
 ${d.name}         | ${d.lastName}   |  ${d.mail}
 ------------------------------------------------------------------------
-[/#if](#else])[```
+[/#if](#else])[
+```
 
 ### Manage a table in a loop
 
