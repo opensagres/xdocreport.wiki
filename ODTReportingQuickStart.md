@@ -28,11 +28,11 @@ Since [XDocReport 0.9.5](XDocReport095), XDocReport provides Tools that you can 
 
 Download this zip, and unzip it in a folder (in this section, zip is unzipped to **C:\XDocReport**):
 
+![](screenshots/QuickStart_UnzipTools.png)
+
 ## Create xdocreport-quickstart-odt
 
 Create a Java Project with your favorite IDE and copy/paste the JARs from the *lib* folder (coming from the zip) to your Java Project and add JARs in your classpath. In this section *xdocreport-quickstart-odt* Eclipse Java project is created : 
-
-![](screenshots/ODTQuickStart_EclipseProjectLib.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_UnzipTools.png))
 
 ## Java Model
 
