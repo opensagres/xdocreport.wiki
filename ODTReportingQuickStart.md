@@ -157,13 +157,15 @@ At this step we can *design the ODT report with the OOo Extension fr.opensagres.
 
 To install OOo Extension fr.opensagres.xdocreport.openoffice.macro-xxx.oxt, open the file fr.opensagres.xdocreport.openoffice.macro-xxx.oxt which launch OpenOffice/LibreOffice and display this popup : 
 
-![](screenshots/ODTQuickStart_InstallOXT1.png)(CDATA[]]></description>)
+![](screenshots/ODTQuickStart_InstallOXT1.png)
 
 Click on OK button and accept the license : 
 
-[This action will install the XDocReport extension : 
+![](screenshots/ODTQuickStart_InstallOXT2.png)
 
-![](screenshots/ODTQuickStart_InstallOXT3.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTQuickStart_InstallOXT2.png))
+This action will install the XDocReport extension : 
+
+![](screenshots/ODTQuickStart_InstallOXT3.png)
 
 Close OpenOffice/LibreOffice and reopon it. If installation was done with no errors, you will see the new XDocReport menu : 
 
