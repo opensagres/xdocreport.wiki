@@ -8,7 +8,7 @@ Since [XDocReport 0.9.5](XDocReport095) provides XDocReport Tools and you can de
 
 The OOo extension fr.opensagres.xdocreport.openoffice.macro-xxx.oxt **helps you to design** the ODT report, but it is **not required** to generate ODT reporting in your Java application. This macro is very useful to design ODT report but it doesn't manage advanced reporting (like if condition, complex loop).
 
-We answer to read [ODT Reporting](ODTReporting) section for more explanation about ODT reporting to know which JARs you must use (Maven is adwiced for instance).
+We suggest to read [ODT Reporting](ODTReporting) section for more explanation about ODT reporting to know which JARs you must use (Maven is adwiced for instance).
 
 In this section we will design the following ODT report by using the OOo extension **fr.opensagres.xdocreport.openoffice.macro-xxx.oxt** macro :
 
@@ -28,19 +28,17 @@ Since [XDocReport 0.9.5](XDocReport095), XDocReport provides Tools that you can 
 
 Download this zip, and unzip it in a folder (in this section, zip is unzipped to **C:\XDocReport**):
 
-[# Java Project quickstart
-
 ## Create xdocreport-quickstart-odt
 
-Create you a Java Project with your favorite IDE and copy/paste the JARs from the *lib* folder (coming from thz zip) to your Java Project and add JARs in your classpath. In this section *xdocreport-quickstart-odt* Eclipse Java project is created : 
+Create a Java Project with your favorite IDE and copy/paste the JARs from the *lib* folder (coming from the zip) to your Java Project and add JARs in your classpath. In this section *xdocreport-quickstart-odt* Eclipse Java project is created : 
 
 ![](screenshots/ODTQuickStart_EclipseProjectLib.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_UnzipTools.png))
 
 ## Java Model
 
-Create you your Java model classes. In this section we will create Project and Developer model. Create fr.opensagres.xdocreport.quickstart.model.**Project** class like this:
+Create your Java model classes. In this section we will create Project and Developer model. Create fr.opensagres.xdocreport.quickstart.model.**Project** class like this:
 
-```
+```java
 package fr.opensagres.xdocreport.quickstart.model;
 
 public class Project {
@@ -59,7 +57,7 @@ public class Project {
 
 Create fr.opensagres.xdocreport.quickstart.model.**Developer** class like this:
 
-```
+```java
 package fr.opensagres.xdocreport.quickstart.model;
 
 public class Developer {
@@ -93,7 +91,7 @@ public class Developer {
 
 The OOo extension **fr.opensagres.xdocreport.openoffice.macro-xxx.oxt** macro needs XML fields. You can generate it from the Java model. Create the fr.opensagres.xdocreport.quickstart.**GenerateXMLFields** class like this: 
 
-```
+```java
 package fr.opensagres.xdocreport.quickstart;
 
 import java.io.File;
@@ -129,11 +127,11 @@ public class GenerateXMLFields {
 
 If you run the Java main and you refresh your Eclipse Project, *project.fields.xml* is generated: 
 
-![](screenshots/ODTQuickStart_GenerateXMLFields.png)(])
+![](screenshots/ODTQuickStart_GenerateXMLFields.png)
 
 Here the content of the project.fields.xml : 
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <fields templateEngineKind="Velocity" >
 	<description><![<field name="project.Name" list="false" imageName="" syntaxKind="">
