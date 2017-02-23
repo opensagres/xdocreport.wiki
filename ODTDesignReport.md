@@ -13,9 +13,10 @@ To [manage Dynamic Image](#Manage_Dynamic_Image) in your ODT report you must :
  - set a name for the image.
 
 For the "template" image you can for instance use this image : 
-[# Create Field with OppenOffice
 
-This section explain how add Field *$project.Name* after Project: content. Here steps to add this Field : 
+# Create Field with OppenOffice
+
+This section explains how to add Field *$project.Name* after Project: content. Here steps to add this Field : 
 
  - Do *Ctrl+F2* after Project: content or go at *Insert / Fields / Other..* menu :
 
