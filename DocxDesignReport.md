@@ -4,15 +4,15 @@ XDocReport give you the capability to **create report with MS Word docx**. Field
 
 To add **MergeField** in your docx report you can: 
 
- - [Use standard MS Word MergeField](#Create_with_MS_Word) creation.
- - [[Docx Design Report Macro|Use Macro]] which display in a dialog box fields available for the model.
+ - [Use standard MS Word MergeField](#create-mergefield-with-ms-word) creation.
+ - [Docx Design Report Macro](DocxDesignReportMacro) which display in a dialog box fields available for the model.
 
-To [manage Dynamic Image](#Manage_Dynamic_Image) in your docx report you must : 
+To [manage Dynamic Image](#manage-dynamic-image) in your docx report you must : 
 
  - insert a "template" image (any image).
  - set a name for the image by using Bookmark.
 
-For the "template" image you can for instance use this image : 
+For the "template" image you can for instance use this image : (screenshots/template.png)
 
 # Create MergeField with MS Word
 
@@ -46,7 +46,7 @@ This section explains how to add Dynamic Image **$logo** in a docx document. Her
 
  - go to the menu **Insert/Image** (Insertion/Image) :
 
-- this action opens the dialog to select an image (in this screenshot, template.png ![](screenshots/template.png) is selected:
+- this action opens the dialog to select an image. In this screenshot, template.png ![](screenshots/template.png) is selected:
 
 - after clicking on *Insert* button, image is inserted in the document. Now you must name the image. To do that, we must link with the image a bookmark named with *logo*. To do that, select the image, click on *Insert/Bookmark* (Insertion/Signet) :
 
