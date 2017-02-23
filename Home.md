@@ -9,7 +9,9 @@
 
 `Hello world !`
 
-Here a scheme which show you XDocReport processes to generate report from ODT file : 
+Here a scheme which shows you XDocReport processes to generate report from ODT file : 
+
+![](screenshots/ODTHelloWordWithVelocityProcess.png)
 
 # XDocReport in Action
 
@@ -23,40 +25,41 @@ You can try and play with XDocReport in the online
 
 XDocReport is *modular* and very light (no need to install MS Office, LibreOffice in your server). You can *choose the XML document type to manage (docx, odt...)* and *choose the template engine* to use switch the syntax used in the document and choose converter if you need to converet report generation to another format (PDF...).
 
-  1. you create your report with :
+  * you create your report with :
     - OpenOffice : odt,ods format are supported.
     - MS Word : docx format are supported.
-  1. you use template engine switch the syntax  your prefer:
+  * you use template engine switch the syntax  your prefer:
     - Freemarker : `Hello ${name} !`
     - Velocity : `Hello $name !`
-  1. reporting generation is improved by caching template (coming from zipped XML document entry) when a second generation is done.
-  1. debug process of report generation.
-  1. Loop for table : TODO improve it.
-  1. Manage dynamic images : TODO develop it.
-  1. Manage XDocReport in OSGi env : TODO develop it.
-  1. Manage XDocReport in WEB env : implements AbstractXDocReportServlet.
-  1. Convert to another format : XDocReport provides several converter (ODT 2 PDF, Docx 2 PDF...) to convert document. Converter can be used just to convert document or after report generation to convert report to another format.
+  * reporting generation is improved by caching template (coming from zipped XML document entry) when a second generation is done.
+    * debug process of report generation.
+    * Loop for table : TODO improve it.
+    * Manage dynamic images : TODO develop it.
+    * Manage XDocReport in OSGi env : TODO develop it.
+    * Manage XDocReport in WEB env : implements AbstractXDocReportServlet.
+    * Convert to another format : XDocReport provides several converter (ODT 2 PDF, Docx 2 PDF...) to convert document. 
+Converter can be used just to convert document or after report generation to convert report to another format.
 
 XDocReport is *modular* means too : 
 
-  1. you can implement your own template engine. By default Velocity and Freemarker are implemented.
-  1. you can implement your own converter. XDocReport implements today ODT 2 PDF (via ODFDOM+iText and Docx 2 PDF (via POI+iText).
+- you can implement your own template engine. By default Velocity and Freemarker are implemented.
+- you can implement your own converter. XDocReport implements today ODT 2 PDF (via ODFDOM+iText and Docx 2 PDF (via POI+iText).
 
 # XDocReport API
 
-XDocReport give you the capability to : 
+XDocReport gives you the capability to : 
 
-  1. generate report source format 2 source format  (ex : ODT 2 ODT).
-  1. convert document to another format (ex : ODT 2 PDF).
-  1. generate report and convert it to another format than source format.
+  * generate report source format 2 source format  (ex : ODT 2 ODT).
+  * convert document to another format (ex : ODT 2 PDF).
+  * generate report and convert it to another format than source format.
 
 ## Report Generation
 
 Imagine you have ODTHelloWordWithVelocity.odt which contains : 
 
-{{{Hello $name!}}}
-
-![](screenshots/ODTHelloWordWithVelocityProcess.png)
+```
+Hello $name!
+```
 
 Use this code : 
 
@@ -76,7 +79,9 @@ report.process(context, out);
 
 This sample generate the ODTHelloWordWithVelocity_Out.odt report with this content : 
 
-{{{Hello world!}}}
+```
+Hello world!
+```
 
 ![](screenshots/ODTHelloWordWithVelocity_Out.png)
 
@@ -96,7 +101,6 @@ InputStream in= new FileInputStream(new File("ODTHelloWord.odt"));
 OutputStream out = new FileOutputStream(new File("ODTHelloWord2PDF.pdf"));
 converter.convert(in, out, options);					
 ```
-
 NOTE : by default the ODT 2 PDF converter is done with ODT->XSL-FO->FOP.
 
 ## Report generation with Converter
@@ -119,5 +123,4 @@ Options options = Options.getTo(ConverterTypeTo.PDF);
 OutputStream out = new FileOutputStream(new File("ODTHelloWordWithVelocity_Out.odt"));
 report.convert(context, options, out);
 ```
-
 NOTE : XDocReport provides default converter, but you can implement your own converter if you need.
