@@ -4,7 +4,7 @@ XDocReport give you the capability to **create report with OppeOffice ODT**. Fie
 
 To add InputField in your ODT report you can : 
 
- - [Use standard OppenOffice Input Field](#Create_Field_with) creation.
+ - [Use standard OppenOffice Input Field](#create-field-with-oppenoffice) creation.
  - [Use Macro](ODTDesignReportMacro) which display in a dialog box fields available for the model.
 
 To [manage Dynamic Image](#Manage_Dynamic_Image) in your ODT report you must : 
