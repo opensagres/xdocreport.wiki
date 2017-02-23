@@ -199,7 +199,7 @@ the fields dialog opens and treeview is populated with fields coming from the **
 
 ### Preview/Settings
 
-Since [http://code.google.com/p/xdocreport/wiki/XDocReport095 XDocReport 0.9.5], XDocReport provides the capability to generate a report with **Java command** by calling fr.opensagres.xdocreport.document.tools.**Main** class. The preview feature uses this Java command by calling the **xdrtools.bat** (if your OS is Windows) or **xdrtools.sh** (if your OS is Linux) which call fr.opensagres.xdocreport.document.tools.**Main**. 
+Since [XDocReport 0.9.5](XDocReport095), XDocReport provides the capability to generate a report with **Java command** by calling fr.opensagres.xdocreport.document.tools.**Main** class. The preview feature uses this Java command by calling the **xdrtools.bat** (if your OS is Windows) or **xdrtools.sh** (if your OS is Linux) which call fr.opensagres.xdocreport.document.tools.**Main**. 
  
 So you must **select the xdrtools.bat file** or **xdrtools.sh** according your OS. To do that, click on **Settings** menu :
 
