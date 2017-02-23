@@ -22,7 +22,7 @@ This section explains how to add Field `$project.Name` after Project: content. H
 
 ![](screenshots/ODTCreateField1.png)
 
- - this action opens Fields dialog. Click on the `F`unctions` (Fonctions) tab and select `Input field` (Champs de saisie)  :
+ - this action opens Fields dialog. Click on the `Functions` (Fonctions) tab and select `Input field` (Champs de saisie)  :
 
 ![](screenshots/ODTCreateField2.png)
 
