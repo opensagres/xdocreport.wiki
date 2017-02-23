@@ -12,7 +12,7 @@ To [manage Dynamic Image](#manage-dynamic-image) in your ODT report you must :
  - insert a "template" image (any image).
  - set a name for the image.
 
-For the "template" image you can for instance use this image : 
+For the "template" image you can for instance use this image : ![](screenshots/template.png)
 
 # Create Field with OppenOffice
 
