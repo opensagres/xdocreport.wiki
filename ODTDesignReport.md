@@ -16,27 +16,33 @@ For the "template" image you can for instance use this image :
 
 # Create Field with OppenOffice
 
-This section explains how to add Field *$project.Name* after Project: content. Here steps to add this Field : 
+This section explains how to add Field `$project.Name` after Project: content. Here steps to add this Field : 
 
- - Do *Ctrl+F2* after Project: content or go at *Insert / Fields / Other..* menu :
+ - Do `Ctrl+F2` after Project: content or go at `Insert / Fields / Other..` menu :
 
-![](screenshots/ODTCreateField1.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png).)
+![](screenshots/ODTCreateField1.png)
 
- - this action opens Fields dialog. Click on the **Functions** (Fonctions) tab and select **Input field** (Champs de saisie)  :
+ - this action opens Fields dialog. Click on the `F`unctions` (Fonctions) tab and select `Input field` (Champs de saisie)  :
 
-[- Click on *Insert* (Insérer) button to open Input Field dialog, and type in the textarea the field name *$project.Name* :
+![](screenshots/ODTCreateField2.png)
 
-![](screenshots/ODTCreateField3.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField2.png))
+ - click on `Insert` (Insérer) button to open Input Field dialog, and type in the textarea the field name `$project.Name` :
+
+![](screenshots/ODTCreateField3.png)
 
  - click on OK, field is added to your document :
 
-[- Now you can style it if you wish. To do that, select the whole field :
+![](screenshots/ODTCreateField4.png)
 
-![](screenshots/ODTCreateField5.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField4.png))
+ - Now you can style it if you wish. To do that, select the whole field :
+
+![](screenshots/ODTCreateField5.png)
 
  - Style it as you wish :
 
-[# Manage Dynamic Image
+![](screenshots/ODTCreateField6.png)
+
+# Manage Dynamic Image
 
 This section explains how to add Dynamic Image *$logo* in a ODT document. Here steps to add this dynamic image : 
 
