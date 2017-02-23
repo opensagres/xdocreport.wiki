@@ -7,7 +7,7 @@ To add InputField in your ODT report you can :
  - [Use standard OppenOffice Input Field](#create-field-with-oppenoffice) creation.
  - [Use Macro](ODTDesignReportMacro) which display in a dialog box fields available for the model.
 
-To [manage Dynamic Image](#Manage_Dynamic_Image) in your ODT report you must : 
+To [manage Dynamic Image](#manage-dynamic-image) in your ODT report you must : 
 
  - insert a "template" image (any image).
  - set a name for the image.
@@ -44,24 +44,26 @@ This section explains how to add Field `$project.Name` after Project: content. H
 
 # Manage Dynamic Image
 
-This section explains how to add Dynamic Image *$logo* in a ODT document. Here steps to add this dynamic image : 
+This section explains how to add Dynamic Image `$logo` in a ODT document. Here steps to add this dynamic image : 
 
- - go to the menu *Insert/Image/File...* (Insertion/Image/A partir d'un fichier...) :
+ - go to the menu `Insert/Image/File...` (Insertion/Image/A partir d'un fichier...) :
 
-![](screenshots/ODTCreateDynamicImage1.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateField6.png))
+![](screenshots/ODTCreateDynamicImage1.png)
 
- - this action opens the dialog to select an image (in this screenshot, template.png [is selected) :
+ - this action opens the dialog to select an image. In this screenshot, ![](screenshots/template.png) is selected :
 
-![](screenshots/ODTCreateDynamicImage2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/template.png))
+![](screenshots/ODTCreateDynamicImage2.png)
 
-* after clicking on **Open** button, image is inserted in the document : 
+* after clicking on `Open` button, image is inserted in the document : 
 
-[Now you must name the image. To do that, select the image, click on right button and select *Image...* menu item : 
+![](screenshots/ODTCreateDynamicImage3.png)
 
-![](screenshots/ODTCreateDynamicImage4.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateDynamicImage3.png))
+Now you must name the image. To do that, select the image, click on right button and select `Image...` menu item : 
 
- - this action opens the **Image** dialog box. Go to the **Options** tab and fill the field name with **logo** value:
+![](screenshots/ODTCreateDynamicImage4.png)
+
+ - this action opens the `Image` dialog box. Go to the `Options` tab and fill the field name with `logo` value:
 
 ![](screenshots/ODTCreateDynamicImage5.png)
 
-Click on **OK** button. Dynamic image is now available with **logo** name.
+Click on `OK` button. Dynamic image is now available with `logo` name.
