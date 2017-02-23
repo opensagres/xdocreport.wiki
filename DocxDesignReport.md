@@ -12,7 +12,7 @@ To [manage Dynamic Image](#manage-dynamic-image) in your docx report you must :
  - insert a "template" image (any image).
  - set a name for the image by using Bookmark.
 
-For the "template" image you can for instance use this image : (screenshots/template.png)
+For the "template" image you can for instance use this image : ![](screenshots/template.png)
 
 # Create MergeField with MS Word
 
