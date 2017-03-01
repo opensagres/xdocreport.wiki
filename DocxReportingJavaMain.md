@@ -30,13 +30,13 @@ If you wish to :
  - use Docx with Velocity, you could [download](http://code.google.com/p/xdocreport/downloads/list) **docxandvelocity-`**`-sample.zip*.
 
 
-# 1. Add XDocReport JARs
+# Add XDocReport JARs
 
 XDocReport is very modular. It means that you can choose your document type (odt, docx...) as source report and use template engine syntax to set fields name (Freemarker/Velocity...).
 
 In our case we will generate report from docx with Velocity. So we need to set well JARs in your classpath. Here screen of your Eclipse project (if you are using Eclipse) after adding XDocReport JARs : 
 
-[## Required JARs
+## Required JARs
 
 For any document type and template engine you need to add following JARs : 
 
@@ -86,7 +86,7 @@ Add Velocity JARs :
   <tr><td>oro-2.0.8</td><td>ORO</td></tr>
 </table>
 
-# 2. Create Java model
+# Create Java model
 
 Now you can create your Java model that you wish use in your docx report. In this section we will use Java Project model like this : 
 
@@ -107,7 +107,7 @@ public class Project {
 }
 ```
 
-# 3. Design Docx report
+# Design Docx report
 
 At this step you can create your docx report with MS Word with the content : 
 
@@ -115,7 +115,8 @@ At this step you can create your docx report with MS Word with the content :
 Project: $project.Name
 ```
 
-![](screenshots/DocxProjectWithVelocity.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_AddJARs.png))
+![](screenshots/DocxProjectWithVelocity.png)
+(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_AddJARs.png))
 
 For the field to replace *$project.Name*, **DON'T type directly the field**  in your document otherwise you could have some troubles because MS Word escape your content. 
 
@@ -132,7 +133,7 @@ You can note for this sample that you can style field. If you don't know how cre
 
 NOT : for Freemarker, the square bracket syntax ([instead of <#if) must be used to have valid XML.
 
-# 4. Generate docx report
+# Generate docx report
 
 Once you have create docx, save it in your project. In this sample the docx report was saved with *DocxProjectWithVelocity.docx* name in the *fr.opensagres.xdocreport.samples.docxandvelocity* package of the Java project. 
 
@@ -188,7 +189,7 @@ Your Eclipse project looks like this :
 
 If you open  **DocxProjectWithVelocity_Out.docx** you will see : 
 
-[# 5. Test Performance
+# Test Performance
 
 XDocReport use Velocity/Freemarker cache to improve a lot the performance. To test performance, create  fr.opensagres.xdocreport.samples.docxandvelocity.*DocxProjectWithVelocityTestPerf* class like this which display time process for the first and second report generation : 
 
@@ -278,7 +279,7 @@ The report is retrieved form the registry with this code :
 IXDocReport report2 = XDocReportRegistry.getRegistry().getReport(reportId);
 ```
 
-# 6. More features
+# More features
 
  - [[Docx Reporting Java Main List Field|List Field]], if you wish manage loop for fields.
  - [[Docx Reporting Java Main Converter|Converter (PDF/XHTML)]], if you wish convert report 2 PDF/XHTML.
