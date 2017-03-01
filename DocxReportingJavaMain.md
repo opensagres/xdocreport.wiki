@@ -130,9 +130,9 @@ If you wish to use another template engine directive to manage condition, loop..
 
 It's the same thing than field,  : DON'T type directly the directive*  in your document but use [MergeField](DocxDesignReport#create-mergefield-with-ms-word).
 
-You can note for this sample that you can style field. If you don't know how create [MergeField](DocxDesignReport#create-mergefield-with-ms-word), please see [[Docx Design Report|Docx Design Report]] section.
+You can note for this sample that you can style field. If you don't know how create [MergeField](DocxDesignReport#create-mergefield-with-ms-word), please see [Docx Design Report](DocxDesignReport) section.
 
-NOT : for Freemarker, the square bracket syntax ([instead of <#if) must be used to have valid XML.
+NOTE : for Freemarker, the square bracket syntax ([instead of <#if) must be used to have valid XML.
 
 # Generate docx report
 
@@ -184,7 +184,9 @@ public class DocxProjectWithVelocity {
 
 Your Eclipse project looks like this : 
 
-[Run *DocxProjectWithVelocity* Java class and *DocxProjectWithVelocity_Out.docx* will be generated in your project home : 
+![](screenshots/DocxProjectWithVelocity_Workspace.png)
+
+Run *DocxProjectWithVelocity* Java class and *DocxProjectWithVelocity_Out.docx* will be generated in your project home : 
 
 ![](screenshots/DocxProjectWithVelocity_WorkspaceOut.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Workspace.png))
 
@@ -212,7 +214,7 @@ import fr.opensagres.xdocreport.template.TemplateEngineKind;
 
 public class DocxProjectWithVelocityTestPerf {
 
-	public static void main(String[](http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Out.png)) args) {
+	public static void main(String[] args) {
 		try {
 
 			String reportId = "MyId";
