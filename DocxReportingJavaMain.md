@@ -2,7 +2,7 @@
 
 This section explains step by step how to generate a report created with MS Word docx by using Velocity syntax to set fields to replace. You can download [docxandvelocity-*-sample.zip](http://code.google.com/p/xdocreport/downloads) which is the project explained in this section. 
 
-We will create a basic docx document *DocxProjectWithVelocity.docx* : 
+We will create a basic docx document `DocxProjectWithVelocity.docx` : 
 
 ![](screenshots/DocxProjectWithVelocity.png)
 
@@ -36,6 +36,8 @@ XDocReport is very modular. It means that you can choose your document type (odt
 
 In our case we will generate report from docx with Velocity. So we need to set well JARs in your classpath. Here screen of your Eclipse project (if you are using Eclipse) after adding XDocReport JARs : 
 
+![](screenshots/DocxProjectWithVelocity_AddJARs.png)
+
 ## Required JARs
 
 For any document type and template engine you need to add following JARs : 
@@ -53,7 +55,7 @@ For any document type and template engine you need to add following JARs :
 In this section we wish using docx as document source for report, so you need to add Docx document implementation JAR: 
 
 <table>
-  <tr><td>*JARs name*</td><td>*Description*</td><td>*OSGi Bundle/Fragment*</td></tr>
+  <tr><th>JARs name</th><th>Description</th><th>OSGi Bundle/Fragment</th></tr>
   <tr><td>fr.opensagres.xdocreport.document.docx</td><td>Docx Document implementation</td><td>Fragment -> fr.opensagres.xdocreport.document</td></tr>
 </table>
 
@@ -61,14 +63,14 @@ Note for OSGi : this JAR is a fragment linked to the bundle OSGi fr.opensagres.x
 
 ## Velocity JARs
 
-In this section we wish using Velocity as syntax to set fields, so you need to add Velocity template engine implementation and Velocity JARs. 
+In this section we wish to use Velocity as syntax to set fields, so you need to add Velocity template engine implementation and Velocity JARs. 
 
 ### Velocity Template JAR
 
 Add Velocity template engine implementation JAR: 
 
 <table>
-  <tr><td>*JARs name*</td><td>*Description*</td><td>*OSGi Bundle/Fragment*</td></tr>
+  <tr><th>JARs name</th><th>Description</th><th>OSGi Bundle/Fragment</th></tr>
   <tr><td>fr.opensagres.xdocreport.template.velocity</td><td>Velocity template engine implementation</td><td>Fragment -> fr.opensagres.xdocreport.template</td></tr>
 </table>
 
@@ -79,7 +81,7 @@ Note for OSGi : this JAR is a fragment linked to the bundle OSGi fr.opensagres.x
 Add Velocity JARs : 
 
 <table>
-  <tr><td>*JARs name*</td><td>*Description*</td></tr>
+  <tr><th>JARs name</th><th>Description</th></tr>
   <tr><td>velocity-1.7</td><td>Velocity</td></tr>
   <tr><td>commons-collections-3.2.1</td><td>Commons Collection</td></tr>
   <tr><td>commons-lang-2.4</td><td>Commons Lang</td></tr>
@@ -116,7 +118,6 @@ Project: $project.Name
 ```
 
 ![](screenshots/DocxProjectWithVelocity.png)
-(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_AddJARs.png))
 
 For the field to replace *$project.Name*, **DON'T type directly the field**  in your document otherwise you could have some troubles because MS Word escape your content. 
 
