@@ -28,13 +28,15 @@ Since [XDocReport 0.9.5](XDocReport095), XDocReport provides Tools that you can 
 
 Download this zip, and unzip it in a folder (in this section, zip is unzipped to **C:\XDocReport**):
 
-[# Java Project quickstart
+![](screenshots/QuickStart_UnzipTools.png)
+
+# Java Project quickstart
 
 ## Create xdocreport-quickstart-docx
 
 Create you a Java Project with your favorite IDE and copy/paste the JARs from the *lib* folder (coming from thz zip) to your Java Project and add JARs in your classpath. In this section *xdocreport-quickstart-docx* Eclipse Java project is created : 
 
-![](screenshots/QuickStart_EclipseProjectLib.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_UnzipTools.png))
+![](screenshots/QuickStart_EclipseProjectLib.png)
 
 ## Java Model
 
@@ -159,7 +161,7 @@ At this step we can *design the docx report with the MS Word XDocReport.dotm* by
 
 By default MS Word forbid to execute Macro, so if you open *XDocReport.dotm* with MS Word you will able to not to execute the macro. You have several means to fix this problem. The easy mean is to copy/paste the *macro/XDocReport.dotm* in the *STARTUP* folder of MS Word *C:\Documents and Settings\$USER_NAME\Application Data\Microsoft\Word\STARTUP* where *$USER_NAME* is your Windows user : 
 
-![](screenshots/QuickStart_CopyMacroToSTARTUP.png)(CDATA[]]></description>)
+![](screenshots/QuickStart_CopyMacroToSTARTUP.png)
 
 Close your MS Word if it is opened and reopen it (no need to open the XDocReport.dotm). When MS Word opens, it loads macros comming from the **STARTUP** folder. When your MS Word will be open you will see the following **XDocReport menu** : 
 
@@ -179,7 +181,7 @@ The fields dialog display in a treeview the fields coming from
 
 and **select the directory which contains the project.fields.xml** and click on **Save** button. If the directory is correct, you will see this message: 
 
-[If you click on *Fields* button of *Design* category :
+If you click on *Fields* button of *Design* category :
 
 ![](screenshots/QuickStart_DesignFieldsMenu.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroFieldsSettings.png))
 
