@@ -221,7 +221,7 @@ If you wish generate table from a Java List, you must mark the fiels name as "li
 
 ### Insert Field List in a Paragraph
 
-You can manage loop for fields anywhere (see [DocxReportingJavaMainListFieldAnywhere(here) for more information). To do that,select fields marked as list and click on "Insert List" button : 
+You can manage loop for fields anywhere (see [DocxReportingJavaMainListFieldAnywhere](here) for more information). To do that,select fields marked as list and click on "Insert List" button : 
 
 ![](screenshots/QuickStart_MacroInsertListFieldInTable.png)
 
