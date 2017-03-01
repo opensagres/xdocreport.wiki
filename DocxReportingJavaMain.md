@@ -19,10 +19,10 @@ After report process we will generate the document _DocxProjectWithVelocity_Out.
 
 Steps section are : 
 
- 1. [Add XDocReport JARs](#1._Add_XDocReport_JARs) in your classpath project.
- 1. [Create Java model](#2._Create_Java_model) create your Java model.
- 1. [Design docx report](#3._Design_Docx_report) design your docx report with MS Word by using Velocity syntax to set fields to replace.
- 1. [Generate docx report](#4._Generate_docx_report) generate docx report by using XDocReport API.
+ 1. [Add XDocReport JARs](#add-xdocreport-jars) in your classpath project.
+ 1. [Create Java model](#create-java-model) create your Java model.
+ 1. [Design docx report](#design-docx-report) design your docx report with MS Word by using Velocity syntax to set fields to replace.
+ 1. [Generate docx report](#generate-docx-report) generate docx report by using XDocReport API.
 
 If you wish to : 
 
@@ -41,7 +41,7 @@ In our case we will generate report from docx with Velocity. So we need to set w
 For any document type and template engine you need to add following JARs : 
 
 <table>
-  <tr><td>*JARs name*</td><td>*Description*</td><td>*OSGi Bundle/Fragment*</td></tr>
+  <tr><th>JARs name</th><th>Description</th><th>OSGi Bundle/Fragment</th></tr>
   <tr><td>fr.opensagres.xdocreport.core</td><td>XDocReport Core</td><td>Bundle</td></tr>
   <tr><td>fr.opensagres.xdocreport.document</td><td>Document type API</td><td>Bundle</td></tr>
   <tr><td>fr.opensagres.xdocreport.template</td><td>Template engine API</td><td>Bundle</td></tr>
