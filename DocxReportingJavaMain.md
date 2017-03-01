@@ -128,9 +128,9 @@ If you wish to use another template engine directive to manage condition, loop..
  - [#if, #foreach](http://velocity.apache.org/engine/releases/velocity-1.7/user-guide.html#Directives) ... for [Velocity](http://velocity.apache.org/).
  - [[#if, [#list...](http://freemarker.sourceforge.net/docs/ref_directives.html) for [Freemarker](http://freemarker.sourceforge.net/).
 
-It's the same thing than field,  : DON'T type directly the directive*  in your document but use [MergeField](DocxDesignReport#Create_with_MS_Word).
+It's the same thing than field,  : DON'T type directly the directive*  in your document but use [MergeField](DocxDesignReport#create-mergefield-with-ms-word).
 
-You can note for this sample that you can style field. If you don't know how create [MergeField](DocxDesignReport#Create_with_MS_Word), please see [[Docx Design Report|Docx Design Report]] section.
+You can note for this sample that you can style field. If you don't know how create [MergeField](DocxDesignReport#create-mergefield-with-ms-word), please see [[Docx Design Report|Docx Design Report]] section.
 
 NOT : for Freemarker, the square bracket syntax ([instead of <#if) must be used to have valid XML.
 
