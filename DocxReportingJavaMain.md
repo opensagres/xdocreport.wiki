@@ -270,7 +270,8 @@ Report processed in 16 ms
 You can notice that the second report generation is very quick. This time is explained with use of velocity cache which cache the XML entry to merge with Java model.
 
 Here report is loaded by filling an id : 
-```
+
+```java
 String reportId = "MyId";
 
 // 1) Load Docx file by filling Velocity template engine and cache
@@ -280,7 +281,7 @@ InputStream in = DocxProjectWithVelocityTestPerf.class.getResourceAsStream("Docx
 
 The report is retrieved form the registry with this code : 
 
-```
+```java
 IXDocReport report2 = XDocReportRegistry.getRegistry().getReport(reportId);
 ```
 
