@@ -12,9 +12,11 @@ It is suggested to read [Docx Reporting](DocxReporting) section for more explana
 
 In this section we will design the following docx report by using the MS Word **XDocReport.dotm** macro :
 
-[We will preview with MS Word *XDocReport.dotm* macro and generate with Java main this docx : 
+![](screenshots/QuickStart_MacroOverview1.png)
 
-![](screenshots/QuickStart_MacroOverview2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroOverview1.png))
+We will preview with MS Word *XDocReport.dotm* macro and generate with Java main this docx : 
+
+![](screenshots/QuickStart_MacroOverview2.png)
 
 # XDocReport Tools
 
