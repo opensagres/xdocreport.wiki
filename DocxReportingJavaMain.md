@@ -121,9 +121,9 @@ Project: $project.Name
 
 For the field to replace *$project.Name*, **DON'T type directly the field**  in your document otherwise you could have some troubles because MS Word escape your content. 
 
-You must **use [MergeField](DocxDesignReport#Create_with_MS_Word)** (Champs de fusion) and **not type directly** *$project.Name* in your documentation.
+You must **use [MergeField](DocxDesignReport#create-mergefield-with-ms-word)** (Champs de fusion) and **not type directly** *$project.Name* in your documentation.
 
-If you wish use another template engine directive to manage condition, loop... like :
+If you wish to use another template engine directive to manage condition, loop... like :
 
  - [#if, #foreach](http://velocity.apache.org/engine/releases/velocity-1.7/user-guide.html#Directives) ... for [Velocity](http://velocity.apache.org/).
  - [[#if, [#list...](http://freemarker.sourceforge.net/docs/ref_directives.html) for [Freemarker](http://freemarker.sourceforge.net/).
