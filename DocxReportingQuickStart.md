@@ -201,7 +201,7 @@ So you must **configure the directory which contains** the **xdrtools.bat**. To 
 
 ![](screenshots/QuickStart_PreviewSettingsMenu.png)
 
-[and *select the directory which contains* the *xdrtools.bat* and click on *Save* button. If the directory is correct, you will see this message:  
+and *select the directory which contains* the *xdrtools.bat* and click on *Save* button. If the directory is correct, you will see this message:  
 
 ![](screenshots/QuickStart_MacroPreviewSettings.png)
 
@@ -213,21 +213,27 @@ Open the **Fields Dialog** with **Fields** button on **Design** category. Now yo
 
 If you wish insert a field to replace (mergefield is used), **double click on the treeview node** or click on **Insert Field** button : 
 
-[### Insert Field List in a Table
+![](screenshots/QuickStart_MacroInsertField.png)
 
-If you wish generate table from a Java List, you must mark the fiels name as "list" with FieldsMetadata (see [http://code.google.com/p/xdocreport/wiki/DocxReportingJavaMainListFieldInTable here](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertField.png)) for more information. Here **developers.Mail** is marked as **list**, so you can insert directly the **developers.Mail** in a **table cell** like a simple field that we have done below (Insert Field section).
+### Insert Field List in a Table
 
-[### Insert Field List in a Paragraph
+If you wish generate table from a Java List, you must mark the fiels name as "list" with FieldsMetadata (see [DocxReportingJavaMainListFieldInTable](here) for more information. Here **developers.Mail** is marked as **list**, so you can insert directly the **developers.Mail** in a **table cell** like a simple field that we have done below (Insert Field section).
 
-You can manage loop for fields anywhere (see [http://code.google.com/p/xdocreport/wiki/DocxReportingJavaMainListFieldAnywhere here](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertListFieldInTable.png)) for more information). To do that,select fields marked as list and click on "Insert List" button : 
+### Insert Field List in a Paragraph
 
-[the List Dialog opens and you can change the item name list if you want. The dialog preview the 3 mergefield which will be added (start loop + body loop+end loop) : 
+You can manage loop for fields anywhere (see [DocxReportingJavaMainListFieldAnywhere(here) for more information). To do that,select fields marked as list and click on "Insert List" button : 
 
-![](screenshots/QuickStart_MacroInsertListFieldInPargraph2.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroInsertListFieldInPargraph1.png))
+![](screenshots/QuickStart_MacroInsertListFieldInTable.png)
+
+the List Dialog opens and you can change the item name list if you want. The dialog preview the 3 mergefield which will be added (start loop + body loop+end loop) : 
+
+![](screenshots/QuickStart_MacroInsertListFieldInPargraph1.png)
 
 If you click on OK button, **3 mergefields will be added** (start loop + body loop+end loop) : 
 
-[### Preview
+![](screenshots/QuickStart_MacroInsertListFieldInPargraph2.png)
+
+### Preview
 
 When you are designing your docx, it's possible to *preview the result of the generated docx*. To do that, click on *Preview* button to open the preview generated docx:
 
