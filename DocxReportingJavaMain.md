@@ -188,13 +188,15 @@ Your Eclipse project looks like this :
 
 Run *DocxProjectWithVelocity* Java class and *DocxProjectWithVelocity_Out.docx* will be generated in your project home : 
 
-![](screenshots/DocxProjectWithVelocity_WorkspaceOut.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/DocxProjectWithVelocity_Workspace.png))
+![](screenshots/DocxProjectWithVelocity_WorkspaceOut.png)
 
 If you open  **DocxProjectWithVelocity_Out.docx** you will see : 
 
+![](screenshots/DocxProjectWithVelocity_Out.png)
+
 # Test Performance
 
-XDocReport use Velocity/Freemarker cache to improve a lot the performance. To test performance, create  fr.opensagres.xdocreport.samples.docxandvelocity.*DocxProjectWithVelocityTestPerf* class like this which display time process for the first and second report generation : 
+XDocReport uses Velocity/Freemarker cache to improve a lot the performance. To test performance, create  fr.opensagres.xdocreport.samples.docxandvelocity.*DocxProjectWithVelocityTestPerf* class like this which display time process for the first and second report generation : 
 
 ```java
 package fr.opensagres.xdocreport.samples.docxandvelocity;
@@ -284,5 +286,5 @@ IXDocReport report2 = XDocReportRegistry.getRegistry().getReport(reportId);
 
 # More features
 
- - [[Docx Reporting Java Main List Field|List Field]], if you wish manage loop for fields.
- - [[Docx Reporting Java Main Converter|Converter (PDF/XHTML)]], if you wish convert report 2 PDF/XHTML.
+ - [Docx Reporting Java Main List Field](DocxReportingJavaMainListField), if you wish manage loop for fields.
+ - [Docx Reporting Java Main Converter](DocxReportingJavaMainConverter), if you wish convert report 2 PDF/XHTML.
