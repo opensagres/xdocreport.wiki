@@ -199,9 +199,11 @@ Since [XDocReport095](XDocReport 0.9.5), XDocReport provides the capability to g
 
 So you must **configure the directory which contains** the **xdrtools.bat**. To do that, click on **Settings** button of **Preview** category : 
 
+![](screenshots/QuickStart_PreviewSettingsMenu.png)
+
 [and *select the directory which contains* the *xdrtools.bat* and click on *Save* button. If the directory is correct, you will see this message:  
 
-![](screenshots/QuickStart_MacroPreviewSettings.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_PreviewSettingsMenu.png))
+![](screenshots/QuickStart_MacroPreviewSettings.png)
 
 ## Design docx with Fields Dialog
 
