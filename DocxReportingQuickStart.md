@@ -131,7 +131,7 @@ public class GenerateXMLFields {
 
 If you run the Java main and you refresh your Eclipse Project, *project.fields.xml* is generated: 
 
-![](screenshots/QuickStart_GenerateXMLFields.png)(])
+![](screenshots/QuickStart_GenerateXMLFields.png)
 
 Here the content of the project.fields.xml : 
 
@@ -159,11 +159,13 @@ At this step we can *design the docx report with the MS Word XDocReport.dotm* by
 
 ### Installation
 
-By default MS Word forbid to execute Macro, so if you open *XDocReport.dotm* with MS Word you will able to not to execute the macro. You have several means to fix this problem. The easy mean is to copy/paste the *macro/XDocReport.dotm* in the *STARTUP* folder of MS Word *C:\Documents and Settings\$USER_NAME\Application Data\Microsoft\Word\STARTUP* where *$USER_NAME* is your Windows user : 
+By default MS Word forbids to execute Macro, so if you open *XDocReport.dotm* with MS Word you will able to not to execute the macro. You have several means to fix this problem. The easy mean is to copy/paste the *macro/XDocReport.dotm* in the *STARTUP* folder of MS Word *C:\Documents and Settings\$USER_NAME\Application Data\Microsoft\Word\STARTUP* where *$USER_NAME* is your Windows user : 
 
 ![](screenshots/QuickStart_CopyMacroToSTARTUP.png)
 
 Close your MS Word if it is opened and reopen it (no need to open the XDocReport.dotm). When MS Word opens, it loads macros comming from the **STARTUP** folder. When your MS Word will be open you will see the following **XDocReport menu** : 
+
+![](screenshots/QuickStart_MacroXDocReportMenu.png)
 
 ### Configuration
 
@@ -177,19 +179,23 @@ The configuration of the MS Word *XDocReport.dotm* must be done for :
 The fields dialog display in a treeview the fields coming from 
 *xxx.fields.xml* files. You must configure the directory which contains those files. In our case we have one file *project.fields.xml* in our Eclipse Project *xdocreport-quickstart-docx*. Click on *Settings* button of *Design* category : 
 
-![](screenshots/QuickStart_DesignSettingsMenu.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroXDocReportMenu.png))
+![](screenshots/QuickStart_DesignSettingsMenu.png)
 
 and **select the directory which contains the project.fields.xml** and click on **Save** button. If the directory is correct, you will see this message: 
 
+![](screenshots/QuickStart_MacroFieldsSettings.png)
+
 If you click on *Fields* button of *Design* category :
 
-![](screenshots/QuickStart_DesignFieldsMenu.png)(http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroFieldsSettings.png))
+![](screenshots/QuickStart_DesignFieldsMenu.png)
 
 the fields dialog opens and treeview is populated with fields coming from the **project.fields.xml** : 
 
+![](screenshots/QuickStart_MacroFieldsDialog.png)
+
 #### Preview/Settings
 
-Since [http://code.google.com/p/xdocreport/wiki/XDocReport095 XDocReport 0.9.5](http://wiki.xdocreport.googlecode.com/git/screenshots/QuickStart_MacroFieldsDialog.png)), XDocReport provides the capability to generate a report with **Java command** by calling fr.opensagres.xdocreport.document.tools.**Main** class. The preview feature use this Java command by calling the **xdrtools.bat** which call fr.opensagres.xdocreport.document.tools.**Main**. 
+Since [XDocReport095](XDocReport 0.9.5), XDocReport provides the capability to generate a report with **Java command** by calling fr.opensagres.xdocreport.document.tools.**Main** class. The preview feature use this Java command by calling the **xdrtools.bat** which call fr.opensagres.xdocreport.document.tools.**Main**. 
 
 So you must **configure the directory which contains** the **xdrtools.bat**. To do that, click on **Settings** button of **Preview** category : 
 
