@@ -179,7 +179,8 @@ If you wish convert docx 2 PDF/XHTML by using docx4j + XSL-FO and FOP:
 
 ```xml
 <dependency>
-  <groupId>fr.opensagres.xdocreport</groupId>  <artifactId>fr.opensagres.xdocreport.converter.docx.docx4j</artifactId>
+  <groupId>fr.opensagres.xdocreport</groupId>
+  <artifactId>fr.opensagres.xdocreport.converter.docx.docx4j</artifactId>
   <version>XDOCREPORT_VERSION</version>
 </dependency>
 ```
