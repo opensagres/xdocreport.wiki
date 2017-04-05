@@ -204,4 +204,4 @@ JAX-RS/JAX-WS Server:
 
 ### Issue
 
-Fixed namespace conflicts with other open source projets, see [issue 174] (https://code.google.com/p/xdocreport/issues/detail?id=174) for more information.
+Fixed namespace conflicts with other open source projets, see [issue 174](https://code.google.com/p/xdocreport/issues/detail?id=174) for more information.
