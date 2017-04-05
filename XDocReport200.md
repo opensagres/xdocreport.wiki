@@ -29,7 +29,7 @@ The XDocReport team provides release bundles hosted on the **[Downloads](http://
 
 Here an array of XDocReport download according to you wish to do : 
 
-### = Microsoft Office
+### Microsoft Office
 
 <table>
   <tr><td>**Document**</td><td>**Template**</td><td>**Converter**</td></tr>
@@ -39,7 +39,7 @@ Here an array of XDocReport download according to you wish to do :
   <tr><td>PPTX</td><td>Velocity</td><td></td><td>**[pptxandvelocity-2.0.0-sample.zip](http://code.google.com/p/xdocreport/downloads/list)**</td></tr>
 </table>
 
-### = Open/Libre Office
+### Open/Libre Office
 
 <table>
   <tr><td>**Document**</td><td>**Template**</td><td>**Converter**</td></tr>
@@ -60,7 +60,7 @@ As explained below XDocReport is modular. You must choose :
  - Your Template dependency
  - Your Converter dependency
 
-### = Document Dependency =
+### Document Dependency =
 
 If you wish use MS Word docx : 
 
@@ -93,7 +93,7 @@ If you wish use OpenOffice odt :
 </dependency>
 ```
 
-### = Template Dependency =
+### Template Dependency
 
 If you wish use Freemarker : 
 
@@ -115,7 +115,7 @@ If you wish use Velocity :
 </dependency>
 ```
 
-### = Converter Dependency =
+### Converter Dependency 
 
 If you wish convert docx 2 PDF/XHTML : 
 
@@ -137,7 +137,7 @@ If you wish convert odt 2 PDF/XHTML  :
 </dependency>
 ```
 
-### = Tools Dependency =
+### Tools Dependency
 
 Tools gives you the capability to generate report with Java main command. It is used by xdrtools.bat and xdrtools.sh for the preview feature in the [XDocReport MS Word macro](http://code.google.com/p/xdocreport/wiki/DocxReportingQuickStart) and [XDocReport OOo extension macro](http://code.google.com/p/xdocreport/wiki/ODTReportingQuickStart).
 
@@ -149,7 +149,7 @@ Tools gives you the capability to generate report with Java main command. It is 
 </dependency>
 ```
 
-### = REST/SOAP Remoting Resources Dependency =
+### REST/SOAP Remoting Resources Dependency
 
 API : 
 
