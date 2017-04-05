@@ -201,3 +201,7 @@ JAX-RS/JAX-WS Server:
  - "You can not use generated docx files containing multiline fields as template" :  see  [issue 401](https://code.google.com/p/xdocreport/issues/detail?id=401) for more information.
  - "XDocReport support for SQL" :  see  [issue 382](https://code.google.com/p/xdocreport/issues/detail?id=382) for more information.
  - "docx preprocessing crashes when w:instrText contains ' MERGEFIELD  "'" :  see  [issue 430](https://code.google.com/p/xdocreport/issues/detail?id=430) for more information.
+
+### Issue
+
+Fixed namespace conflicts with other open source projets [issue 174].
