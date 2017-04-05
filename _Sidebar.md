@@ -106,6 +106,7 @@
 * [Acknowledgment](Acknowledgment)
 * [Articles](Articles)
 * [Releases](Releases)
+  * [2.0.0](XDocReport200)
   * [1.0.5](XDocReport105)
   * [1.0.4](XDocReport104)
   * [1.0.3](XDocReport103)
