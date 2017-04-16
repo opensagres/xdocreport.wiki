@@ -61,4 +61,4 @@ in which it will default do:
 
 
 
-You can see a sample with our JUnit [XHTMLConverterTestCase](https://code.google.com/p/xdocreport/source/browse/thirdparties-extension/org.apache.poi.xwpf.converter.xhtml/src/test/java/org/apache/poi/xwpf/converter/xhtml/XHTMLConverterTestCase.java)
+You can see a sample with our JUnit [XHTMLConverterTestCase](https://github.com/opensagres/xdocreport/blob/master/thirdparties-extension/fr.opensagres.poi.xwpf.converter.xhtml/src/test/java/org/apache/poi/xwpf/converter/xhtml/XHTMLConverterTestCase.java)
