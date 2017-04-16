@@ -36,8 +36,8 @@ import org.apache.poi.xwpf.converter.xhtml.XHTMLConverter;
 InputStream in= new FileInputStream(new File("HelloWord.docx"));
 XWPFDocument document = new XWPFDocument(in);
 
-// 2) Prepare XHTML options (here we set the IURIResolver to load images from a "word/media" folder)
-XHTMLOptions options = XHTMLOptions.create().URIResolver(new FileURIResolver(new File("word/media")));
+// 2) Prepare XHTML options (here we set the `ImageManager` to store image and resolve iamge src)
+XHTMLOptions options = XHTMLOptions.create().setImageManager( new ImageManager( new File(root), "images" ) );
 
 // 3) Convert XWPFDocument to XHTML
 OutputStream out = new FileOutputStream(new File("HelloWord.htm"));
@@ -46,11 +46,19 @@ XHTMLConverter.getInstance().convert(document, out, options);
 
 # XHTML Settings
 
-## Manage image
+## Extract image
 
-If your docx have images and you wish display in the HTML you must configure 2 things with the XHTMLOptions : :
+If your docx have images and you wish display in the HTML you can configure class `ImageManager` with the XHTMLOptions by 
 
- - set an implementation of **IImageExtractor**  : the image extractor gives you the capability to extract images from the docx and stores it as you wish (File system, DB, in the Memory, etc) extract the image.
- - set an implementation of **IURIResolver** :this resolver manages uri of image in the generated xhtml.
+```java
+options.setImageManager( new ImageManager( new File(baseDir), "images" ) );
+```
+
+in which it will default do: 
+
+ - `extract` image under `baseDir/imageSubDir/`
+ - `resolve` image src attribute in html 
+
+
 
 You can see a sample with our JUnit [XHTMLConverterTestCase](https://code.google.com/p/xdocreport/source/browse/thirdparties-extension/org.apache.poi.xwpf.converter.xhtml/src/test/java/org/apache/poi/xwpf/converter/xhtml/XHTMLConverterTestCase.java)
