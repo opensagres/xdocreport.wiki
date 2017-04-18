@@ -62,3 +62,11 @@ in which it will default do:
 
 
 You can see a sample with our JUnit [XHTMLConverterTestCase](https://github.com/opensagres/xdocreport/blob/master/thirdparties-extension/fr.opensagres.poi.xwpf.converter.xhtml/src/test/java/org/apache/poi/xwpf/converter/xhtml/XHTMLConverterTestCase.java)
+
+## Embed Image 
+### Using Base64
+If you want to embed image into html using base64, you can use `Base64EmbedImgManager`:
+```java
+XHTMLOptions options = XHTMLOptions.create().indent( 4 ).setImageManager(new Base64EmbedImgManager());
+```
+You can find full example here: [XHTMLConverterEmbedImgTest](https://github.com/opensagres/xdocreport/blob/170ba7c44a674a9f73e567a29e1239f2e39245da/thirdparties-extension/fr.opensagres.poi.xwpf.converter.xhtml/src/test/java/org/apache/poi/xwpf/converter/xhtml/XHTMLConverterEmbedImgTest.java)
