@@ -87,7 +87,7 @@
     * [Spring MVC](XDocReportSpringMVC)
     * [Eclipse RAP/RCP](EclipseRAPRCP)
       * [UI Features](EclipseRAPRCPUIFeatures)
-  * [ConfigureLogging](Configure Logging)
+  * [Configure Logging](ConfigureLogging)
 * [User's Guide](UsersGuide)
   * [Design report](DesignReport)
     * [Docx](DocxDesignReport)
