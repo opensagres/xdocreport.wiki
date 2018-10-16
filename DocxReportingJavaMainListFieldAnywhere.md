@@ -11,9 +11,9 @@ Loop for fields in anywhere use syntax of the template engine. For instance if y
 And write that with Freemarker : 
 
 ```
-[developers as developer](#list)
+[#list developers as developer]
   ${developer.name}
-[
+[/#list]
 ```
 
 The only requirement is that you must use Mergefield to set this script. Here a sample with Velocity which use a Mergefield for start/end loop and developer name directive : 
