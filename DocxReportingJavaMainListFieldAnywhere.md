@@ -18,7 +18,7 @@ And write that with Freemarker :
 
 The only requirement is that you must use Mergefield to set this script. Here a sample with Velocity which use a Mergefield for start/end loop and developer name directive : 
 
-![](screenshots/DocxProjectWithVelocityList2.png)(/#list])
+![](screenshots/DocxProjectWithVelocityList2.png)
 
 After report generation you can see that : 
 
