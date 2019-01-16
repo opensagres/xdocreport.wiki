@@ -15,9 +15,9 @@ Here a scheme which show you XDocReport processes to generate report from ODT fi
 
 You can try and play with XDocReport in the online 
 
- - If you wish to generate reports from DOCX/ODT, you can play with the WEB Application at http://xdocreport.opensagres.cloudbees.net/
- - If you wish convert your DOCX to PDF/XHTML or ODT to PDF/XHTML, you can play with the Converter WEB Application at http://xdocreport-converter.opensagres.cloudbees.net/
- - Eclipse RAP Application at http://xdocreport-rap.opensagres.cloudbees.net/xdocreport?startup=fr.opensagres.xdocreport.eclipse.ui.application
+ - If you wish to generate reports from DOCX/ODT, you can play with the WEB Application at http://xdocreport.opensagres.cloudbees.net/ (broken link)
+ - If you wish convert your DOCX to PDF/XHTML or ODT to PDF/XHTML, you can play with the Converter WEB Application at http://xdocreport-converter.opensagres.cloudbees.net/ (broken link)
+ - Eclipse RAP Application at http://xdocreport-rap.opensagres.cloudbees.net/xdocreport?startup=fr.opensagres.xdocreport.eclipse.ui.application (broken link)
 
 ## XDocReport  features
 
