@@ -27,6 +27,8 @@ Insert a template image (ex: [:
 
 and set the image name with **logo**:
 
+![](screenshots/ODTCreateDynamicImage5.png)
+
 [If you don't know how to do that, please read [ODTDesignReport#Manage_Dynamic_Image Manage Dynamic Image](http://wiki.xdocreport.googlecode.com/git/screenshots/ODTCreateDynamicImage5.png)) section.
 
 ## Create ODTProjectWithVelocityAndImage
