@@ -24,11 +24,14 @@ context.put("comments", "<p><i>Text</i> coming from <b>Java context</b>.</p>");
 
 and generate this report : 
 
+![](screenshots/DocxTextStylingExplanation3.png).
+
 ## Text styling syntax
 
 Text Styling uses a syntax to style the text from the Java context. XDocReport provides several syntax like :
 
- - ![DocxReportingJavaMainHTMLTextStyling HTML syntax](screenshots/DocxTextStylingExplanation3.png).
- - [[Docx Reporting Java Main Wiki Text Styling|Wiki syntax]] like Mediawiki, Google wiki.
+ - [[HTML syntax|DocxReportingJavaMainHTMLTextStyling]],
+ - [[Wiki Text Styling|DocxReportingJavaMainWikiTextStyling]] like Mediawiki, Google wiki,
+ - [[Markdown Text Styling|DocxReportingJavaMainMarkdownTextStyling]].
 
 But it's possible to implement your own syntax if you wish.
