@@ -6,17 +6,17 @@ Since **[XDocReport 0.9.3](XDocReport093)** provides **text styling** feature. Y
 
 XDocReport can replace a mergefield from docx report:
 
-[by a value coming from Java context: 
+* by a value coming from Java context: 
 
 ```java
 context.put("comments", "Text coming from Java context.");
 ```
 
-to generate this report : 
+* to generate this report : 
 
 ![](screenshots/DocxTextStylingExplanation2.png)
 
-Since **[XDocReport 0.9.3](XDocReport093)**, XDocReport  provides the capability to style the text of the Java context with some syntax (HTML, Wiki, etc). For instance you can set text as italic and bold with HTML syntax like this :
+Since **[XDocReport 0.9.3](XDocReport093)**, XDocReport provides the capability to style the text of the Java context with some syntax (HTML, Wiki, etc). For instance, you can set text as italic and bold with HTML syntax like this :
 
 ```java
 context.put("comments", "<p><i>Text</i> coming from <b>Java context</b>.</p>");
@@ -34,4 +34,4 @@ Text Styling uses a syntax to style the text from the Java context. XDocReport p
  - [[Wiki Text Styling|DocxReportingJavaMainWikiTextStyling]] like Mediawiki, Google wiki,
  - [[Markdown Text Styling|DocxReportingJavaMainMarkdownTextStyling]].
 
-But it's possible to implement your own syntax if you wish.
+But it's possible to implement your own syntax if you wish: you can look [how Markdown syntax has been integrated](https://github.com/tiry/xdocreport-extensions).
