@@ -106,7 +106,7 @@ import fr.opensagres.xdocreport.template.formatter.FieldsMetadata;
 
 public class GenerateXMLFields {
 
-  public static void main(String[args) throws XDocReportException,IOException {
+  public static void main(String[] args) throws XDocReportException,IOException {
     
     // 1) Create FieldsMetadata by setting Velocity as template engine
     FieldsMetadata fieldsMetadata = new FieldsMetadata(TemplateEngineKind.Velocity.name());
