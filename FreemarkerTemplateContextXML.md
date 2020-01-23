@@ -148,7 +148,8 @@ To display name of each developer, we need use Freemarker syntax like this :
 ```
 [#list doc.project.developer as d](])
   ${d.@name}
-[```
+[
+```
 
 ### Display attribute
 
