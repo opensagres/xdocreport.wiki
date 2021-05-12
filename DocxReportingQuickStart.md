@@ -138,16 +138,18 @@ Here the content of the project.fields.xml :
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <fields templateEngineKind="Velocity" >
-	<description><![<field name="project.Name" list="false" imageName="" syntaxKind="">
-		<description><![CDATA[]](CDATA[]]></description>)></description>
+	<field name="project.Name" list="false" imageName="" syntaxKind="">
+		<description>Name of the project</description>
 	</field>
 	<field name="developers.LastName" list="true" imageName="" syntaxKind="">
-		<description><![</field>
+		<description>Lastname</description>
+	</field>
 	<field name="developers.Mail" list="true" imageName="" syntaxKind="">
-		<description><![CDATA[]](CDATA[]]></description>)></description>
+		<description>Mail</description>
 	</field>
 	<field name="developers.Name" list="true" imageName="" syntaxKind="">
-		<description><![</field>
+		<description>Name of the developer</description>
+	</field>
 </fields>
 ```
 
