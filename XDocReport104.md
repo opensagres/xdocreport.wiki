@@ -25,7 +25,7 @@ XDocReport releases are consumable in 2 different formats:
 
 ### Release bundle
 
-The XDocReport team provides release bundles hosted on the **[Downloads](http://code.google.com/p/xdocreport/downloads/list)** tab in ZIP. As XDocReport is modular, it exists a ZIP per configuration. For instance if you wish manage Docx with Velocity and convert your report to PDF, XHTML, you must download **[docxandvelocity.converters-1.0.4-sample.zip](http://code.google.com/p/xdocreport/downloads/list)**. This ZIP contains required XDocReport and dependant (POI,...) JARs and source code with sample. 
+The XDocReport team provides release bundles hosted on the **[Downloads](https://linkify.me/x1XBFiu)** tab in ZIP. As XDocReport is modular, it exists a ZIP per configuration. For instance if you wish manage Docx with Velocity and convert your report to PDF, XHTML, you must download **[docxandvelocity.converters-1.0.4-sample.zip](https://linkify.me/x1XBFiu)**. This ZIP contains required XDocReport and dependant (POI,...) JARs and source code with sample. 
 
 **Attention for PDF conversion**: for license raison, **we cannot set itext used for PDF in the samples** ZIP. So if you wish manage PDF conversion , please [download itext-2.1.7.jar](http://search.maven.org/#artifactdetails|com.lowagie|itext|2.1.7|jar) at hand on the Maven repository.
 
