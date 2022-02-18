@@ -161,7 +161,7 @@ At this step we can *design the docx report with the MS Word XDocReport.dotm* by
 
 ### Installation
 
-By default MS Word forbids to execute Macro, so if you open *XDocReport.dotm* with MS Word you will able to not to execute the macro. You have several means to fix this problem. The easy mean is to copy/paste the *macro/XDocReport.dotm* in the *STARTUP* folder of MS Word *C:\Documents and Settings\$USER_NAME\Application Data\Microsoft\Word\STARTUP* where *$USER_NAME* is your Windows user : 
+By default MS Word forbids to execute Macro, so if you open *XDocReport.dotm* with MS Word you will able to not to execute the macro. You have several means to fix this problem. The easy mean is to copy/paste the *macro/XDocReport.dotm* in the *STARTUP* folder of MS Word *C:\Documents and Settings\$USER_NAME\Application Data\Microsoft\Word\STARTUP*, in Windows 11 and Windows 10 the location of the Word *STARTUP* folder is "C:\Users\$USER_NAME\AppData\Roaming\Microsoft\Word\STARTUP", where *$USER_NAME* is your Windows user : 
 
 ![](screenshots/QuickStart_CopyMacroToSTARTUP.png)
 
