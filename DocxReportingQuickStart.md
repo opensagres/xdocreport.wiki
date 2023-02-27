@@ -22,7 +22,7 @@ We will preview with MS Word *XDocReport.dotm* macro and generate with Java main
 
 Since [XDocReport 0.9.5](XDocReport095), XDocReport provides Tools that you can [download](http://code.google.com/p/xdocreport/downloads/list) in the Zip **fr.opensagres.xdocreport.document.tools-xxx-distribution.zip**. This zip contains 3 folders :
 
- - **bin** : which contains the bat file **xdrtools.bat** which is required for the preview fetaure of the macro. This bat calls XDocReport JARs from the **lib** folder.
+ - **bin** : which contains the bat file **xdrtools.bat** which is required for the preview feature of the macro. This bat calls XDocReport JARs from the **lib** folder.
  - **lib** : which contains the whole JAR required to generate docx report with Freemarker or Velocity syntax.
  - **macro** : which contains the MS Word **XDocReport.dotm** macro.
 
